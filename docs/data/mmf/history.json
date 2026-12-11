@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:01:50+00:00",
+ "generated_at": "2026-12-11T03:01:53+00:00",
  "unit": "B",
  "weeks": [
   {
@@ -204,6 +204,59 @@
    "inst": {
     "assets": 4960.64,
     "chg": 93.33
+   }
+  },
+  {
+   "week_ending": "2026-12-09",
+   "source": "ICI（截至 2026/12/9；使用者提供新聞稿 PDF，12/11 補入）",
+   "commentary_file": "2026-12-10-thu.json",
+   "gov_total": {
+    "assets": 6705.49,
+    "chg": 19.03
+   },
+   "gov_retail": {
+    "assets": 1995.71,
+    "chg": 9.44
+   },
+   "gov_inst": {
+    "assets": 4709.77,
+    "chg": 9.6
+   },
+   "prime_total": {
+    "assets": 1224.4,
+    "chg": -3.34
+   },
+   "prime_retail": {
+    "assets": 983.97,
+    "chg": 2.35
+   },
+   "prime_inst": {
+    "assets": 240.43,
+    "chg": -5.7
+   },
+   "taxexempt_total": {
+    "assets": 160.9,
+    "chg": -0.51
+   },
+   "taxexempt_retail": {
+    "assets": 147.13,
+    "chg": 0.05
+   },
+   "taxexempt_inst": {
+    "assets": 13.78,
+    "chg": -0.56
+   },
+   "total": {
+    "assets": 8090.79,
+    "chg": 15.18
+   },
+   "retail": {
+    "assets": 3126.82,
+    "chg": 11.84
+   },
+   "inst": {
+    "assets": 4963.98,
+    "chg": 3.34
    }
   }
  ]
