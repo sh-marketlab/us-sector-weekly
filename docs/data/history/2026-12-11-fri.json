@@ -1,0 +1,4092 @@
+{
+ "generated_at": "2026-12-11T22:48:35+00:00",
+ "session": "fri",
+ "session_date": "2026-12-11",
+ "thu_date": "2026-12-10",
+ "market_closed_today": false,
+ "rules_note": "☆ 自訂、無外部參考點的門檻：強勢=週內相對SPY ≥+1.0pp 且當日資金分數>0；偏強=≥+0.3pp；弱勢=≤−1.0pp 且當日資金分數<0；偏弱=≤−0.3pp；其餘中性。由上往下依序判定。量比≥1.5 標示放量。",
+ "us": {
+  "benchmark": {
+   "date": "2026-12-11",
+   "close": 705.29,
+   "day_pct": 0.25,
+   "wtd_pct": -3.13,
+   "m1_pct": -7.18,
+   "vol_ratio": 1.03,
+   "flow": 0.26,
+   "stale": false
+  },
+  "indices": [
+   {
+    "ticker": "SPY",
+    "name": "S&P 500",
+    "date": "2026-12-11",
+    "close": 705.29,
+    "day_pct": 0.25,
+    "wtd_pct": -3.13,
+    "m1_pct": -7.18,
+    "vol_ratio": 1.03,
+    "flow": 0.26,
+    "stale": false,
+    "rs_pp": 0.0,
+    "signal": "中性",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -2.93,
+     "wtd_pct": -3.38,
+     "vol_ratio": 1.21,
+     "flow": -3.56,
+     "rs_pp": 0.0
+    },
+    "verdict": "減弱"
+   },
+   {
+    "ticker": "QQQ",
+    "name": "那斯達克100",
+    "date": "2026-12-11",
+    "close": 640.57,
+    "day_pct": 1.26,
+    "wtd_pct": -2.11,
+    "m1_pct": -7.21,
+    "vol_ratio": 0.99,
+    "flow": 1.24,
+    "stale": false,
+    "rs_pp": 1.02,
+    "signal": "強勢",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -3.23,
+     "wtd_pct": -3.33,
+     "vol_ratio": 1.08,
+     "flow": -3.5,
+     "rs_pp": 0.05
+    },
+    "verdict": "減弱"
+   },
+   {
+    "ticker": "DIA",
+    "name": "道瓊工業",
+    "date": "2026-12-11",
+    "close": 490.21,
+    "day_pct": -0.28,
+    "wtd_pct": -3.42,
+    "m1_pct": -6.42,
+    "vol_ratio": 1.06,
+    "flow": -0.3,
+    "stale": false,
+    "rs_pp": -0.29,
+    "signal": "中性",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -3.16,
+     "wtd_pct": -3.15,
+     "vol_ratio": 1.49,
+     "flow": -4.7,
+     "rs_pp": 0.23
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "IWM",
+    "name": "羅素2000",
+    "date": "2026-12-11",
+    "close": 263.25,
+    "day_pct": -0.33,
+    "wtd_pct": -4.55,
+    "m1_pct": -7.01,
+    "vol_ratio": 1.13,
+    "flow": -0.37,
+    "stale": false,
+    "rs_pp": -1.42,
+    "signal": "弱勢",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -3.05,
+     "wtd_pct": -4.23,
+     "vol_ratio": 1.29,
+     "flow": -3.93,
+     "rs_pp": -0.85
+    },
+    "verdict": "確認"
+   }
+  ],
+  "sectors": [
+   {
+    "ticker": "XLK",
+    "name": "資訊科技",
+    "date": "2026-12-11",
+    "close": 156.07,
+    "day_pct": 1.21,
+    "wtd_pct": -2.95,
+    "m1_pct": -10.49,
+    "vol_ratio": 0.85,
+    "flow": 1.03,
+    "stale": false,
+    "rs_pp": 0.18,
+    "signal": "中性",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -4.15,
+     "wtd_pct": -4.11,
+     "vol_ratio": 1.16,
+     "flow": -4.81,
+     "rs_pp": -0.73
+    },
+    "verdict": "減弱"
+   },
+   {
+    "ticker": "XLC",
+    "name": "通訊服務",
+    "date": "2026-12-11",
+    "close": 110.98,
+    "day_pct": 1.32,
+    "wtd_pct": 2.73,
+    "m1_pct": 2.19,
+    "vol_ratio": 1.57,
+    "flow": 2.07,
+    "stale": false,
+    "rs_pp": 5.86,
+    "signal": "強勢",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -1.63,
+     "wtd_pct": 1.39,
+     "vol_ratio": 1.03,
+     "flow": -1.68,
+     "rs_pp": 4.77
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "XLY",
+    "name": "非必需消費",
+    "date": "2026-12-11",
+    "close": 115.27,
+    "day_pct": 0.8,
+    "wtd_pct": -3.9,
+    "m1_pct": -4.73,
+    "vol_ratio": 0.9,
+    "flow": 0.72,
+    "stale": false,
+    "rs_pp": -0.77,
+    "signal": "偏弱",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -2.01,
+     "wtd_pct": -4.66,
+     "vol_ratio": 1.03,
+     "flow": -2.07,
+     "rs_pp": -1.28
+    },
+    "verdict": "減弱"
+   },
+   {
+    "ticker": "XLF",
+    "name": "金融",
+    "date": "2026-12-11",
+    "close": 54.31,
+    "day_pct": -0.66,
+    "wtd_pct": -3.79,
+    "m1_pct": -7.37,
+    "vol_ratio": 1.0,
+    "flow": -0.66,
+    "stale": false,
+    "rs_pp": -0.66,
+    "signal": "偏弱",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -2.72,
+     "wtd_pct": -3.15,
+     "vol_ratio": 1.31,
+     "flow": -3.55,
+     "rs_pp": 0.23
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "XLV",
+    "name": "醫療保健",
+    "date": "2026-12-11",
+    "close": 179.46,
+    "day_pct": -0.1,
+    "wtd_pct": -3.19,
+    "m1_pct": -5.02,
+    "vol_ratio": 0.84,
+    "flow": -0.08,
+    "stale": false,
+    "rs_pp": -0.06,
+    "signal": "中性",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -2.27,
+     "wtd_pct": -3.1,
+     "vol_ratio": 0.79,
+     "flow": -1.8,
+     "rs_pp": 0.28
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "XLI",
+    "name": "工業",
+    "date": "2026-12-11",
+    "close": 163.53,
+    "day_pct": 0.66,
+    "wtd_pct": -4.17,
+    "m1_pct": -4.35,
+    "vol_ratio": 0.84,
+    "flow": 0.55,
+    "stale": false,
+    "rs_pp": -1.04,
+    "signal": "偏弱",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -3.63,
+     "wtd_pct": -4.8,
+     "vol_ratio": 1.6,
+     "flow": -5.82,
+     "rs_pp": -1.42
+    },
+    "verdict": "減弱"
+   },
+   {
+    "ticker": "XLE",
+    "name": "能源",
+    "date": "2026-12-11",
+    "close": 58.82,
+    "day_pct": -4.81,
+    "wtd_pct": -6.5,
+    "m1_pct": -7.18,
+    "vol_ratio": 2.13,
+    "flow": -10.25,
+    "stale": false,
+    "rs_pp": -3.37,
+    "signal": "弱勢",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -1.64,
+     "wtd_pct": -1.78,
+     "vol_ratio": 1.1,
+     "flow": -1.81,
+     "rs_pp": 1.6
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "XLB",
+    "name": "原物料",
+    "date": "2026-12-11",
+    "close": 49.86,
+    "day_pct": 0.22,
+    "wtd_pct": -5.19,
+    "m1_pct": -5.96,
+    "vol_ratio": 0.99,
+    "flow": 0.22,
+    "stale": false,
+    "rs_pp": -2.06,
+    "signal": "偏弱",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -3.92,
+     "wtd_pct": -5.4,
+     "vol_ratio": 1.77,
+     "flow": -6.96,
+     "rs_pp": -2.02
+    },
+    "verdict": "減弱"
+   },
+   {
+    "ticker": "XLP",
+    "name": "必需消費",
+    "date": "2026-12-11",
+    "close": 89.28,
+    "day_pct": -0.7,
+    "wtd_pct": -3.61,
+    "m1_pct": -2.37,
+    "vol_ratio": 0.77,
+    "flow": -0.54,
+    "stale": false,
+    "rs_pp": -0.48,
+    "signal": "偏弱",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -1.62,
+     "wtd_pct": -2.93,
+     "vol_ratio": 1.18,
+     "flow": -1.92,
+     "rs_pp": 0.45
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "XLU",
+    "name": "公用事業",
+    "date": "2026-12-11",
+    "close": 41.81,
+    "day_pct": -2.5,
+    "wtd_pct": -5.85,
+    "m1_pct": -4.59,
+    "vol_ratio": 1.24,
+    "flow": -3.1,
+    "stale": false,
+    "rs_pp": -2.72,
+    "signal": "弱勢",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -1.92,
+     "wtd_pct": -3.45,
+     "vol_ratio": 1.14,
+     "flow": -2.19,
+     "rs_pp": -0.07
+    },
+    "verdict": "確認"
+   },
+   {
+    "ticker": "XLRE",
+    "name": "不動產",
+    "date": "2026-12-11",
+    "close": 43.57,
+    "day_pct": 0.46,
+    "wtd_pct": -1.78,
+    "m1_pct": -2.29,
+    "vol_ratio": 1.2,
+    "flow": 0.55,
+    "stale": false,
+    "rs_pp": 1.35,
+    "signal": "強勢",
+    "thu": {
+     "date": "2026-12-10",
+     "day_pct": -1.88,
+     "wtd_pct": -2.23,
+     "vol_ratio": 1.14,
+     "flow": -2.14,
+     "rs_pp": 1.15
+    },
+    "verdict": "減弱"
+   }
+  ],
+  "groups": [
+   {
+    "key": "megacap",
+    "name": "科技巨頭",
+    "day_pct": 0.92,
+    "wtd_pct": -3.45,
+    "m1_pct": -8.78,
+    "vol_ratio": 1.01,
+    "flow": 1.25,
+    "rs_pp": -0.32,
+    "signal": "偏弱",
+    "members": [
+     {
+      "ticker": "AAPL",
+      "name": "AAPL",
+      "date": "2026-12-11",
+      "close": 338.65,
+      "day_pct": -0.81,
+      "wtd_pct": -2.09,
+      "m1_pct": -4.7,
+      "vol_ratio": 0.98,
+      "flow": -0.79,
+      "stale": false,
+      "rs_pp": 1.04,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.08,
+       "wtd_pct": -1.28,
+       "vol_ratio": 0.98,
+       "flow": -3.0,
+       "rs_pp": 2.1
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "MSFT",
+      "name": "MSFT",
+      "date": "2026-12-11",
+      "close": 439.91,
+      "day_pct": -0.38,
+      "wtd_pct": -2.24,
+      "m1_pct": -15.42,
+      "vol_ratio": 0.95,
+      "flow": -0.36,
+      "stale": false,
+      "rs_pp": 0.89,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.56,
+       "wtd_pct": -1.87,
+       "vol_ratio": 0.95,
+       "flow": -3.37,
+       "rs_pp": 1.51
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "GOOGL",
+      "name": "GOOGL",
+      "date": "2026-12-11",
+      "close": 268.85,
+      "day_pct": -1.15,
+      "wtd_pct": -5.72,
+      "m1_pct": -8.31,
+      "vol_ratio": 1.15,
+      "flow": -1.32,
+      "stale": false,
+      "rs_pp": -2.59,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.74,
+       "wtd_pct": -4.63,
+       "vol_ratio": 0.96,
+       "flow": -3.58,
+       "rs_pp": -1.25
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "AMZN",
+      "name": "AMZN",
+      "date": "2026-12-11",
+      "close": 252.39,
+      "day_pct": 1.0,
+      "wtd_pct": -0.84,
+      "m1_pct": -5.18,
+      "vol_ratio": 0.85,
+      "flow": 0.85,
+      "stale": false,
+      "rs_pp": 2.29,
+      "signal": "強勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -2.97,
+       "wtd_pct": -1.82,
+       "vol_ratio": 0.83,
+       "flow": -2.45,
+       "rs_pp": 1.56
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "META",
+      "name": "META",
+      "date": "2026-12-11",
+      "close": 687.34,
+      "day_pct": 5.85,
+      "wtd_pct": 9.85,
+      "m1_pct": 9.32,
+      "vol_ratio": 1.51,
+      "flow": 8.86,
+      "stale": false,
+      "rs_pp": 12.98,
+      "signal": "強勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -0.28,
+       "wtd_pct": 3.78,
+       "vol_ratio": 1.01,
+       "flow": -0.28,
+       "rs_pp": 7.16
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "date": "2026-12-11",
+      "close": 127.53,
+      "day_pct": 1.56,
+      "wtd_pct": -8.13,
+      "m1_pct": -26.48,
+      "vol_ratio": 0.74,
+      "flow": 1.16,
+      "stale": false,
+      "rs_pp": -5.0,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -5.46,
+       "wtd_pct": -9.54,
+       "vol_ratio": 0.73,
+       "flow": -3.97,
+       "rs_pp": -6.16
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "TSLA",
+      "name": "TSLA",
+      "date": "2026-12-11",
+      "close": 349.17,
+      "day_pct": 0.37,
+      "wtd_pct": -14.97,
+      "m1_pct": -10.66,
+      "vol_ratio": 0.89,
+      "flow": 0.33,
+      "stale": false,
+      "rs_pp": -11.84,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -0.33,
+       "wtd_pct": -15.29,
+       "vol_ratio": 0.94,
+       "flow": -0.31,
+       "rs_pp": -11.91
+      },
+      "verdict": "減弱"
+     }
+    ],
+    "thu_wtd_pct": -4.38,
+    "verdict": "減弱"
+   },
+   {
+    "key": "semis",
+    "name": "半導體",
+    "day_pct": 4.32,
+    "wtd_pct": -1.79,
+    "m1_pct": -14.92,
+    "vol_ratio": 1.03,
+    "flow": 5.15,
+    "rs_pp": 1.34,
+    "signal": "強勢",
+    "members": [
+     {
+      "ticker": "SMH",
+      "name": "SMH",
+      "date": "2026-12-11",
+      "close": 427.03,
+      "day_pct": 3.27,
+      "wtd_pct": -3.12,
+      "m1_pct": -15.77,
+      "vol_ratio": 1.04,
+      "flow": 3.41,
+      "stale": false,
+      "rs_pp": 0.01,
+      "signal": "中性",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -5.11,
+       "wtd_pct": -6.19,
+       "vol_ratio": 0.86,
+       "flow": -4.38,
+       "rs_pp": -2.81
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "SOXX",
+      "name": "SOXX",
+      "date": "2026-12-11",
+      "close": 133.75,
+      "day_pct": 3.89,
+      "wtd_pct": -2.8,
+      "m1_pct": -13.93,
+      "vol_ratio": 1.12,
+      "flow": 4.36,
+      "stale": false,
+      "rs_pp": 0.33,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -5.02,
+       "wtd_pct": -6.44,
+       "vol_ratio": 1.11,
+       "flow": -5.57,
+       "rs_pp": -3.06
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "date": "2026-12-11",
+      "close": 127.53,
+      "day_pct": 1.56,
+      "wtd_pct": -8.13,
+      "m1_pct": -26.48,
+      "vol_ratio": 0.74,
+      "flow": 1.16,
+      "stale": false,
+      "rs_pp": -5.0,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -5.46,
+       "wtd_pct": -9.54,
+       "vol_ratio": 0.73,
+       "flow": -3.97,
+       "rs_pp": -6.16
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "date": "2026-12-11",
+      "close": 350.8,
+      "day_pct": 8.72,
+      "wtd_pct": 10.6,
+      "m1_pct": 1.62,
+      "vol_ratio": 1.84,
+      "flow": 16.05,
+      "stale": false,
+      "rs_pp": 13.73,
+      "signal": "強勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": 1.99,
+       "wtd_pct": 1.73,
+       "vol_ratio": 1.88,
+       "flow": 3.75,
+       "rs_pp": 5.11
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "AMD",
+      "name": "AMD",
+      "date": "2026-12-11",
+      "close": 420.28,
+      "day_pct": 3.15,
+      "wtd_pct": -6.84,
+      "m1_pct": -23.99,
+      "vol_ratio": 0.63,
+      "flow": 1.98,
+      "stale": false,
+      "rs_pp": -3.71,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -6.94,
+       "wtd_pct": -9.68,
+       "vol_ratio": 0.68,
+       "flow": -4.74,
+       "rs_pp": -6.3
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "TSM",
+      "name": "TSM",
+      "date": "2026-12-11",
+      "close": 330.97,
+      "day_pct": 2.07,
+      "wtd_pct": -7.37,
+      "m1_pct": -19.68,
+      "vol_ratio": 0.74,
+      "flow": 1.53,
+      "stale": false,
+      "rs_pp": -4.24,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -4.73,
+       "wtd_pct": -9.25,
+       "vol_ratio": 1.28,
+       "flow": -6.04,
+       "rs_pp": -5.87
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "MU",
+      "name": "MU",
+      "date": "2026-12-11",
+      "close": 756.75,
+      "day_pct": 6.62,
+      "wtd_pct": 4.08,
+      "m1_pct": -6.72,
+      "vol_ratio": 1.16,
+      "flow": 7.68,
+      "stale": false,
+      "rs_pp": 7.21,
+      "signal": "強勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.97,
+       "wtd_pct": -2.38,
+       "vol_ratio": 1.28,
+       "flow": -5.06,
+       "rs_pp": 1.0
+      },
+      "verdict": "反轉"
+     },
+     {
+      "ticker": "ASML",
+      "name": "ASML",
+      "date": "2026-12-11",
+      "close": 1313.11,
+      "day_pct": 5.3,
+      "wtd_pct": -0.77,
+      "m1_pct": -14.42,
+      "vol_ratio": 0.95,
+      "flow": 5.04,
+      "stale": false,
+      "rs_pp": 2.36,
+      "signal": "強勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -4.75,
+       "wtd_pct": -5.77,
+       "vol_ratio": 1.26,
+       "flow": -6.01,
+       "rs_pp": -2.39
+      },
+      "verdict": "減弱"
+     }
+    ],
+    "thu_wtd_pct": -5.94,
+    "verdict": "減弱"
+   },
+   {
+    "key": "defensive",
+    "name": "防禦（金融·必需·食品水）",
+    "day_pct": -0.39,
+    "wtd_pct": -3.19,
+    "m1_pct": -3.85,
+    "vol_ratio": 0.93,
+    "flow": -0.31,
+    "rs_pp": -0.06,
+    "signal": "中性",
+    "members": [
+     {
+      "ticker": "XLF",
+      "name": "XLF",
+      "date": "2026-12-11",
+      "close": 54.31,
+      "day_pct": -0.66,
+      "wtd_pct": -3.79,
+      "m1_pct": -7.37,
+      "vol_ratio": 1.0,
+      "flow": -0.66,
+      "stale": false,
+      "rs_pp": -0.66,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -2.72,
+       "wtd_pct": -3.15,
+       "vol_ratio": 1.31,
+       "flow": -3.55,
+       "rs_pp": 0.23
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "XLP",
+      "name": "XLP",
+      "date": "2026-12-11",
+      "close": 89.28,
+      "day_pct": -0.7,
+      "wtd_pct": -3.61,
+      "m1_pct": -2.37,
+      "vol_ratio": 0.77,
+      "flow": -0.54,
+      "stale": false,
+      "rs_pp": -0.48,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.62,
+       "wtd_pct": -2.93,
+       "vol_ratio": 1.18,
+       "flow": -1.92,
+       "rs_pp": 0.45
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "PHO",
+      "name": "PHO",
+      "date": "2026-12-11",
+      "close": 75.7,
+      "day_pct": 0.53,
+      "wtd_pct": -3.84,
+      "m1_pct": -1.84,
+      "vol_ratio": 1.06,
+      "flow": 0.56,
+      "stale": false,
+      "rs_pp": -0.71,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.2,
+       "wtd_pct": -4.34,
+       "vol_ratio": 3.02,
+       "flow": -9.67,
+       "rs_pp": -0.96
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "KO",
+      "name": "KO",
+      "date": "2026-12-11",
+      "close": 94.18,
+      "day_pct": -1.05,
+      "wtd_pct": -1.61,
+      "m1_pct": -2.94,
+      "vol_ratio": 0.73,
+      "flow": -0.77,
+      "stale": false,
+      "rs_pp": 1.52,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -0.94,
+       "wtd_pct": -0.56,
+       "vol_ratio": 0.92,
+       "flow": -0.86,
+       "rs_pp": 2.82
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "PG",
+      "name": "PG",
+      "date": "2026-12-11",
+      "close": 173.06,
+      "day_pct": -0.39,
+      "wtd_pct": -1.6,
+      "m1_pct": 3.21,
+      "vol_ratio": 0.93,
+      "flow": -0.36,
+      "stale": false,
+      "rs_pp": 1.53,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.59,
+       "wtd_pct": -1.22,
+       "vol_ratio": 0.95,
+       "flow": -1.52,
+       "rs_pp": 2.16
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "JPM",
+      "name": "JPM",
+      "date": "2026-12-11",
+      "close": 302.9,
+      "day_pct": -0.09,
+      "wtd_pct": -4.7,
+      "m1_pct": -11.79,
+      "vol_ratio": 1.1,
+      "flow": -0.1,
+      "stale": false,
+      "rs_pp": -1.57,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.04,
+       "wtd_pct": -4.62,
+       "vol_ratio": 1.31,
+       "flow": -3.98,
+       "rs_pp": -1.24
+      },
+      "verdict": "確認"
+     }
+    ],
+    "thu_wtd_pct": -2.8,
+    "verdict": "確認"
+   },
+   {
+    "key": "energy",
+    "name": "能源",
+    "day_pct": -5.34,
+    "wtd_pct": -6.84,
+    "m1_pct": -8.5,
+    "vol_ratio": 1.78,
+    "flow": -9.52,
+    "rs_pp": -3.71,
+    "signal": "弱勢",
+    "members": [
+     {
+      "ticker": "XLE",
+      "name": "XLE",
+      "date": "2026-12-11",
+      "close": 58.82,
+      "day_pct": -4.81,
+      "wtd_pct": -6.5,
+      "m1_pct": -7.18,
+      "vol_ratio": 2.13,
+      "flow": -10.25,
+      "stale": false,
+      "rs_pp": -3.37,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.64,
+       "wtd_pct": -1.78,
+       "vol_ratio": 1.1,
+       "flow": -1.81,
+       "rs_pp": 1.6
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "XOP",
+      "name": "XOP",
+      "date": "2026-12-11",
+      "close": 157.24,
+      "day_pct": -5.75,
+      "wtd_pct": -8.33,
+      "m1_pct": -12.71,
+      "vol_ratio": 2.25,
+      "flow": -12.95,
+      "stale": false,
+      "rs_pp": -5.2,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.85,
+       "wtd_pct": -2.73,
+       "vol_ratio": 0.94,
+       "flow": -1.75,
+       "rs_pp": 0.65
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "XOM",
+      "name": "XOM",
+      "date": "2026-12-11",
+      "close": 152.54,
+      "day_pct": -5.26,
+      "wtd_pct": -6.01,
+      "m1_pct": -7.92,
+      "vol_ratio": 1.39,
+      "flow": -7.3,
+      "stale": false,
+      "rs_pp": -2.88,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.41,
+       "wtd_pct": -0.79,
+       "vol_ratio": 0.82,
+       "flow": -1.15,
+       "rs_pp": 2.59
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "CVX",
+      "name": "CVX",
+      "date": "2026-12-11",
+      "close": 198.47,
+      "day_pct": -5.53,
+      "wtd_pct": -6.52,
+      "m1_pct": -6.17,
+      "vol_ratio": 1.37,
+      "flow": -7.57,
+      "stale": false,
+      "rs_pp": -3.39,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.08,
+       "wtd_pct": -1.05,
+       "vol_ratio": 1.02,
+       "flow": -1.1,
+       "rs_pp": 2.33
+      },
+      "verdict": "確認"
+     }
+    ],
+    "thu_wtd_pct": -1.59,
+    "verdict": "確認"
+   },
+   {
+    "key": "frontier",
+    "name": "太空·量子·長壽",
+    "day_pct": -2.51,
+    "wtd_pct": -4.0,
+    "m1_pct": -11.34,
+    "vol_ratio": 0.87,
+    "flow": -2.16,
+    "rs_pp": -0.87,
+    "signal": "偏弱",
+    "members": [
+     {
+      "ticker": "UFO",
+      "name": "UFO",
+      "date": "2026-12-11",
+      "close": 39.25,
+      "day_pct": -0.38,
+      "wtd_pct": -1.01,
+      "m1_pct": -6.92,
+      "vol_ratio": 0.9,
+      "flow": -0.34,
+      "stale": false,
+      "rs_pp": 2.12,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -1.28,
+       "wtd_pct": -0.63,
+       "vol_ratio": 0.65,
+       "flow": -0.83,
+       "rs_pp": 2.75
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "RKLB",
+      "name": "RKLB",
+      "date": "2026-12-11",
+      "close": 55.84,
+      "day_pct": -1.46,
+      "wtd_pct": -0.16,
+      "m1_pct": -15.59,
+      "vol_ratio": 0.79,
+      "flow": -1.15,
+      "stale": false,
+      "rs_pp": 2.97,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -2.39,
+       "wtd_pct": 1.32,
+       "vol_ratio": 0.83,
+       "flow": -1.98,
+       "rs_pp": 4.7
+      },
+      "verdict": "反轉"
+     },
+     {
+      "ticker": "IONQ",
+      "name": "IONQ",
+      "date": "2026-12-11",
+      "close": 29.0,
+      "day_pct": -3.4,
+      "wtd_pct": -6.42,
+      "m1_pct": -14.86,
+      "vol_ratio": 0.87,
+      "flow": -2.95,
+      "stale": false,
+      "rs_pp": -3.29,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -6.68,
+       "wtd_pct": -3.13,
+       "vol_ratio": 0.84,
+       "flow": -5.63,
+       "rs_pp": 0.25
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "RGTI",
+      "name": "RGTI",
+      "date": "2026-12-11",
+      "close": 10.27,
+      "day_pct": -3.66,
+      "wtd_pct": -3.79,
+      "m1_pct": -7.56,
+      "vol_ratio": 0.69,
+      "flow": -2.53,
+      "stale": false,
+      "rs_pp": -0.66,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -5.66,
+       "wtd_pct": -0.14,
+       "vol_ratio": 0.84,
+       "flow": -4.77,
+       "rs_pp": 3.24
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "QBTS",
+      "name": "QBTS",
+      "date": "2026-12-11",
+      "close": 8.64,
+      "day_pct": -6.49,
+      "wtd_pct": -9.15,
+      "m1_pct": -18.87,
+      "vol_ratio": 0.97,
+      "flow": -6.32,
+      "stale": false,
+      "rs_pp": -6.02,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -7.32,
+       "wtd_pct": -2.84,
+       "vol_ratio": 0.87,
+       "flow": -6.35,
+       "rs_pp": 0.54
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "LLY",
+      "name": "LLY",
+      "date": "2026-12-11",
+      "close": 1374.86,
+      "day_pct": 0.36,
+      "wtd_pct": -3.46,
+      "m1_pct": -4.23,
+      "vol_ratio": 0.98,
+      "flow": 0.35,
+      "stale": false,
+      "rs_pp": -0.33,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -2.68,
+       "wtd_pct": -3.8,
+       "vol_ratio": 1.0,
+       "flow": -2.67,
+       "rs_pp": -0.42
+      },
+      "verdict": "減弱"
+     }
+    ],
+    "thu_wtd_pct": -1.54,
+    "verdict": "確認"
+   },
+   {
+    "key": "ai_software",
+    "name": "AI 軟體與資安",
+    "day_pct": -1.34,
+    "wtd_pct": -6.22,
+    "m1_pct": 2.59,
+    "vol_ratio": 1.15,
+    "flow": -2.52,
+    "rs_pp": -3.08,
+    "signal": "弱勢",
+    "members": [
+     {
+      "ticker": "IGV",
+      "name": "IGV",
+      "date": "2026-12-11",
+      "close": 97.09,
+      "day_pct": -0.65,
+      "wtd_pct": -3.8,
+      "m1_pct": -5.03,
+      "vol_ratio": 1.02,
+      "flow": -0.66,
+      "stale": false,
+      "rs_pp": -0.67,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.46,
+       "wtd_pct": -3.16,
+       "vol_ratio": 0.89,
+       "flow": -3.08,
+       "rs_pp": 0.22
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "CIBR",
+      "name": "CIBR",
+      "date": "2026-12-11",
+      "close": 106.08,
+      "day_pct": -0.12,
+      "wtd_pct": -4.84,
+      "m1_pct": 10.21,
+      "vol_ratio": 1.0,
+      "flow": -0.12,
+      "stale": false,
+      "rs_pp": -1.71,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.08,
+       "wtd_pct": -4.72,
+       "vol_ratio": 0.96,
+       "flow": -2.96,
+       "rs_pp": -1.34
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "PLTR",
+      "name": "PLTR",
+      "date": "2026-12-11",
+      "close": 179.83,
+      "day_pct": -0.57,
+      "wtd_pct": 1.07,
+      "m1_pct": 4.31,
+      "vol_ratio": 0.94,
+      "flow": -0.53,
+      "stale": false,
+      "rs_pp": 4.2,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -4.0,
+       "wtd_pct": 1.66,
+       "vol_ratio": 0.91,
+       "flow": -3.62,
+       "rs_pp": 5.04
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "CRWD",
+      "name": "CRWD",
+      "date": "2026-12-11",
+      "close": 231.4,
+      "day_pct": -1.35,
+      "wtd_pct": -13.43,
+      "m1_pct": 1.02,
+      "vol_ratio": 0.76,
+      "flow": -1.03,
+      "stale": false,
+      "rs_pp": -10.3,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -4.79,
+       "wtd_pct": -12.25,
+       "vol_ratio": 0.7,
+       "flow": -3.38,
+       "rs_pp": -8.87
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "PANW",
+      "name": "PANW",
+      "date": "2026-12-11",
+      "close": 439.82,
+      "day_pct": 0.16,
+      "wtd_pct": -5.74,
+      "m1_pct": 31.5,
+      "vol_ratio": 0.85,
+      "flow": 0.14,
+      "stale": false,
+      "rs_pp": -2.61,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.67,
+       "wtd_pct": -5.89,
+       "vol_ratio": 0.7,
+       "flow": -2.59,
+       "rs_pp": -2.51
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "NOW",
+      "name": "NOW",
+      "date": "2026-12-11",
+      "close": 75.55,
+      "day_pct": -5.5,
+      "wtd_pct": -10.55,
+      "m1_pct": -26.48,
+      "vol_ratio": 2.35,
+      "flow": -12.9,
+      "stale": false,
+      "rs_pp": -7.42,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -4.8,
+       "wtd_pct": -5.34,
+       "vol_ratio": 1.26,
+       "flow": -6.03,
+       "rs_pp": -1.96
+      },
+      "verdict": "確認"
+     }
+    ],
+    "thu_wtd_pct": -4.95,
+    "verdict": "確認"
+   },
+   {
+    "key": "dc_grid",
+    "name": "資料中心與電網",
+    "day_pct": -0.89,
+    "wtd_pct": -6.47,
+    "m1_pct": -9.55,
+    "vol_ratio": 1.15,
+    "flow": -1.76,
+    "rs_pp": -3.34,
+    "signal": "弱勢",
+    "members": [
+     {
+      "ticker": "GRID",
+      "name": "GRID",
+      "date": "2026-12-11",
+      "close": 152.29,
+      "day_pct": 0.03,
+      "wtd_pct": -5.19,
+      "m1_pct": -6.31,
+      "vol_ratio": 0.8,
+      "flow": 0.02,
+      "stale": false,
+      "rs_pp": -2.06,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.72,
+       "wtd_pct": -5.22,
+       "vol_ratio": 0.86,
+       "flow": -3.2,
+       "rs_pp": -1.84
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "VRT",
+      "name": "VRT",
+      "date": "2026-12-11",
+      "close": 172.29,
+      "day_pct": 1.07,
+      "wtd_pct": -10.05,
+      "m1_pct": -16.53,
+      "vol_ratio": 0.77,
+      "flow": 0.82,
+      "stale": false,
+      "rs_pp": -6.92,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -7.87,
+       "wtd_pct": -11.01,
+       "vol_ratio": 0.96,
+       "flow": -7.52,
+       "rs_pp": -7.63
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "ETN",
+      "name": "ETN",
+      "date": "2026-12-11",
+      "close": 320.37,
+      "day_pct": 0.14,
+      "wtd_pct": -6.54,
+      "m1_pct": -11.16,
+      "vol_ratio": 0.96,
+      "flow": 0.13,
+      "stale": false,
+      "rs_pp": -3.41,
+      "signal": "偏弱",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -4.94,
+       "wtd_pct": -6.67,
+       "vol_ratio": 0.88,
+       "flow": -4.34,
+       "rs_pp": -3.29
+      },
+      "verdict": "減弱"
+     },
+     {
+      "ticker": "PWR",
+      "name": "PWR",
+      "date": "2026-12-11",
+      "close": 596.07,
+      "day_pct": -0.42,
+      "wtd_pct": -8.98,
+      "m1_pct": -1.95,
+      "vol_ratio": 1.16,
+      "flow": -0.49,
+      "stale": false,
+      "rs_pp": -5.85,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -6.52,
+       "wtd_pct": -8.59,
+       "vol_ratio": 0.91,
+       "flow": -5.92,
+       "rs_pp": -5.21
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "CEG",
+      "name": "CEG",
+      "date": "2026-12-11",
+      "close": 225.93,
+      "day_pct": -3.1,
+      "wtd_pct": -8.92,
+      "m1_pct": -17.64,
+      "vol_ratio": 2.02,
+      "flow": -6.26,
+      "stale": false,
+      "rs_pp": -5.79,
+      "signal": "弱勢",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.78,
+       "wtd_pct": -6.0,
+       "vol_ratio": 1.29,
+       "flow": -4.86,
+       "rs_pp": -2.62
+      },
+      "verdict": "確認"
+     },
+     {
+      "ticker": "VST",
+      "name": "VST",
+      "date": "2026-12-11",
+      "close": 125.45,
+      "day_pct": -4.69,
+      "wtd_pct": -2.79,
+      "m1_pct": -5.99,
+      "vol_ratio": 1.53,
+      "flow": -7.17,
+      "stale": false,
+      "rs_pp": 0.34,
+      "signal": "偏強",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.96,
+       "wtd_pct": 1.99,
+       "vol_ratio": 1.25,
+       "flow": -4.96,
+       "rs_pp": 5.37
+      },
+      "verdict": "反轉"
+     },
+     {
+      "ticker": "EQIX",
+      "name": "EQIX",
+      "date": "2026-12-11",
+      "close": 985.81,
+      "day_pct": 0.76,
+      "wtd_pct": -2.83,
+      "m1_pct": -7.24,
+      "vol_ratio": 0.79,
+      "flow": 0.6,
+      "stale": false,
+      "rs_pp": 0.3,
+      "signal": "中性",
+      "thu": {
+       "date": "2026-12-10",
+       "day_pct": -3.66,
+       "wtd_pct": -3.56,
+       "vol_ratio": 0.5,
+       "flow": -1.85,
+       "rs_pp": -0.18
+      },
+      "verdict": "減弱"
+     }
+    ],
+    "thu_wtd_pct": -5.58,
+    "verdict": "確認"
+   }
+  ],
+  "week_dates": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  "week_path": {
+   "SPY": [
+    -0.95,
+    -0.51,
+    -0.46,
+    -3.38,
+    -3.13
+   ],
+   "XLK": [
+    -2.23,
+    -0.78,
+    0.04,
+    -4.11,
+    -2.95
+   ],
+   "XLC": [
+    1.74,
+    3.46,
+    3.06,
+    1.39,
+    2.73
+   ],
+   "XLY": [
+    -2.18,
+    -2.3,
+    -2.7,
+    -4.66,
+    -3.9
+   ],
+   "XLF": [
+    -0.35,
+    -0.14,
+    -0.44,
+    -3.15,
+    -3.79
+   ],
+   "XLV": [
+    -0.02,
+    -0.15,
+    -0.85,
+    -3.1,
+    -3.19
+   ],
+   "XLI": [
+    -2.19,
+    -2.27,
+    -1.21,
+    -4.8,
+    -4.17
+   ],
+   "XLE": [
+    -0.67,
+    -0.4,
+    -0.14,
+    -1.78,
+    -6.5
+   ],
+   "XLB": [
+    -1.65,
+    -2.78,
+    -1.54,
+    -5.4,
+    -5.19
+   ],
+   "XLP": [
+    -0.18,
+    -0.69,
+    -1.33,
+    -2.93,
+    -3.61
+   ],
+   "XLU": [
+    -0.56,
+    -1.55,
+    -1.55,
+    -3.45,
+    -5.85
+   ],
+   "XLRE": [
+    -0.38,
+    -0.65,
+    -0.36,
+    -2.23,
+    -1.78
+   ]
+  },
+  "macro": [
+   {
+    "ticker": "^VIX",
+    "name": "VIX 恐慌指數",
+    "value": 23.25,
+    "day_pct": -11.36,
+    "wtd_pct": 7.29
+   },
+   {
+    "ticker": "^TNX",
+    "name": "美10年債殖利率",
+    "value": 4.883,
+    "day_pct": -0.93,
+    "wtd_pct": -2.77,
+    "day_bp": -4.6
+   },
+   {
+    "ticker": "DX-Y.NYB",
+    "name": "美元指數",
+    "value": 105.493,
+    "day_pct": -0.17,
+    "wtd_pct": 0.57
+   },
+   {
+    "ticker": "CL=F",
+    "name": "WTI 原油",
+    "value": 76.95,
+    "day_pct": -6.06,
+    "wtd_pct": -7.46
+   },
+   {
+    "ticker": "GC=F",
+    "name": "黃金",
+    "value": 3753.3999,
+    "day_pct": 0.2,
+    "wtd_pct": -0.79
+   }
+  ]
+ },
+ "taiwan": {
+  "date": "2026-12-10",
+  "relation": "before",
+  "reacts_to_us": "2026-12-09",
+  "indices": [
+   {
+    "ticker": "^TWII",
+    "name": "加權指數",
+    "date": "2026-12-10",
+    "close": 38880.1211,
+    "day_pct": 0.64,
+    "wtd_pct": -5.09,
+    "m1_pct": -12.15,
+    "vol_ratio": 0.68,
+    "flow": 0.43,
+    "stale": false
+   }
+  ],
+  "usdtwd": {
+   "date": "2026-12-10",
+   "close": 32.999,
+   "day_pct": 0.12,
+   "wtd_pct": 0.25,
+   "m1_pct": 0.14,
+   "vol_ratio": null,
+   "flow": null,
+   "stale": false
+  },
+  "adr_premium": [
+   {
+    "date": "2026-10-16",
+    "premium_pct": 10.26
+   },
+   {
+    "date": "2026-10-19",
+    "premium_pct": 12.5
+   },
+   {
+    "date": "2026-10-20",
+    "premium_pct": 14.84
+   },
+   {
+    "date": "2026-10-21",
+    "premium_pct": 16.3
+   },
+   {
+    "date": "2026-10-22",
+    "premium_pct": 11.94
+   },
+   {
+    "date": "2026-10-23",
+    "premium_pct": 14.42
+   },
+   {
+    "date": "2026-10-27",
+    "premium_pct": 18.47
+   },
+   {
+    "date": "2026-10-28",
+    "premium_pct": 17.56
+   },
+   {
+    "date": "2026-10-29",
+    "premium_pct": 15.83
+   },
+   {
+    "date": "2026-10-30",
+    "premium_pct": 11.64
+   },
+   {
+    "date": "2026-11-02",
+    "premium_pct": 11.59
+   },
+   {
+    "date": "2026-11-03",
+    "premium_pct": 14.97
+   },
+   {
+    "date": "2026-11-04",
+    "premium_pct": 14.66
+   },
+   {
+    "date": "2026-11-05",
+    "premium_pct": 3.5
+   },
+   {
+    "date": "2026-11-06",
+    "premium_pct": 16.47
+   },
+   {
+    "date": "2026-11-09",
+    "premium_pct": 13.95
+   },
+   {
+    "date": "2026-11-10",
+    "premium_pct": 13.81
+   },
+   {
+    "date": "2026-11-11",
+    "premium_pct": 13.77
+   },
+   {
+    "date": "2026-11-12",
+    "premium_pct": 13.91
+   },
+   {
+    "date": "2026-11-13",
+    "premium_pct": 11.8
+   },
+   {
+    "date": "2026-11-16",
+    "premium_pct": 10.88
+   },
+   {
+    "date": "2026-11-17",
+    "premium_pct": 9.3
+   },
+   {
+    "date": "2026-11-18",
+    "premium_pct": 9.76
+   },
+   {
+    "date": "2026-11-19",
+    "premium_pct": 10.44
+   },
+   {
+    "date": "2026-11-20",
+    "premium_pct": 5.28
+   },
+   {
+    "date": "2026-11-23",
+    "premium_pct": 18.08
+   },
+   {
+    "date": "2026-11-24",
+    "premium_pct": 2.9
+   },
+   {
+    "date": "2026-11-25",
+    "premium_pct": 4.86
+   },
+   {
+    "date": "2026-11-27",
+    "premium_pct": 6.73
+   },
+   {
+    "date": "2026-11-30",
+    "premium_pct": 5.74
+   },
+   {
+    "date": "2026-12-01",
+    "premium_pct": 9.11
+   },
+   {
+    "date": "2026-12-02",
+    "premium_pct": 5.59
+   },
+   {
+    "date": "2026-12-03",
+    "premium_pct": 7.11
+   },
+   {
+    "date": "2026-12-04",
+    "premium_pct": 4.43
+   },
+   {
+    "date": "2026-12-07",
+    "premium_pct": 5.25
+   },
+   {
+    "date": "2026-12-08",
+    "premium_pct": 4.53
+   },
+   {
+    "date": "2026-12-09",
+    "premium_pct": 6.19
+   },
+   {
+    "date": "2026-12-10",
+    "premium_pct": 1.42
+   },
+   {
+    "date": "2026-12-11",
+    "premium_pct": 8.82
+   }
+  ],
+  "mapping": [
+   {
+    "key": "semis",
+    "us_name": "半導體",
+    "us_ref_date": "2026-12-09",
+    "us_day_pct": 3.18,
+    "us_wtd_pct": -1.79,
+    "tw_name": "台股半導體",
+    "tw_day_pct": 2.17,
+    "tw_wtd_pct": -4.73,
+    "members": [
+     {
+      "ticker": "2330.TW",
+      "close": 2110.0,
+      "day_pct": -0.14,
+      "wtd_pct": -6.33,
+      "vol_ratio": 0.58,
+      "stale": false
+     },
+     {
+      "ticker": "2454.TW",
+      "close": 3795.0,
+      "day_pct": 5.27,
+      "wtd_pct": -1.43,
+      "vol_ratio": 0.48,
+      "stale": false
+     },
+     {
+      "ticker": "2303.TW",
+      "close": 88.1,
+      "day_pct": 1.85,
+      "wtd_pct": -3.72,
+      "vol_ratio": 0.43,
+      "stale": false
+     },
+     {
+      "ticker": "3711.TW",
+      "close": 536.0,
+      "day_pct": 1.71,
+      "wtd_pct": -7.43,
+      "vol_ratio": 0.51,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "megacap",
+    "us_name": "科技巨頭",
+    "us_ref_date": "2026-12-09",
+    "us_day_pct": -1.34,
+    "us_wtd_pct": -3.45,
+    "tw_name": "台股 AI 伺服器",
+    "tw_day_pct": -0.26,
+    "tw_wtd_pct": -3.58,
+    "members": [
+     {
+      "ticker": "2382.TW",
+      "close": 268.0,
+      "day_pct": -0.19,
+      "wtd_pct": -0.74,
+      "vol_ratio": 0.4,
+      "stale": false
+     },
+     {
+      "ticker": "2317.TW",
+      "close": 213.0,
+      "day_pct": -1.16,
+      "wtd_pct": -4.48,
+      "vol_ratio": 0.56,
+      "stale": false
+     },
+     {
+      "ticker": "3231.TW",
+      "close": 156.5,
+      "day_pct": 0.64,
+      "wtd_pct": -4.57,
+      "vol_ratio": 0.62,
+      "stale": false
+     },
+     {
+      "ticker": "6669.TW",
+      "close": 1480.0,
+      "day_pct": -0.34,
+      "wtd_pct": -4.52,
+      "vol_ratio": 0.57,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "dc_grid",
+    "us_name": "資料中心與電網",
+    "us_ref_date": "2026-12-09",
+    "us_day_pct": 2.5,
+    "us_wtd_pct": -6.47,
+    "tw_name": "台股重電·散熱",
+    "tw_day_pct": 0.87,
+    "tw_wtd_pct": -5.14,
+    "members": [
+     {
+      "ticker": "1513.TW",
+      "close": 137.5,
+      "day_pct": 0.73,
+      "wtd_pct": -1.08,
+      "vol_ratio": 0.36,
+      "stale": false
+     },
+     {
+      "ticker": "1519.TW",
+      "close": 494.5,
+      "day_pct": 0.41,
+      "wtd_pct": -10.09,
+      "vol_ratio": 0.36,
+      "stale": false
+     },
+     {
+      "ticker": "1503.TW",
+      "close": 162.0,
+      "day_pct": 1.25,
+      "wtd_pct": -1.82,
+      "vol_ratio": 0.27,
+      "stale": false
+     },
+     {
+      "ticker": "3017.TW",
+      "close": 2535.0,
+      "day_pct": -0.39,
+      "wtd_pct": -11.21,
+      "vol_ratio": 0.68,
+      "stale": false
+     },
+     {
+      "ticker": "3324.TWO",
+      "close": 906.0,
+      "day_pct": 2.37,
+      "wtd_pct": -1.52,
+      "vol_ratio": 1.14,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "ai_software",
+    "us_name": "AI 軟體與資安",
+    "us_ref_date": "2026-12-09",
+    "us_day_pct": -1.97,
+    "us_wtd_pct": -6.22,
+    "tw_name": "台股網通",
+    "tw_day_pct": 1.51,
+    "tw_wtd_pct": 7.67,
+    "members": [
+     {
+      "ticker": "2345.TW",
+      "close": 1685.0,
+      "day_pct": 1.51,
+      "wtd_pct": 7.67,
+      "vol_ratio": 1.66,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "defensive",
+    "us_name": "防禦（金融·必需·食品水）",
+    "us_ref_date": "2026-12-09",
+    "us_day_pct": -0.3,
+    "us_wtd_pct": -3.19,
+    "tw_name": "台股金融",
+    "tw_day_pct": 0.66,
+    "tw_wtd_pct": -3.99,
+    "members": [
+     {
+      "ticker": "2881.TW",
+      "close": 123.0,
+      "day_pct": 0.0,
+      "wtd_pct": -5.75,
+      "vol_ratio": 0.52,
+      "stale": false
+     },
+     {
+      "ticker": "2882.TW",
+      "close": 95.6,
+      "day_pct": 2.14,
+      "wtd_pct": -1.04,
+      "vol_ratio": 0.4,
+      "stale": false
+     },
+     {
+      "ticker": "2891.TW",
+      "close": 60.3,
+      "day_pct": -0.17,
+      "wtd_pct": -5.19,
+      "vol_ratio": 0.63,
+      "stale": false
+     }
+    ]
+   }
+  ],
+  "foreign_flows": [
+   {
+    "date": "2026-12-10",
+    "foreign_net_e8": -82.98,
+    "detail": {
+     "自營商(自行買賣)": -8.79,
+     "自營商(避險)": 4.21,
+     "投信": 18.43,
+     "外資及陸資(不含外資自營商)": -82.98,
+     "外資自營商": 0.0,
+     "合計": -69.14
+    }
+   },
+   {
+    "date": "2026-12-09",
+    "foreign_net_e8": -357.31,
+    "detail": {
+     "自營商(自行買賣)": -9.01,
+     "自營商(避險)": -8.54,
+     "投信": 21.49,
+     "外資及陸資(不含外資自營商)": -357.31,
+     "外資自營商": 0.0,
+     "合計": -353.37
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "foreign_net_e8": -249.46,
+    "detail": {
+     "自營商(自行買賣)": 10.0,
+     "自營商(避險)": 8.16,
+     "投信": -50.83,
+     "外資及陸資(不含外資自營商)": -249.46,
+     "外資自營商": 0.0,
+     "合計": -282.13
+    }
+   },
+   {
+    "date": "2026-12-07",
+    "foreign_net_e8": -107.07,
+    "detail": {
+     "自營商(自行買賣)": -11.26,
+     "自營商(避險)": -21.2,
+     "投信": -67.25,
+     "外資及陸資(不含外資自營商)": -107.07,
+     "外資自營商": 0.0,
+     "合計": -206.77
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "foreign_net_e8": -412.18,
+    "detail": {
+     "自營商(自行買賣)": -27.46,
+     "自營商(避險)": -21.75,
+     "投信": 74.05,
+     "外資及陸資(不含外資自營商)": -412.18,
+     "外資自營商": 0.0,
+     "合計": -387.34
+    }
+   }
+  ]
+ },
+ "liquidity": {
+  "generated_at": "2026-12-11T22:48:35Z",
+  "log": [
+   "H.4.1 週別 68（本次補抓 0），最新週 2026-12-09"
+  ],
+  "qra_key": "2026-11",
+  "h41": {
+   "week": "2026-12-09",
+   "prev_week": "2026-12-02",
+   "weeks_in_history": 68,
+   "cards": [
+    {
+     "key": "reserves",
+     "name": "銀行準備金",
+     "avg": 2992.3,
+     "wed": 3042.9,
+     "chg_wk": 86.9,
+     "chg_wed": 131.7,
+     "chg_yr": 60.2,
+     "pct": 61.0,
+     "signal": "正常",
+     "note": "★ 一年分布：第 20 百分位以下▲、第 5 百分位以下■；單週減少 ≥500 億美元也列▲"
+    },
+    {
+     "key": "tga",
+     "name": "TGA 財政部帳戶",
+     "avg": 867.5,
+     "wed": 823.0,
+     "chg_wk": -95.2,
+     "chg_wed": -121.6,
+     "chg_yr": 8.6,
+     "pct": 34.0,
+     "signal": "正常",
+     "note": "★ 一年分布：第 80 百分位以上▲、第 95 百分位以上■"
+    },
+    {
+     "key": "rrp_others",
+     "name": "國內逆回購（Others）",
+     "avg": 0.6,
+     "wed": 0.3,
+     "chg_wk": 0.1,
+     "chg_wed": -0.6,
+     "chg_yr": -1.8,
+     "pct": null,
+     "signal": "注意",
+     "note": "☆ 低於 1,000 億美元▲（緩衝幾乎耗盡）"
+    },
+    {
+     "key": "primary",
+     "name": "貼現窗口 Primary credit",
+     "avg": 8.7,
+     "wed": 8.9,
+     "chg_wk": -0.6,
+     "chg_wed": -0.3,
+     "chg_yr": 0.8,
+     "pct": null,
+     "signal": "注意",
+     "note": "☆ <50 億●、50–150 億▲、≥150 億■"
+    },
+    {
+     "key": "secondary",
+     "name": "Secondary credit",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": -0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "正常",
+     "note": "☆ 只要不為 0 即■"
+    },
+    {
+     "key": "swaps",
+     "name": "央行美元交換",
+     "avg": 0.1,
+     "wed": 0.1,
+     "chg_wk": -0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.1,
+     "pct": null,
+     "signal": "正常",
+     "note": "☆ <10 億●、10–50 億▲、≥50 億■"
+    },
+    {
+     "key": "repo_fima",
+     "name": "FIMA 回購",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": -0.0,
+     "pct": null,
+     "signal": "注意",
+     "note": "☆ 0 正常，大於 0▲"
+    },
+    {
+     "key": "repo_others",
+     "name": "常備回購 SRF 等",
+     "avg": 0.2,
+     "wed": 0.0,
+     "chg_wk": -20.9,
+     "chg_wed": -2.6,
+     "chg_yr": 0.1,
+     "pct": null,
+     "signal": "正常",
+     "note": "☆ 接近 0●，達 10 億美元以上▲"
+    },
+    {
+     "key": "bills",
+     "name": "聯準會持有 Bills",
+     "avg": 591.9,
+     "wed": 594.7,
+     "chg_wk": 5.5,
+     "chg_wed": 5.3,
+     "chg_yr": 396.5,
+     "pct": null,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "key": "custody_ust",
+     "name": "外國機構保管公債",
+     "avg": 2516.3,
+     "wed": 2522.4,
+     "chg_wk": -13.9,
+     "chg_wed": -5.6,
+     "chg_yr": -255.2,
+     "pct": null,
+     "signal": "方向",
+     "note": "○ 只記方向；持續減少▲"
+    }
+   ],
+   "rows": [
+    {
+     "key": "fed_credit",
+     "name": "聯準會信用供給 Reserve Bank credit",
+     "avg": 6692.9,
+     "wed": 6696.8,
+     "chg_wk": -14.7,
+     "chg_wed": 5.4,
+     "chg_yr": 202.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "supply",
+     "name": "供給因素合計",
+     "avg": 6791.2,
+     "wed": 6795.1,
+     "chg_wk": -14.8,
+     "chg_wed": 5.3,
+     "chg_yr": 202.5,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "ust",
+     "name": "美國公債",
+     "avg": 4599.5,
+     "wed": 4602.3,
+     "chg_wk": 5.7,
+     "chg_wed": 5.4,
+     "chg_yr": 410.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "bills",
+     "name": "Bills 短期公債",
+     "avg": 591.9,
+     "wed": 594.7,
+     "chg_wk": 5.5,
+     "chg_wed": 5.3,
+     "chg_yr": 396.5,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "nb_nominal",
+     "name": "名目 Notes 與 Bonds",
+     "avg": 3618.8,
+     "wed": 3618.8,
+     "chg_wk": -1.1,
+     "chg_wed": 0.0,
+     "chg_yr": 48.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "tips",
+     "name": "TIPS",
+     "avg": 279.6,
+     "wed": 279.6,
+     "chg_wk": 1.1,
+     "chg_wed": 0.0,
+     "chg_yr": -30.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "mbs",
+     "name": "MBS",
+     "avg": 1869.6,
+     "wed": 1869.6,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": -184.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "repo_fima",
+     "name": "回購：FIMA",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": -0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "repo_others",
+     "name": "回購：其他（SRF 等）",
+     "avg": 0.2,
+     "wed": 0.0,
+     "chg_wk": -20.9,
+     "chg_wed": -2.6,
+     "chg_yr": 0.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "primary",
+     "name": "Primary credit",
+     "avg": 8.7,
+     "wed": 8.9,
+     "chg_wk": -0.6,
+     "chg_wed": -0.3,
+     "chg_yr": 0.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "secondary",
+     "name": "Secondary credit",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": -0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "seasonal",
+     "name": "Seasonal credit",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": -0.0,
+     "chg_wed": 0.0,
+     "chg_yr": -0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "swaps",
+     "name": "央行美元交換",
+     "avg": 0.1,
+     "wed": 0.1,
+     "chg_wk": -0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "currency",
+     "name": "流通現金",
+     "avg": 2518.6,
+     "wed": 2520.9,
+     "chg_wk": 2.7,
+     "chg_wed": 2.0,
+     "chg_yr": 91.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "rrp",
+     "name": "逆回購合計",
+     "avg": 332.3,
+     "wed": 329.9,
+     "chg_wk": -2.1,
+     "chg_wed": -4.3,
+     "chg_yr": 7.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "rrp_foreign",
+     "name": "逆回購：海外官方",
+     "avg": 331.8,
+     "wed": 329.6,
+     "chg_wk": -2.2,
+     "chg_wed": -3.7,
+     "chg_yr": 9.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "rrp_others",
+     "name": "逆回購：國內 Others",
+     "avg": 0.6,
+     "wed": 0.3,
+     "chg_wk": 0.1,
+     "chg_wed": -0.6,
+     "chg_yr": -1.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "term_dep",
+     "name": "定期存款",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "tga",
+     "name": "TGA",
+     "avg": 867.5,
+     "wed": 823.0,
+     "chg_wk": -95.2,
+     "chg_wed": -121.6,
+     "chg_yr": 8.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "dep_foreign",
+     "name": "海外官方存款",
+     "avg": 9.5,
+     "wed": 9.5,
+     "chg_wk": -0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "dep_other",
+     "name": "其他存款",
+     "avg": 242.9,
+     "wed": 239.8,
+     "chg_wk": -9.9,
+     "chg_wed": -5.5,
+     "chg_yr": 18.7,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "other_liab",
+     "name": "其他負債與資本",
+     "avg": -172.2,
+     "wed": -171.3,
+     "chg_wk": 2.7,
+     "chg_wed": 3.0,
+     "chg_yr": 16.4,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "reserves",
+     "name": "準備金",
+     "avg": 2992.3,
+     "wed": 3042.9,
+     "chg_wk": 86.9,
+     "chg_wed": 131.7,
+     "chg_yr": 60.2,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    }
+   ],
+   "memo": [
+    {
+     "key": "custody",
+     "name": "外國機構保管證券合計",
+     "avg": 2784.5,
+     "wed": 2790.7,
+     "chg_wk": -13.7,
+     "chg_wed": -5.5,
+     "chg_yr": -296.5,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "custody_ust",
+     "name": "其中：可交易美國公債",
+     "avg": 2516.3,
+     "wed": 2522.4,
+     "chg_wk": -13.9,
+     "chg_wed": -5.6,
+     "chg_yr": -255.2,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "custody_agency",
+     "name": "其中：機構債與 MBS",
+     "avg": 195.1,
+     "wed": 195.1,
+     "chg_wk": -0.0,
+     "chg_wed": -0.0,
+     "chg_yr": -35.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "custody_other",
+     "name": "其中：其他",
+     "avg": 73.1,
+     "wed": 73.2,
+     "chg_wk": 0.2,
+     "chg_wed": 0.2,
+     "chg_yr": -5.5,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "sec_lent",
+     "name": "借出證券（隔夜）",
+     "avg": 39.2,
+     "wed": 42.6,
+     "chg_wk": 3.5,
+     "chg_wed": -1.6,
+     "chg_yr": 6.5,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    }
+   ],
+   "waterfall": [
+    {
+     "name": "聯準會供給",
+     "impact": -14.8
+    },
+    {
+     "name": "TGA",
+     "impact": 95.2
+    },
+    {
+     "name": "其他存款等",
+     "impact": 9.9
+    },
+    {
+     "name": "現金",
+     "impact": -2.7
+    },
+    {
+     "name": "逆回購",
+     "impact": 2.1
+    },
+    {
+     "name": "其他負債與資本",
+     "impact": -2.7
+    },
+    {
+     "name": "合計 準備金",
+     "impact": 86.9,
+     "total": true
+    }
+   ],
+   "net_liquidity": {
+    "total_assets_wed": 6743.1,
+    "total_assets_chg": 5.3,
+    "level": 5590.2,
+    "level_domestic": 5919.8,
+    "chg": 131.2,
+    "chg_domestic": 127.6,
+    "simple_chg": 80.2,
+    "simple_chg_prev": -46.7,
+    "formula": "淨流動性＝總資產（週三）－TGA（週三）－逆回購（週三）；簡易流動性變化＝Δ供給－ΔTGA－Δ國內逆回購（週平均）"
+   },
+   "trend": [
+    {
+     "week": "2026-11-18",
+     "reserves": 2979.7,
+     "reserves_chg": 19.1,
+     "tga": 916.6,
+     "tga_chg": 2.2,
+     "rrp": 324.4,
+     "rrp_chg": -12.1,
+     "total_assets": 6741.5,
+     "signal": "正常"
+    },
+    {
+     "week": "2026-11-25",
+     "reserves": 2963.7,
+     "reserves_chg": -16.0,
+     "tga": 902.0,
+     "tga_chg": -14.6,
+     "rrp": 320.0,
+     "rrp_chg": -4.4,
+     "total_assets": 6732.0,
+     "signal": "正常"
+    },
+    {
+     "week": "2026-12-02",
+     "reserves": 2905.4,
+     "reserves_chg": -58.2,
+     "tga": 962.7,
+     "tga_chg": 60.7,
+     "rrp": 334.4,
+     "rrp_chg": 14.4,
+     "total_assets": 6737.8,
+     "signal": "注意"
+    },
+    {
+     "week": "2026-12-09",
+     "reserves": 2992.3,
+     "reserves_chg": 86.9,
+     "tga": 867.5,
+     "tga_chg": -95.2,
+     "rrp": 332.3,
+     "rrp_chg": -2.1,
+     "total_assets": 6743.1,
+     "signal": "正常"
+    }
+   ],
+   "direction": [
+    {
+     "name": "銀行準備金",
+     "chg_wed": 131.7,
+     "chg_avg": 86.9,
+     "verdict": "方向一致"
+    },
+    {
+     "name": "TGA",
+     "chg_wed": -121.6,
+     "chg_avg": -95.2,
+     "verdict": "方向一致"
+    },
+    {
+     "name": "逆回購總額",
+     "chg_wed": -4.3,
+     "chg_avg": -2.1,
+     "verdict": "方向一致"
+    },
+    {
+     "name": "聯準會供給",
+     "chg_wed": 5.3,
+     "chg_avg": -14.8,
+     "verdict": "方向不同，趨勢以週平均判讀"
+    },
+    {
+     "name": "MBS",
+     "chg_wed": 0.0,
+     "chg_avg": 0.0,
+     "verdict": "方向一致"
+    }
+   ],
+   "maturity": [
+    {
+     "bucket": "15 天內",
+     "holdings": 117.9,
+     "share": 2.6,
+     "weekly_change": 5.0
+    },
+    {
+     "bucket": "16–90 天",
+     "holdings": 456.4,
+     "share": 9.9,
+     "weekly_change": -3.3
+    },
+    {
+     "bucket": "91 天–1 年",
+     "holdings": 501.5,
+     "share": 10.9,
+     "weekly_change": 3.5
+    },
+    {
+     "bucket": "1–5 年",
+     "holdings": 1426.9,
+     "share": 31.0,
+     "weekly_change": 0.1
+    },
+    {
+     "bucket": "5–10 年",
+     "holdings": 465.9,
+     "share": 10.1,
+     "weekly_change": 0.0
+    },
+    {
+     "bucket": "10 年以上",
+     "holdings": 1633.7,
+     "share": 35.5,
+     "weekly_change": 0.1
+    }
+   ],
+   "maturity_note": "一年內到期 1075.8，占 23.4%（計算）",
+   "tga_scenarios": [
+    {
+     "name": "A 過峰後下降",
+     "path": "降至財政部年底假設 850",
+     "tga_change": 27.0,
+     "reserves_end": 3015.9,
+     "pct": 70.0,
+     "signal": "正常"
+    },
+    {
+     "name": "B 繼續累積",
+     "path": "升至財政部高峰估計上緣 1,075",
+     "tga_change": 252.0,
+     "reserves_end": 2790.9,
+     "pct": 0.0,
+     "signal": "警告"
+    },
+    {
+     "name": "C 橫盤",
+     "path": "維持目前水準",
+     "tga_change": 0.0,
+     "reserves_end": 3042.9,
+     "pct": 84.0,
+     "signal": "正常"
+    }
+   ],
+   "reserves_range": {
+    "min": 2848.0,
+    "max": 3142.7,
+    "p5": 2862.6,
+    "p20": 2924.9
+   }
+  },
+  "rate_ladder": {
+   "target": [
+    4.0,
+    4.25
+   ],
+   "items": [
+    {
+     "name": "隔夜逆回購 ON RRP（下限）",
+     "rate": 4.0,
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "有效聯邦基金利率 EFFR",
+     "rate": 4.14,
+     "date": "2026-12-10",
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "準備金餘額利率 IORB",
+     "rate": 4.15,
+     "src": "計算：目標區間上限 -0.10（依 FOMC 執行說明慣例）"
+    },
+    {
+     "name": "SOFR",
+     "rate": 4.15,
+     "date": "2026-12-10",
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "常備回購 SRF（上限）",
+     "rate": 4.25,
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "1 個月期 T-bill",
+     "rate": 4.18,
+     "date": "2026-12-11",
+     "src": "財政部（約當殖利率）"
+    },
+    {
+     "name": "3 個月期 T-bill",
+     "rate": 4.36,
+     "date": "2026-12-11",
+     "src": "財政部（約當殖利率）"
+    }
+   ]
+  },
+  "rates": [
+   {
+    "name": "美國 3 個月期公債",
+    "group": "利率結構",
+    "value": 4.37,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": 3.0,
+    "chg_unit": "bp",
+    "pct": 100.0,
+    "lo": 3.62,
+    "hi": 4.38,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "美國 6 個月期公債",
+    "group": "利率結構",
+    "value": 4.55,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": 4.0,
+    "chg_unit": "bp",
+    "pct": 100.0,
+    "lo": 3.56,
+    "hi": 4.55,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "美國 2 年期公債",
+    "group": "利率結構",
+    "value": 4.74,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -5.0,
+    "chg_unit": "bp",
+    "pct": 86.0,
+    "lo": 3.38,
+    "hi": 4.92,
+    "signal": "注意",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "美國 10 年期公債",
+    "group": "利率結構",
+    "value": 4.88,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -13.0,
+    "chg_unit": "bp",
+    "pct": 76.0,
+    "lo": 3.97,
+    "hi": 5.31,
+    "signal": "正常",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "美國 30 年期公債",
+    "group": "利率結構",
+    "value": 5.26,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -11.0,
+    "chg_unit": "bp",
+    "pct": 74.0,
+    "lo": 4.64,
+    "hi": 5.67,
+    "signal": "正常",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "10 年－3 個月利差",
+    "group": "利率結構",
+    "value": 0.51,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -16.0,
+    "chg_unit": "bp",
+    "pct": 14.0,
+    "lo": 0.3,
+    "hi": 1.09,
+    "signal": "正常",
+    "note": "☆ 低於 0 為倒掛"
+   },
+   {
+    "name": "10 年－2 年利差",
+    "group": "利率結構",
+    "value": 0.14,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -8.0,
+    "chg_unit": "bp",
+    "pct": 1.0,
+    "lo": 0.14,
+    "hi": 0.74,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "實質利率 10 年 TIPS",
+    "group": "利率結構",
+    "value": 2.79,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -11.0,
+    "chg_unit": "bp",
+    "pct": 88.0,
+    "lo": 1.72,
+    "hi": 2.95,
+    "signal": "注意",
+    "note": "☆ 超過 2% 壓抑成長股"
+   },
+   {
+    "name": "預期通膨 10 年 BEI（計算）",
+    "group": "利率結構",
+    "value": 2.09,
+    "unit": "%",
+    "date": "2026-12-11",
+    "chg_wk": -2.0,
+    "chg_unit": "bp",
+    "pct": 0.0,
+    "lo": 2.09,
+    "hi": 2.5,
+    "signal": "正常",
+    "note": "☆ 2–2.5% 正常；＝名目 10 年－實質 10 年"
+   },
+   {
+    "name": "SOFR－IORB（bp）",
+    "group": "資金市場",
+    "value": 0.0,
+    "unit": "bp",
+    "date": "2026-12-10",
+    "chg_wk": -3.0,
+    "chg_unit": "abs",
+    "pct": 67.0,
+    "lo": -15.0,
+    "hi": 22.0,
+    "signal": "正常",
+    "note": "★ 一年分布＋☆ 5bp 以上▲，取較保守者；IORB＝目標上限 −0.10（計算）"
+   },
+   {
+    "name": "國內 ON RRP 每日（十億美元）",
+    "group": "資金市場",
+    "value": 0.4,
+    "unit": "B",
+    "date": "2026-12-11",
+    "chg_wk": -0.1,
+    "chg_unit": "abs",
+    "pct": 25.0,
+    "lo": 0.0,
+    "hi": 106.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "常備回購每日（十億美元）",
+    "group": "資金市場",
+    "value": 0.0,
+    "unit": "B",
+    "date": "2026-12-11",
+    "chg_wk": 0.0,
+    "chg_unit": "abs",
+    "pct": 55.0,
+    "lo": 0.0,
+    "hi": 41.67,
+    "signal": "正常",
+    "note": "☆ 達 10 億美元▲"
+   },
+   {
+    "name": "NFCI 芝加哥聯準銀行",
+    "group": "金融情勢",
+    "value": -0.518,
+    "unit": "",
+    "date": "2026-04-24",
+    "chg_wk": -0.02,
+    "chg_unit": "abs",
+    "pct": 51.0,
+    "lo": -0.566,
+    "hi": -0.396,
+    "signal": "方向",
+    "note": "★ 一年分布；☆ −0.5～0 屬寬鬆、正值偏緊；⚠ 資料停在 2026-04-24，來源未更新，暫不判定"
+   },
+   {
+    "name": "高收益債利差",
+    "group": "FRED（選用）",
+    "value": 3.76,
+    "unit": "%",
+    "date": "2026-12-10",
+    "chg_wk": 28.0,
+    "chg_unit": "bp",
+    "pct": 99.0,
+    "lo": 2.6,
+    "hi": 3.77,
+    "signal": "警告",
+    "note": "★＋☆ 2.9–3.5% 注意區"
+   },
+   {
+    "name": "投資等級債利差",
+    "group": "FRED（選用）",
+    "value": 0.97,
+    "unit": "%",
+    "date": "2026-12-10",
+    "chg_wk": 4.0,
+    "chg_unit": "bp",
+    "pct": 98.0,
+    "lo": 0.73,
+    "hi": 0.99,
+    "signal": "警告",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "STLFSI4 聖路易聯準銀行",
+    "group": "FRED（選用）",
+    "value": -0.452,
+    "unit": "",
+    "date": "2026-12-04",
+    "chg_wk": -0.31,
+    "chg_unit": "abs",
+    "pct": 79.0,
+    "lo": -0.947,
+    "hi": -0.069,
+    "signal": "正常",
+    "note": "☆ 低於 0 無壓力"
+   },
+   {
+    "name": "聯準會遞延資產（十億美元）",
+    "group": "FRED（選用）",
+    "value": -229.6,
+    "unit": "B",
+    "date": "2026-12-09",
+    "chg_wk": 0.4,
+    "chg_unit": "abs",
+    "pct": 100.0,
+    "lo": -245.9,
+    "hi": -229.6,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "M2 貨幣供給（十億美元）",
+    "group": "FRED（選用）",
+    "value": 23489.0,
+    "unit": "B",
+    "date": "2026-11-02",
+    "chg_wk": 120.0,
+    "chg_unit": "abs",
+    "pct": 98.0,
+    "lo": 22192.0,
+    "hi": 23512.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "工商業貸款 C&I（十億美元）",
+    "group": "FRED（選用）",
+    "value": 3014.0,
+    "unit": "B",
+    "date": "2026-11-01",
+    "chg_wk": 18.0,
+    "chg_unit": "abs",
+    "pct": 100.0,
+    "lo": 2709.0,
+    "hi": 3014.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "初領失業救濟金（人）",
+    "group": "FRED（選用）",
+    "value": 193000.0,
+    "unit": "",
+    "date": "2026-12-05",
+    "chg_wk": 12000.0,
+    "chg_unit": "abs",
+    "pct": 11.0,
+    "lo": 181000.0,
+    "hi": 235000.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   }
+  ],
+  "market": {
+   "credit": [
+    {
+     "name": "HYG/SHY",
+     "group": "信用",
+     "value": 0.9348,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -0.005,
+     "chg_unit": "abs",
+     "pct": 1.0,
+     "lo": 0.9334,
+     "hi": 0.9667,
+     "signal": "警告",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "垃圾債 JNK",
+     "group": "信用",
+     "value": 91.11,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -0.42,
+     "chg_unit": "abs",
+     "pct": 9.0,
+     "lo": 89.99,
+     "hi": 93.99,
+     "signal": "注意",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "區域銀行 KRE",
+     "group": "信用",
+     "value": 62.54,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -4.23,
+     "chg_unit": "abs",
+     "pct": 3.0,
+     "lo": 61.55,
+     "hi": 77.49,
+     "signal": "警告",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "長天期公債 TLT",
+     "group": "信用",
+     "value": 81.78,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 1.27,
+     "chg_unit": "abs",
+     "pct": 39.0,
+     "lo": 76.48,
+     "hi": 87.38,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ],
+   "internal": [
+    {
+     "name": "IWM/QQQ 小型對大型",
+     "group": "市場內部",
+     "value": 0.411,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -0.0105,
+     "chg_unit": "abs",
+     "pct": 42.0,
+     "lo": 0.3665,
+     "hi": 0.437,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "RSP/SPY 市場廣度",
+     "group": "市場內部",
+     "value": 0.3005,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -0.0014,
+     "chg_unit": "abs",
+     "pct": 97.0,
+     "lo": 0.271,
+     "hi": 0.302,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "QQQ/SPY",
+     "group": "市場內部",
+     "value": 0.9082,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.0094,
+     "chg_unit": "abs",
+     "pct": 41.0,
+     "lo": 0.8821,
+     "hi": 0.9928,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "XLY/XLP 非必需對必需",
+     "group": "市場內部",
+     "value": 1.2911,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -0.004,
+     "chg_unit": "abs",
+     "pct": 7.0,
+     "lo": 1.2432,
+     "hi": 1.5984,
+     "signal": "注意",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "半導體 SOXX",
+     "group": "市場內部",
+     "value": 133.75,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -3.85,
+     "chg_unit": "abs",
+     "pct": 36.0,
+     "lo": 94.91,
+     "hi": 218.19,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "住宅建築 XHB",
+     "group": "市場內部",
+     "value": 100.66,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -2.33,
+     "chg_unit": "abs",
+     "pct": 28.0,
+     "lo": 92.84,
+     "hi": 120.24,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "運輸 IYT",
+     "group": "市場內部",
+     "value": 79.83,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -4.09,
+     "chg_unit": "abs",
+     "pct": 36.0,
+     "lo": 71.89,
+     "hi": 89.81,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ],
+   "sentiment": [
+    {
+     "name": "VIX",
+     "group": "情緒與波動度",
+     "value": 23.25,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 1.58,
+     "chg_unit": "abs",
+     "pct": 86.0,
+     "lo": 13.47,
+     "hi": 35.89,
+     "signal": "注意",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "MOVE 債券波動度",
+     "group": "情緒與波動度",
+     "value": 87.59,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -2.84,
+     "chg_unit": "abs",
+     "pct": 75.0,
+     "lo": 55.77,
+     "hi": 115.02,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    }
+   ],
+   "global": [
+    {
+     "name": "美元指數 DXY",
+     "group": "全球與匯率",
+     "value": 105.49,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.59,
+     "chg_unit": "abs",
+     "pct": 100.0,
+     "lo": 96.22,
+     "hi": 105.67,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌新台幣",
+     "group": "全球與匯率",
+     "value": 33.04,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.12,
+     "chg_unit": "abs",
+     "pct": 99.0,
+     "lo": 31.11,
+     "hi": 33.19,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌日圓",
+     "group": "全球與匯率",
+     "value": 161.37,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.43,
+     "chg_unit": "abs",
+     "pct": 89.0,
+     "lo": 152.45,
+     "hi": 163.86,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌人民幣",
+     "group": "全球與匯率",
+     "value": 6.68,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.02,
+     "chg_unit": "abs",
+     "pct": 14.0,
+     "lo": 6.65,
+     "hi": 7.06,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "歐元兌美元",
+     "group": "全球與匯率",
+     "value": 1.08,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -0.0,
+     "chg_unit": "abs",
+     "pct": 0.0,
+     "lo": 1.08,
+     "hi": 1.2,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌韓元",
+     "group": "全球與匯率",
+     "value": 1324.97,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 8.58,
+     "chg_unit": "abs",
+     "pct": 4.0,
+     "lo": 1311.71,
+     "hi": 1554.48,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "新興市場股票 EEM",
+     "group": "全球與匯率",
+     "value": 57.3,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -1.83,
+     "chg_unit": "abs",
+     "pct": 17.0,
+     "lo": 52.33,
+     "hi": 71.21,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "新興市場債 EMB",
+     "group": "全球與匯率",
+     "value": 90.09,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.04,
+     "chg_unit": "abs",
+     "pct": 8.0,
+     "lo": 89.26,
+     "hi": 94.23,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "日經 225",
+     "group": "全球與匯率",
+     "value": 59814.04,
+     "unit": "",
+     "date": "2026-12-10",
+     "chg_wk": -1795.86,
+     "chg_unit": "abs",
+     "pct": 44.0,
+     "lo": 49001.5,
+     "hi": 72366.34,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "歐洲 STOXX 50",
+     "group": "全球與匯率",
+     "value": 6075.43,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -126.11,
+     "chg_unit": "abs",
+     "pct": 47.0,
+     "lo": 5501.28,
+     "hi": 6551.22,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ],
+   "commod": [
+    {
+     "name": "黃金 GLD",
+     "group": "原物料與加密貨幣",
+     "value": 340.79,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -6.12,
+     "chg_unit": "abs",
+     "pct": 4.0,
+     "lo": 322.87,
+     "hi": 495.9,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "白銀 SLV",
+     "group": "原物料與加密貨幣",
+     "value": 39.32,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -2.4,
+     "chg_unit": "abs",
+     "pct": 3.0,
+     "lo": 36.84,
+     "hi": 105.6,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "銅 CPER",
+     "group": "原物料與加密貨幣",
+     "value": 32.49,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -1.06,
+     "chg_unit": "abs",
+     "pct": 1.0,
+     "lo": 32.35,
+     "hi": 41.43,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "金銅比 GLD/CPER",
+     "group": "原物料與加密貨幣",
+     "value": 10.4891,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 0.149,
+     "chg_unit": "abs",
+     "pct": 51.0,
+     "lo": 9.1249,
+     "hi": 13.4888,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "原油 USO",
+     "group": "原物料與加密貨幣",
+     "value": 128.87,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -9.71,
+     "chg_unit": "abs",
+     "pct": 51.0,
+     "lo": 66.17,
+     "hi": 169.53,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "布蘭特 BNO",
+     "group": "原物料與加密貨幣",
+     "value": 55.45,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": -4.58,
+     "chg_unit": "abs",
+     "pct": 67.0,
+     "lo": 27.2,
+     "hi": 71.39,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "天然氣 UNG",
+     "group": "原物料與加密貨幣",
+     "value": 11.26,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 1.26,
+     "chg_unit": "abs",
+     "pct": 57.0,
+     "lo": 9.0,
+     "hi": 16.9,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "比特幣",
+     "group": "原物料與加密貨幣",
+     "value": 46797.96,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 1439.67,
+     "chg_unit": "abs",
+     "pct": 1.0,
+     "lo": 43018.34,
+     "hi": 96929.33,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "以太幣",
+     "group": "原物料與加密貨幣",
+     "value": 1444.92,
+     "unit": "",
+     "date": "2026-12-11",
+     "chg_wk": 32.57,
+     "chg_unit": "abs",
+     "pct": 2.0,
+     "lo": 1327.89,
+     "hi": 3354.72,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ]
+  },
+  "tga_daily": [
+   {
+    "date": "2026-11-04",
+    "tga": 936.2
+   },
+   {
+    "date": "2026-11-05",
+    "tga": 922.8
+   },
+   {
+    "date": "2026-11-06",
+    "tga": 910.3
+   },
+   {
+    "date": "2026-11-09",
+    "tga": 922.6
+   },
+   {
+    "date": "2026-11-10",
+    "tga": 912.1
+   },
+   {
+    "date": "2026-11-12",
+    "tga": 933.1
+   },
+   {
+    "date": "2026-11-13",
+    "tga": 924.6
+   },
+   {
+    "date": "2026-11-16",
+    "tga": 895.8
+   },
+   {
+    "date": "2026-11-17",
+    "tga": 921.2
+   },
+   {
+    "date": "2026-11-18",
+    "tga": 892.3
+   },
+   {
+    "date": "2026-11-19",
+    "tga": 891.2
+   },
+   {
+    "date": "2026-11-20",
+    "tga": 880.8
+   },
+   {
+    "date": "2026-11-23",
+    "tga": 898.8
+   },
+   {
+    "date": "2026-11-24",
+    "tga": 958.4
+   },
+   {
+    "date": "2026-11-25",
+    "tga": 923.6
+   },
+   {
+    "date": "2026-11-27",
+    "tga": 965.6
+   },
+   {
+    "date": "2026-11-30",
+    "tga": 1031.8
+   },
+   {
+    "date": "2026-12-01",
+    "tga": 942.1
+   },
+   {
+    "date": "2026-12-02",
+    "tga": 944.7
+   },
+   {
+    "date": "2026-12-03",
+    "tga": 888.1
+   },
+   {
+    "date": "2026-12-04",
+    "tga": 871.7
+   },
+   {
+    "date": "2026-12-07",
+    "tga": 885.7
+   },
+   {
+    "date": "2026-12-08",
+    "tga": 860.6
+   },
+   {
+    "date": "2026-12-09",
+    "tga": 823.0
+   },
+   {
+    "date": "2026-12-10",
+    "tga": 805.5
+   }
+  ],
+  "auctions": [
+   {
+    "date": "2026-12-02",
+    "type": "Bill",
+    "term": "17-Week",
+    "size_b": 75.0,
+    "rate": 4.438,
+    "btc": 2.9,
+    "band": "普通",
+    "dealer_pct": 35.2,
+    "indirect_pct": 58.2,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "Bill",
+    "term": "4-Week",
+    "size_b": 100.0,
+    "rate": 4.17,
+    "btc": 2.96,
+    "band": "普通",
+    "dealer_pct": 29.6,
+    "indirect_pct": 66.3,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "Bill",
+    "term": "8-Week",
+    "size_b": 95.0,
+    "rate": 4.245,
+    "btc": 2.79,
+    "band": "普通",
+    "dealer_pct": 30.9,
+    "indirect_pct": 65.0,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-07",
+    "type": "Note",
+    "term": "3-Year",
+    "size_b": 58.0,
+    "rate": 4.819,
+    "btc": 2.74,
+    "band": "普通",
+    "dealer_pct": 7.9,
+    "indirect_pct": 70.2,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-07",
+    "type": "Bill",
+    "term": "13-Week",
+    "size_b": 95.0,
+    "rate": 4.361,
+    "btc": 2.61,
+    "band": "普通",
+    "dealer_pct": 30.8,
+    "indirect_pct": 61.9,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-07",
+    "type": "Bill",
+    "term": "26-Week",
+    "size_b": 82.0,
+    "rate": 4.552,
+    "btc": 2.83,
+    "band": "普通",
+    "dealer_pct": 27.4,
+    "indirect_pct": 63.2,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-08",
+    "type": "Note",
+    "term": "9-Year 11-Month",
+    "size_b": 39.0,
+    "rate": 4.977,
+    "btc": 2.64,
+    "band": "普通",
+    "dealer_pct": 4.0,
+    "indirect_pct": 73.4,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-08",
+    "type": "Bill",
+    "term": "6-Week",
+    "size_b": 90.0,
+    "rate": 4.208,
+    "btc": 2.78,
+    "band": "普通",
+    "dealer_pct": 33.8,
+    "indirect_pct": 62.4,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-09",
+    "type": "Bill",
+    "term": "17-Week",
+    "size_b": 75.0,
+    "rate": 4.459,
+    "btc": 2.83,
+    "band": "普通",
+    "dealer_pct": 34.8,
+    "indirect_pct": 59.3,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "Bill",
+    "term": "4-Week",
+    "size_b": 100.0,
+    "rate": 4.175,
+    "btc": 2.92,
+    "band": "普通",
+    "dealer_pct": 27.4,
+    "indirect_pct": 70.7,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "Bill",
+    "term": "8-Week",
+    "size_b": 95.0,
+    "rate": 4.286,
+    "btc": 2.53,
+    "band": "普通",
+    "dealer_pct": 50.9,
+    "indirect_pct": 43.3,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "Bond",
+    "term": "29-Year 11-Month",
+    "size_b": 22.0,
+    "rate": 5.3,
+    "btc": 2.57,
+    "band": "普通",
+    "dealer_pct": 8.1,
+    "indirect_pct": 70.8,
+    "reopening": "Yes"
+   }
+  ],
+  "cftc": [
+   {
+    "name": "美元指數",
+    "date": "2026-12-08",
+    "noncomm_net": 11746.0,
+    "noncomm_chg": -756.0,
+    "levmoney_net": -3780.0,
+    "levmoney_chg": -2234.0,
+    "assetmgr_net": 21735.0,
+    "assetmgr_chg": 2181.0
+   },
+   {
+    "name": "S&P 500（E-mini）",
+    "date": "2026-12-08",
+    "noncomm_net": -68495.0,
+    "noncomm_chg": -27085.0,
+    "levmoney_net": -228878.0,
+    "levmoney_chg": 19482.0,
+    "assetmgr_net": 929881.0,
+    "assetmgr_chg": -1475.0
+   },
+   {
+    "name": "那斯達克100（mini）",
+    "date": "2026-12-08",
+    "noncomm_net": 27927.0,
+    "noncomm_chg": 12166.0,
+    "levmoney_net": -830.0,
+    "levmoney_chg": 17231.0,
+    "assetmgr_net": 81644.0,
+    "assetmgr_chg": -770.0
+   }
+  ],
+  "dealers": {
+   "asof": "2026-12-02",
+   "positions": [
+    {
+     "key": "PDPOSGST-TOT",
+     "desc": "公債合計（不含 TIPS）",
+     "value_b": 477.0,
+     "chg_b": -43.1,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGS-B",
+     "desc": "Bills",
+     "value_b": 109.5,
+     "chg_b": -44.2,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-L2",
+     "desc": "附息 2 年內",
+     "value_b": 56.3,
+     "chg_b": 8.3,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-G2L3",
+     "desc": "附息 2–3 年",
+     "value_b": 25.9,
+     "chg_b": -2.9,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-G3L6",
+     "desc": "附息 3–6 年",
+     "value_b": 50.6,
+     "chg_b": 1.5,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-G6L7",
+     "desc": "附息 6–7 年",
+     "value_b": 34.7,
+     "chg_b": -2.0,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-G7L11",
+     "desc": "附息 7–11 年",
+     "value_b": 32.9,
+     "chg_b": -0.6,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-G11L21",
+     "desc": "附息 11–21 年",
+     "value_b": 70.7,
+     "chg_b": -2.8,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGSC-G21",
+     "desc": "附息 21 年以上",
+     "value_b": 45.4,
+     "chg_b": -1.5,
+     "asof": "2026-12-02"
+    },
+    {
+     "key": "PDPOSGS-BFRN",
+     "desc": "FRN",
+     "value_b": 10.6,
+     "chg_b": -1.0,
+     "asof": "2026-12-02"
+    }
+   ]
+  },
+  "qra": {
+   "key": "2026-11",
+   "announced": "2026-11-04",
+   "next_announcement": "2027-02-03",
+   "borrowing_estimate": {
+    "released": "2026-11-02",
+    "current_quarter": {
+     "label": "2026 年 10–12 月",
+     "net_marketable_b": 618,
+     "end_cash_b": 850,
+     "vs_prior_b": -10,
+     "ex_cash_effect_vs_prior_b": 24
+    },
+    "next_quarter": {
+     "label": "2027 年 1–3 月",
+     "net_marketable_b": 800,
+     "end_cash_b": 1000
+    },
+    "prior_quarter_actual": {
+     "label": "2026 年 7–9 月",
+     "net_marketable_b": 742,
+     "estimate_b": 739,
+     "end_cash_b": 984,
+     "assumed_end_cash_b": 950
+    }
+   },
+   "refunding": {
+    "total_b": 125,
+    "maturing_private_b": 97,
+    "new_cash_b": 28,
+    "settle": "2026-11-16",
+    "auctions": [
+     {
+      "tenor": "3 年",
+      "size_b": 58,
+      "date": "2026-11-09"
+     },
+     {
+      "tenor": "10 年",
+      "size_b": 42,
+      "date": "2026-11-10"
+     },
+     {
+      "tenor": "30 年",
+      "size_b": 25,
+      "date": "2026-11-12"
+     }
+    ]
+   },
+   "coupon_sizes": {
+    "tenors": [
+     "2Y",
+     "3Y",
+     "5Y",
+     "7Y",
+     "10Y",
+     "20Y",
+     "30Y",
+     "FRN"
+    ],
+    "rows": [
+     {
+      "month": "2026-08",
+      "actual": true,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       42,
+       16,
+       25,
+       28
+      ]
+     },
+     {
+      "month": "2026-09",
+      "actual": true,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       28
+      ]
+     },
+     {
+      "month": "2026-10",
+      "actual": true,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       30
+      ]
+     },
+     {
+      "month": "2026-11",
+      "actual": false,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       42,
+       16,
+       25,
+       28
+      ]
+     },
+     {
+      "month": "2026-12",
+      "actual": false,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       28
+      ]
+     },
+     {
+      "month": "2027-01",
+      "actual": false,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       30
+      ]
+     }
+    ],
+    "guidance": "名目附息債與 FRN 標售規模「未來數季」維持不變（措辭沿用）"
+   },
+   "tips": [
+    {
+     "what": "11 月 10 年 TIPS 增額",
+     "size_b": 19
+    },
+    {
+     "what": "12 月 5 年 TIPS 增額",
+     "size_b": 24
+    },
+    {
+     "what": "1 月 10 年 TIPS 新發",
+     "size_b": 21
+    }
+   ],
+   "bills": "11 月下旬前維持基準 Bills 規模，月底可能發行短天期 CMB；12 月中企業稅入帳後縮減短天期 Bills；1 月因季節性支出擴大整條 Bills 曲線。",
+   "tga": {
+    "end_dec_assumption_b": 850,
+    "end_mar_assumption_b": 1000,
+    "peak_b": 1025,
+    "peak_band_b": 50,
+    "peak_when": "11 月下旬與 1 月下旬"
+   },
+   "buybacks": {
+    "liquidity_support_b": 70,
+    "cash_mgmt_b": 25,
+    "cash_mgmt_bucket": "1 個月–2 年"
+   },
+   "structural": [
+    "7 年期票券自 2027 年 3 月起改為每季新發、兩次增額（比照 10 年期）。",
+    "財政部持續觀察 SOMA 買進 Bills 與民間對 Bills 的需求成長。"
+   ],
+   "tbac": {
+    "recommendation": "本季名目附息債、FRN、TIPS 規模維持不變；FY2027 下半年可能需要擴大附息債規模，增量集中在 2–10 年。建議調整前瞻指引措辭。",
+    "funding_gap": "主要交易商中位數預估：以現行附息債規模，FY2028–29 合計資金缺口約 2.14 兆美元；FY2027 缺口小，可用 Bills 補。",
+    "views": [
+     "殖利率上升主要反映成長、政策預期與能源價格，而非發債造成的供給衝擊。",
+     "目前沒有證據顯示 AI／SI 相關企業發債排擠長天期公債需求，但融資循環仍在早期。",
+     "MMF 資產已持平，Bills 市場開始出現價格敏感跡象。",
+     "8 月以來 2 年殖利率約升 50bp、10 年約升 40bp；10 年一度約 5.4%、30 年約 5.7%（10 月初）。",
+     "紐約聯準銀行 ACM 模型的 10 年期限溢酬 9 月約升 20bp。"
+    ]
+   },
+   "sources": [
+    {
+     "name": "美國財政部 季度再融資聲明（2026/11/4）",
+     "url": "https://home.treasury.gov/news/press-releases"
+    },
+    {
+     "name": "TBAC 致財政部長報告（2026/11/4）",
+     "url": "https://home.treasury.gov/news/press-releases"
+    },
+    {
+     "name": "TBAC 會議紀錄（2026/11/3）",
+     "url": "https://home.treasury.gov/news/press-releases"
+    },
+    {
+     "name": "財政部借款估計（2026/11/2）",
+     "url": "https://home.treasury.gov/news/press-releases/sb0675"
+    }
+   ]
+  },
+  "qra_check": {
+   "tga_wed": 823.0,
+   "peak": 1025,
+   "band": 50,
+   "end_dec": 850,
+   "in_peak_band": false,
+   "gap_to_end_dec": -27.0
+  }
+ }
+}
