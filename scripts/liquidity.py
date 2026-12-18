@@ -19,7 +19,7 @@ import pandas as pd
 import requests
 
 from liqcalc import (bid_to_cover_band, direction_check, fixed_signal, last_on_or_before, pct_rank,
-                     pct_signal, r, tga_scenarios, waterfall, worse)
+                     pct_signal, r, rmp_summary, tga_scenarios, waterfall, worse)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -500,6 +500,34 @@ def yahoo_block() -> dict:
     return out
 
 
+# ============================================================ RMP 準備金管理購債（紐約聯準銀行公開市場操作）
+def nyfed_tsy_ops(n: int = 80) -> list[dict]:
+    """紐約聯準銀行公債買賣操作結果（每筆）。只留買進（P）且已有結果者；單位十億美元。"""
+    j = get(f"https://markets.newyorkfed.org/api/tsy/all/results/details/last/{n}.json").json()["treasury"]["auctions"]
+    out = []
+    for o in j:
+        if o.get("operationDirection") != "P" or (o.get("auctionStatus") or "Results") != "Results":
+            continue
+        out.append({"date": o.get("operationDate"), "settle": o.get("settlementDate"), "type": o.get("operationType"),
+                    "range": f"{o.get('maturityRangeStart') or ''}–{o.get('maturityRangeEnd') or ''}",
+                    "accepted_b": (_num(o.get("totalParAmtAccepted")) or 0) / 1e9,
+                    "submitted_b": (_num(o.get("totalParAmtSubmitted")) or 0) / 1e9})
+    return out
+
+
+def rmp_block(h41: dict, sofr_iorb_bp=None) -> dict:
+    sch = json.loads((DATA / "rmp" / "schedule.json").read_text(encoding="utf-8"))
+    ops = nyfed_tsy_ops()
+    rows = {x["key"]: x for x in (h41 or {}).get("rows", [])}
+    g = lambda k: (rows.get(k) or {}).get("chg_wed")  # noqa: E731
+    out = rmp_summary(ops, sch, date.today(), h41.get("week"), h41.get("prev_week"),
+                      ust_chg_wed=g("ust"), bills_chg_wed=g("bills"), mbs_chg_wed=g("mbs"), sofr_iorb_bp=sofr_iorb_bp)
+    out.update({"source_url": sch.get("url"), "policy": sch.get("policy")})
+    if out.get("schedule_stale"):
+        log("RMP 排程檔未更新：今天已超過最後一期結束日，請依紐約聯準銀行頁面補新一期")
+    return out
+
+
 # ============================================================ 組裝
 def build_liquidity() -> dict:
     out: dict = {"generated_at": datetime.utcnow().isoformat(timespec="seconds") + "Z", "log": LOG}
@@ -615,6 +643,15 @@ def build_liquidity() -> dict:
         out["dealers"] = primary_dealers()
     except Exception as e:  # noqa: BLE001
         log(f"主要交易商失敗：{e}")
+    try:
+        sp = None if spread is None or not len(spread) else float(spread.iloc[-1])
+        out["rmp"] = rmp_block(out.get("h41") or {}, sp)
+    except Exception as e:  # noqa: BLE001
+        log(f"RMP 購債資料失敗：{type(e).__name__} {e}")
+    try:
+        out["regs"] = json.loads((DATA / "regs" / "tracker.json").read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        log(f"法規追蹤檔讀取失敗：{e}")
     if qra:
         out["qra"] = qra
         tga_w = next((c.get("wed") for c in (out.get("h41") or {}).get("cards", []) if c.get("key") == "tga"), None)
@@ -648,5 +685,6 @@ if __name__ == "__main__":
     print("CFTC", L.get("cftc"))
     print("DEALERS", json.dumps(L.get("dealers"), ensure_ascii=False)[:1500])
     print("QRA_CHECK", L.get("qra_check"))
+    print("RMP", json.dumps(L.get("rmp"), ensure_ascii=False)[:1500])
     print("LOG", L.get("log"))
     print("SIZE", len(json.dumps(L, ensure_ascii=False, default=str)))

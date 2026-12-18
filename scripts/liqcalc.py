@@ -125,3 +125,72 @@ def bid_to_cover_band(btc):
     if btc is None:
         return None
     return "強" if btc > 3 else "普通" if btc >= 2.5 else "偏弱"
+
+
+# ============================================================ RMP 準備金管理購債
+def _d(x):
+    return pd.Timestamp(x).normalize() if x else None
+
+
+def rmp_summary(ops: list[dict], schedule: dict, today, h41_week=None, h41_prev_week=None,
+                ust_chg_wed=None, bills_chg_wed=None, mbs_chg_wed=None, sofr_iorb_bp=None) -> dict:
+    """把紐約聯準銀行每筆購債結果對照月度計畫（RMP＋MBS 本金再投資）。
+
+    ops：[{date, settle, type, accepted_b, submitted_b}]，只放買進（P）。
+    schedule：{"periods": [{start, end, rmp_b, reinv_b}]}，依紐約聯準銀行 operational details 頁手動維護。
+    每筆操作不分 RMP 或再投資，所以「執行量」是兩者合計；RMP 只能從計畫額與資產負債表淨增推估。
+    """
+    today = _d(today)
+    periods = sorted(schedule.get("periods") or [], key=lambda p: p["start"])
+    hist, prev_rmp = [], None
+    for p in periods:
+        rmp = p.get("rmp_b") or 0.0
+        if prev_rmp is None:
+            move = "開始"
+        elif rmp > prev_rmp:
+            move = "上調"
+        elif rmp < prev_rmp:
+            move = "暫停" if rmp == 0 else "下調"
+        else:
+            move = "持平"
+        hist.append({"start": p["start"], "end": p["end"], "rmp_b": r(rmp, 1), "reinv_b": r(p.get("reinv_b"), 1),
+                     "total_b": r(rmp + (p.get("reinv_b") or 0), 1), "move": move})
+        prev_rmp = rmp
+    started = [h for h in hist if _d(h["start"]) <= today]
+    cur = next((h for h in started if _d(h["start"]) <= today <= _d(h["end"])), started[-1] if started else None)
+    out: dict = {"history": hist, "schedule_updated": schedule.get("updated"),
+                 "cum_rmp_b": r(sum(h["rmp_b"] or 0 for h in started), 1),
+                 "schedule_stale": bool(started) and today > _d(started[-1]["end"])}
+    ops = sorted(ops, key=lambda o: o["date"])
+    if cur:
+        s, e = _d(cur["start"]), _d(cur["end"])
+        in_p = [o for o in ops if s <= _d(o["date"]) <= e]
+        done = sum(o.get("accepted_b") or 0 for o in in_p)
+        span = (e - s).days + 1
+        elapsed = max(0, min(span, (today - s).days + 1))
+        pct_done = 100 * done / cur["total_b"] if cur["total_b"] else None
+        pct_time = 100 * elapsed / span if span else None
+        pace = None
+        if pct_done is not None and pct_time is not None:
+            pace = "超前" if pct_done > pct_time + 25 else "落後" if pct_done < pct_time - 25 else "如期"
+        out["current"] = {**cur, "executed_b": r(done, 2), "ops": len(in_p), "pct_done": r(pct_done, 0),
+                          "pct_time": r(pct_time, 0), "pace": pace}
+    if h41_week and h41_prev_week:
+        a, b = _d(h41_prev_week), _d(h41_week)
+        settled = sum(o.get("accepted_b") or 0 for o in ops if o.get("settle") and a < _d(o["settle"]) <= b)
+        net = None if ust_chg_wed is None or mbs_chg_wed is None else ust_chg_wed + mbs_chg_wed
+        out["h41_check"] = {"week": h41_week, "settled_b": r(settled, 2), "bills_chg_wed": r(bills_chg_wed, 1),
+                            "ust_chg_wed": r(ust_chg_wed, 1), "mbs_chg_wed": r(mbs_chg_wed, 1), "net_proxy_b": r(net, 1),
+                            "note": "net_proxy＝公債週三變化＋MBS 週三變化（計算），近似 RMP 讓資產負債表淨增的部分；"
+                                    "再投資只是 MBS 換成 Bills，不會讓總量增加。TIPS 通膨調整與溢折價攤銷會造成小誤差。"}
+    out["recent"] = [{"date": o["date"], "settle": o.get("settle"), "type": o.get("type"), "accepted_b": r(o.get("accepted_b"), 2),
+                      "submitted_b": r(o.get("submitted_b"), 2),
+                      "cover": r((o.get("submitted_b") or 0) / o["accepted_b"], 2) if o.get("accepted_b") else None}
+                     for o in ops[-12:]][::-1]
+    # ☆ 自訂：計畫上調且 SOFR−IORB ≥5bp → 注意（聯準會在回應資金偏緊）；其餘只記方向
+    sig = "方向"
+    if cur and cur["move"] == "上調" and sofr_iorb_bp is not None and sofr_iorb_bp >= 5:
+        sig = "注意"
+    out["signal"] = sig
+    out["signal_note"] = "○ 計畫額只記方向；☆ 計畫上調且 SOFR−IORB ≥5bp 時▲（聯準會在回應資金偏緊）"
+    return out

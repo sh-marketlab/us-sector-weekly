@@ -103,7 +103,8 @@ function indTable(list){
 }
 
 // ------------------------------------------------------------------ render
-function render(D, L, C, key){
+function render(D, L, C, key, X){
+  X = X || {};
   const H = L.h41 || {}, Q = L.qra, C0 = C || {};
   const card = k => (H.cards || []).find(c => c.key === k) || {};
   const res = card("reserves"), tga = card("tga"), rrpd = card("rrp_others"), nl = H.net_liquidity || {};
@@ -117,7 +118,7 @@ function render(D, L, C, key){
     k("#c9463c", "TGA 財政部帳戶（週三）", B(tga.wed), " B", `週平均 ${sg(tga.chg_wk)} · 一年位置 ${nz(tga.pct) ? tga.pct + "%" : "—"}`) +
     k("#6a4fd1", "國內逆回購（週三）", B(rrpd.wed), " B", `緩衝墊 · ${rrpd.signal || ""}`) +
     k("#2f8a5a", "淨流動性（週三）", B(nl.level), " B", `一週 ${sg(nl.chg)} · 簡易變化 ${sg(nl.simple_chg)}`);
-  $("#navtop").innerHTML = `<a href="index.html${key ? "?r=" + key : ""}">← 回到美股板塊週報</a><a href="#qra">財政部 QRA</a><a href="#score">預測答案表</a>`;
+  $("#navtop").innerHTML = `<a href="index.html${key ? "?r=" + key : ""}">← 回到美股板塊週報</a><a href="#rmp">RMP 購債</a><a href="#qra">財政部 QRA</a><a href="#regs">法規追蹤</a><a href="#score">預測答案表</a>`;
 
   let h = "";
   if (H.error) h += `<div class="plain"><b class="lbl">注意</b>— ${esc(H.error)}</div>`;
@@ -173,6 +174,9 @@ function render(D, L, C, key){
   // 到期結構
   h += sec("maturity", "聯準會持有公債的到期結構 — Table 2", (H.maturity || []).length ? `<div class="two"><div class="panel">${hbars(H.maturity, "share", "bucket")}</div><div>${tbl(["到期", "持有", "占比", "週變化"], H.maturity.map(x => `<tr><td class="l">${esc(x.bucket)}</td><td class="num">${B(x.holdings)}</td><td class="num">${f(x.share, 1)}%</td><td class="num ${cls(x.weekly_change)}">${sg(x.weekly_change)}</td></tr>`))}<p class="note">${esc(H.maturity_note || "")}</p></div></div>` : empty("資料未取得"));
 
+  // RMP
+  h += sec("rmp", "準備金管理購債 RMP — 聯準會買 Bills 補準備金", renderRMP(L.rmp, X.rmpSchedule, C0));
+
   // 利率階梯
   const LD = L.rate_ladder || {};
   h += sec("ladder", "資金市場利率階梯 — 短期利率位於哪裡", `<div class="panel">${ladderSVG(LD.items || [], LD.target)}</div><p class="note">${(LD.items || []).map(x => `${esc(x.name)}：${esc(x.src)}${x.date ? "（" + md(x.date) + "）" : ""}`).join("；")}</p>` + plainBox(C0.plain_ladder || "聯準會用「下限」逆回購利率與「上限」常備回購利率把短期利率夾在區間內。SOFR 若明顯高於 IORB，代表市場上借錢變貴，資金偏緊。"));
@@ -201,6 +205,9 @@ function render(D, L, C, key){
   // QRA
   h += sec("qra", "財政部季度再融資 QRA", Q ? renderQRA(Q, C0) : empty("尚未建立 QRA 資料檔"));
 
+  // 法規
+  h += sec("regs", "法規與制度追蹤 — 長期影響貨幣與債市的規則", renderRegs(X.regs || L.regs, C0));
+
   // 12 領域、三類資產
   h += sec("issues", "議題檢查表與資產資金流向", (C0.issues_12 && C0.issues_12.length ? tbl(["領域", "檢查內容"], C0.issues_12.map(x => `<tr><td class="l" style="white-space:nowrap"><b>${esc(x.area)}</b></td><td class="l">${rich(x.check)}</td></tr>`)) : empty("12 領域檢查表由排程任務寫入。")) +
     `<h3>各類資產資金移動</h3>` + assetFlows(D, C0));
@@ -217,11 +224,52 @@ function render(D, L, C, key){
   h += sec("limits", "限制", `<ul class="bul">${lim.map(x => `<li>${rich(x)}</li>`).join("")}</ul>`);
   const src = [["聯準會 H.4.1", "https://www.federalreserve.gov/releases/h41/"], ["紐約聯準銀行 Markets Data（SOFR、EFFR、逆回購、常備回購、主要交易商）", "https://markets.newyorkfed.org/"],
     ["美國財政部 每日殖利率", "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"], ["FiscalData 每日 TGA", "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"],
-    ["TreasuryDirect 標售結果", "https://www.treasurydirect.gov/auctions/"], ["芝加哥聯準銀行 NFCI", "https://www.chicagofed.org/research/data/nfci/current-data"],
+    ["TreasuryDirect 標售結果", "https://www.treasurydirect.gov/auctions/"], ["紐約聯準銀行 公債購買操作（RMP、再投資）", "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"], ["芝加哥聯準銀行 NFCI", "https://www.chicagofed.org/research/data/nfci/current-data"],
     ["CFTC Commitments of Traders", "https://publicreporting.cftc.gov/"], ["Yahoo Finance", "https://finance.yahoo.com/"]];
   h += sec("sources", "出處", `<ul class="bul">${src.map(s => `<li><a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join("")}${(Q?.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join("")}${(C0.liquidity_sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.note ? "：" + rich(s.note) : ""}</li>`).join("")}</ul>`);
   h += `<footer>H.4.1 產出時間 ${esc(L.generated_at || "")}。本頁僅供研究參考，非投資建議。</footer>`;
   $("#main").innerHTML = h;
+}
+
+function renderRMP(R, S, C0){
+  const hist = (R && R.history) || ((S && S.periods) || []).map(p => ({...p, total_b: (p.rmp_b || 0) + (p.reinv_b || 0)}));
+  let h = `<p>${esc((R && R.policy) || (S && S.policy) || "")}</p>`;
+  if (C0.rmp_note) h += `<div class="callout">${rich(C0.rmp_note)}</div>`;
+  const cur = R && R.current;
+  if (cur){
+    const pd = Math.max(0, Math.min(100, cur.pct_done || 0)), pt = Math.max(0, Math.min(100, cur.pct_time || 0));
+    h += `<div class="cards"><div class="card"><div class="k">本期計畫（${md(cur.start)}–${md(cur.end)}）</div><div class="v num">${f(cur.total_b, 1)}<small style="font-size:.5em"> B</small></div><div class="d">RMP ${f(cur.rmp_b, 1)}＋再投資 ${f(cur.reinv_b, 1)}；較上期：${esc(cur.move)}</div></div>
+      <div class="card"><div class="k">本期已執行（買進合計）</div><div class="v num">${f(cur.executed_b, 2)}<small style="font-size:.5em"> B</small></div><div class="d">${cur.ops} 次操作；完成 ${nz(cur.pct_done) ? cur.pct_done + "%" : "—"}、時間過 ${nz(cur.pct_time) ? cur.pct_time + "%" : "—"}（${esc(cur.pace || "—")}）</div></div>
+      <div class="card"><div class="k">累計 RMP 計畫額</div><div class="v num">${f(R.cum_rmp_b, 1)}<small style="font-size:.5em"> B</small></div><div class="d">自 2025/12 起（計算，計畫值）</div></div>
+      <div class="card"><div class="k">判定</div><div class="v" style="font-size:1rem">${sig(R.signal)}</div><div class="d">${esc(R.signal_note || "")}</div></div></div>
+      <div class="panel"><div class="rng" style="height:14px"><div class="band" style="left:0;width:${pt}%;opacity:.35"></div><div class="dot" style="left:${pd}%"></div></div><p class="note">淺色＝本期已過時間比例；黑點＝已執行比例。操作次數與日期不均勻，進度只供參考。</p></div>`;
+  } else if (!R) h += `<p class="note">本期數據檔尚未含 RMP 執行量（自 2026-12-18 起加入，下次 Actions 更新後顯示）；下表為計畫額。</p>`;
+  const hc = R && R.h41_check;
+  if (hc) h += `<h3>對照 H.4.1（截至 ${md(hc.week)}）</h3>` + tbl(["項目", "數值（B）", "說明"], [
+      ["該週交割的購債（紐約聯準銀行）", hc.settled_b, "RMP＋再投資合計，按交割日歸週（週四–週三）"],
+      ["H.4.1 Bills 週三變化", hc.bills_chg_wed, "購債多為 Bills；到期 Bills 在標售時展延，不影響持有量"],
+      ["H.4.1 公債週三變化", hc.ust_chg_wed, "含 Bills 與 3 年內附息債"],
+      ["H.4.1 MBS 週三變化", hc.mbs_chg_wed, "MBS 本金償還；再投資把這部分換成 Bills"],
+      ["淨增估計（公債＋MBS，計算）", hc.net_proxy_b, "近似 RMP 讓資產負債表淨增的部分"]].map(r => `<tr><td class="l">${r[0]}</td><td class="num ${cls(r[1])}">${sg(r[1], r[0].startsWith("該週") ? 2 : 1)}</td><td class="l small">${r[2]}</td></tr>`)) + `<p class="note">${esc(hc.note)}</p>`;
+  if (R && (R.recent || []).length) h += `<h3>最近的購債操作</h3>` + tbl(["操作日", "交割日", "類型", "買進", "投標", "投標倍數"], R.recent.map(o => `<tr><td>${md(o.date)}</td><td>${md(o.settle)}</td><td class="l">${esc((o.type || "").replace("Outright ", ""))}</td><td class="num">${f(o.accepted_b, 2)}</td><td class="num">${f(o.submitted_b, 2)}</td><td class="num">${f(o.cover, 2)}</td></tr>`));
+  if (hist.length) h += `<h3>每月計畫額（十億美元，約數）</h3>` + tbl(["期間", "RMP", "再投資", "合計", "RMP 較上期"], [...hist].reverse().map(p => `<tr><td>${esc(p.start)}–${md(p.end)}</td><td class="num"><b>${f(p.rmp_b, 1)}</b></td><td class="num">${f(p.reinv_b, 1)}</td><td class="num">${f(p.total_b, 1)}</td><td>${esc(p.move || "")}</td></tr>`));
+  h += `<p class="note">每筆操作不區分 RMP 或 MBS 再投資，H.4.1 也沒有單獨列出 RMP；本頁用「計畫額」＋「實際買進」＋「資產負債表淨增」三者交叉判讀。排程檔更新：${esc((R && R.schedule_updated) || (S && S.updated) || "—")}。</p>`;
+  return h + plainBox(C0.plain_rmp || "RMP 是聯準會的「補水器」：財政部錢包（TGA）和民眾手上的現金變多時，銀行的準備金會被吸走；聯準會就買一些短期公債（Bills），把錢放回銀行體系。它買的是很短的債，主要目的是讓短期利率穩定，不是像 QE 那樣壓低長期利率。");
+}
+
+function renderRegs(G, C0){
+  if (!G || !(G.items || []).length) return empty("尚無追蹤中的法規");
+  const st = {done: "✔", pending: "…", unknown: "？"};
+  let h = (C0.reg_note && C0.reg_note.length) ? `<div class="callout">${C0.reg_note.map(x => rich(x)).join("<br>")}</div>` : "";
+  G.items.forEach(it => {
+    h += `<h3>${esc(it.title)}</h3><p class="note">${esc(it.agency)}｜${esc(it.release)}｜階段：<b>${esc(it.stage)}</b> ${sig(it.status)}｜影響：${esc(it.impact || "")}</p>` +
+      `<p>${esc(it.scope || "")}</p>` +
+      tbl(["日期", "里程碑", "狀態"], (it.milestones || []).map(m => `<tr><td>${esc(m.date || "待定")}</td><td class="l">${esc(m.event)}</td><td class="c">${st[m.status] || ""} ${esc(m.status === "done" ? "已完成" : m.status === "pending" ? "待觀察" : "未知")}</td></tr>`)) +
+      `<div class="two"><div><b>重點條文</b><ul class="bul">${(it.key_points || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div><div><b>對貨幣與債市的傳導</b><ul class="bul">${(it.channels || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>` +
+      `<b>接下來觀察</b><ul class="bul">${(it.watch || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` +
+      `<p class="note">${(it.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("・")}</p>`;
+  });
+  return h + `<p class="note">追蹤清單更新：${esc(G.updated || "—")}。☆ 影響程度為自訂研習分類；傳導路徑屬解讀。</p>`;
 }
 
 function chainHTML(ch){
@@ -298,8 +346,8 @@ async function boot(){
   if (!D){ $("#subtitle").textContent = "尚無數據，請先執行 GitHub Actions。"; return; }
   const L = D.liquidity;
   if (!L){ $("#subtitle").textContent = "這一期沒有流動性資料（此功能自 2026-11 起加入）。"; return; }
-  const C = await getJSON(`data/commentary/${D.session_date}-${D.session}.json`);
-  render(D, L, C, key);
+  const [C, regs, rmpSchedule] = await Promise.all([getJSON(`data/commentary/${D.session_date}-${D.session}.json`), getJSON("data/regs/tracker.json"), getJSON("data/rmp/schedule.json")]);
+  render(D, L, C, key, {regs, rmpSchedule});
 }
 boot();
 })();

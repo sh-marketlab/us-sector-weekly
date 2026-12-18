@@ -397,7 +397,7 @@
   "issues_12": [
     {
       "area": "貨幣政策",
-      "check": "政策利率 4.00–4.25%、IORB 4.15%；Williams 暗示明年續升，1 月升息機率 82.7%（12/15，新聞）；SOFR−IORB +3bp（注意）；3 個月 Bills 4.40%（一年第 100 百分位）。"
+      "check": "政策利率 4.00–4.25%、IORB 4.15%；Williams 暗示明年續升，1 月升息機率 82.7%（12/15，新聞）；SOFR−IORB +3bp（注意）；3 個月 Bills 4.40%（一年第 100 百分位）。RMP 本期重啟約 10 B（另再投資約 12.4 B）。"
     },
     {
       "area": "財政與公債",
@@ -441,7 +441,7 @@
     },
     {
       "area": "政治與監管",
-      "check": "Lutnick 參院作證晶片走私，參議員將要求 Bessent 與 Greer 作證（新聞）；川普對非頂級晶片售中的表態只見單一來源（二手引用）。"
+      "check": "Lutnick 參院作證晶片走私，參議員將要求 Bessent 與 Greer 作證（新聞）；川普對非頂級晶片售中的表態只見單一來源（二手引用）。SEC 12/8 提出券商保管加密資產與代幣化證券規則（34-107081），待刊登 Federal Register。"
     }
   ],
   "asset_flows": [
@@ -545,6 +545,21 @@
       "name": "ICI Money Market Fund Assets",
       "url": "https://www.ici.org/research/stats/mmf",
       "note": "截至 12/16 的一週（12/17 發布；使用者提供新聞稿 PDF，12/18 補入）"
+    },
+    {
+      "name": "紐約聯準銀行 公債購買操作細節",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "note": "RMP 與再投資月度計畫額、12/17 Bills 買進結果"
+    },
+    {
+      "name": "SEC 提案 34-107081",
+      "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
+      "note": "法規追蹤"
     }
+  ],
+  "rmp_note": "本期（12/14–1/14）計畫購債約 22.4 B：RMP 約 10 B＋MBS 本金再投資約 12.4 B；RMP 在 8 月中到 12 月中暫停四期後，這期重新啟動（紐約聯準銀行）。12/17 一次 Bills 買進 2.8 B、投標 33.4 B。H.4.1 截至 12/16：Bills 週三 +4.2 B、MBS −0.2 B，公債＋MBS 淨增約 4.1 B（計算）。和 12/15 稅款讓 TGA 單日增加 87.9 B 相比，RMP 一個月 10 B 的量很小，本週準備金的波動主要仍來自 TGA（解讀）。",
+  "plain_rmp": "聯準會這個月重新打開「補水器」，但水量很小（一個月約 10 B）。它是為了年底和 1 月財政部錢包變胖時，先幫銀行補一點水，不是要讓市場大量變寬鬆（解讀）。",
+  "reg_note": [
+    "SEC 34-107081（12/8 提案）：仍待刊登 Federal Register，意見期為刊登後 60 天。內容是券商保管加密資產與代幣化證券的資本與客戶保護規則，對準備金、TGA、短端利率沒有直接影響；長期影響在於合規穩定幣與代幣化公債對 Bills 與擔保品的需求（解讀）。"
   ]
 }

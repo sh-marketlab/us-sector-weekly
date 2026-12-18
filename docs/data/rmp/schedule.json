@@ -1,0 +1,87 @@
+{
+ "source": "紐約聯準銀行 Treasury Securities Operational Details（每月中公布下一期購債計畫）",
+ "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+ "updated": "2026-12-18",
+ "how_to_update": "每月中紐約聯準銀行公布新一期（約月中到下月中）時，在 periods 末端加一列：start、end、rmp_b（RMP 約數）、reinv_b（MBS 本金再投資約數），單位十億美元。",
+ "policy": "FOMC 指示：在適當時機透過 RMP 增加 SOMA 持有，以維持充裕準備金；買 Bills，必要時買剩餘期限 3 年以內公債；不買 4 週內到期。金額依準備金供需預測逐月設定，非固定路徑。",
+ "periods": [
+  {
+   "start": "2025-12-12",
+   "end": "2026-01-14",
+   "rmp_b": 40,
+   "reinv_b": 14.4
+  },
+  {
+   "start": "2026-01-15",
+   "end": "2026-02-12",
+   "rmp_b": 40,
+   "reinv_b": 15.4
+  },
+  {
+   "start": "2026-02-13",
+   "end": "2026-03-12",
+   "rmp_b": 40,
+   "reinv_b": 13.4
+  },
+  {
+   "start": "2026-03-13",
+   "end": "2026-04-13",
+   "rmp_b": 40,
+   "reinv_b": 13.8
+  },
+  {
+   "start": "2026-04-14",
+   "end": "2026-05-13",
+   "rmp_b": 25,
+   "reinv_b": 15.5
+  },
+  {
+   "start": "2026-05-14",
+   "end": "2026-06-11",
+   "rmp_b": 10,
+   "reinv_b": 16.3
+  },
+  {
+   "start": "2026-06-12",
+   "end": "2026-07-13",
+   "rmp_b": 10,
+   "reinv_b": 16.5
+  },
+  {
+   "start": "2026-07-14",
+   "end": "2026-08-13",
+   "rmp_b": 10,
+   "reinv_b": 17.6
+  },
+  {
+   "start": "2026-08-14",
+   "end": "2026-09-14",
+   "rmp_b": 0,
+   "reinv_b": 17.0
+  },
+  {
+   "start": "2026-09-15",
+   "end": "2026-10-14",
+   "rmp_b": 0,
+   "reinv_b": 15.6
+  },
+  {
+   "start": "2026-10-15",
+   "end": "2026-11-13",
+   "rmp_b": 0,
+   "reinv_b": 14.6
+  },
+  {
+   "start": "2026-11-16",
+   "end": "2026-12-11",
+   "rmp_b": 0,
+   "reinv_b": 14.0
+  },
+  {
+   "start": "2026-12-14",
+   "end": "2027-01-14",
+   "rmp_b": 10,
+   "reinv_b": 12.4
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "updated": "2026-12-18",
+ "how_to_update": "排程任務每週四搜尋各項目的最新進度（Federal Register 刊登、意見期截止、定案、生效、法遵日），有變化就更新 status、stage 與 milestones，並在 commentary 的 reg_note 說明。",
+ "items": [
+  {
+   "id": "sec-34-107081",
+   "title": "券商財務責任規則適用於代幣化證券與非證券加密資產",
+   "title_en": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+   "agency": "SEC（美國證管會）",
+   "release": "Release No. 34-107081；File No. S7-2026-41；RIN 3235-AN48",
+   "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
+   "stage": "提案（意見徵詢前）",
+   "status": "注意",
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "event": "SEC 提出規則提案",
+     "status": "done"
+    },
+    {
+     "date": null,
+     "event": "刊登 Federal Register（意見期由此起算）",
+     "status": "pending"
+    },
+    {
+     "date": null,
+     "event": "意見期截止：Federal Register 刊登後 60 天",
+     "status": "pending"
+    },
+    {
+     "date": "2027-01-18",
+     "event": "GENIUS 法最晚生效日（或主管機關定案實施細則後 120 天，取較早者）",
+     "status": "pending"
+    },
+    {
+     "date": null,
+     "event": "SEC 定案（final rule）",
+     "status": "pending"
+    },
+    {
+     "date": null,
+     "event": "法遵（compliance）日期：提案可見部分未載明",
+     "status": "unknown"
+    }
+   ],
+   "scope": "直接對象是券商（broker-dealer）：新增 Rule 15c3-6／15c3-6a，讓同一家券商可同時保管傳統證券、代幣化證券與非證券加密資產；修改淨資本（15c3-1）、客戶保護（15c3-3）與帳冊申報規則。",
+   "key_points": [
+    "GENIUS 法合規的支付型穩定幣：券商自有部位折扣（haircut）2%；不合規穩定幣 100%。",
+    "發行人自行發行的代幣化證券：折扣與傳統證券相同；第三方代幣化證券個案認定。",
+    "保管非證券加密資產客戶帳戶的券商：最低淨資本 25 萬美元；介紹型 5 萬美元。",
+    "非證券加密資產另立準備金計算與專戶，不與證券準備金互抵。",
+    "SEC 估計 2026–2035 年合規成本現值約 11.3–13.0 億美元（7%／3% 折現）。"
+   ],
+   "channels": [
+    "（解讀）與貨幣、債市的連結是間接的：合規穩定幣若因券商持有成本下降而擴大，其準備資產多半放在短天期公債、公債回購與政府型 MMF，會增加 Bills 需求、可能把部分銀行存款轉成穩定幣準備。",
+    "（解讀）代幣化公債／代幣化 MMF 若比照傳統證券折扣，可作為券商擔保品，長期可能改變回購市場的擔保品結構。",
+    "（解讀）提案可見部分沒有直接修改 MMF、回購、公債清算或銀行準備金規定；短期對準備金、TGA、SOFR 沒有可量化影響。"
+   ],
+   "impact": "間接、長期（☆ 自訂：直接／間接／有限）",
+   "watch": [
+    "Federal Register 刊登日與意見期截止日",
+    "業界意見是否聚焦穩定幣 2% 折扣與代幣化公債擔保品",
+    "GENIUS 法 2027-01-18 前後財政部與銀行主管機關的實施細則",
+    "定案版本是否擴大到回購或公債擔保品"
+   ],
+   "sources": [
+    {
+     "name": "SEC 提案原文（PDF）",
+     "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf"
+    },
+    {
+     "name": "Lowenstein Sandler 摘要",
+     "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/sec-proposes-broker-dealer-financial-responsibility-framework-for-tokenized-securities-and-non-security-crypto-assets-fctm"
+    },
+    {
+     "name": "CoinDesk（2026/12/8）",
+     "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+    }
+   ]
+  }
+ ]
+}
