@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:17:50+00:00",
+ "generated_at": "2026-12-18T23:00:31+00:00",
  "unit": "B",
  "weeks": [
   {
@@ -261,8 +261,8 @@
   },
   {
    "week_ending": "2026-12-16",
-   "source": "ICI（截至 2026/12/16；使用者提供新聞稿 PDF，12/18 補入）",
-   "commentary_file": "2026-12-17-thu.json",
+   "source": "ICI 原頁（截至 2026/12/16；12/17 發布），與使用者 12/18 提供的新聞稿 PDF 數字一致",
+   "commentary_file": "2026-12-18-fri.json",
    "gov_total": {
     "assets": 6676.04,
     "chg": -29.44
