@@ -420,9 +420,11 @@ function renderLiq(D, C0){
     (nz(hy.value) ? c("高收益債利差", hy.value.toFixed(2), "%", `一年位置 ${hy.pct ?? "—"}%`, hy.signal)
                   : c("HYG/SHY", nz(hs.value) ? hs.value.toFixed(4) : "—", "", `一年位置 ${hs.pct ?? "—"}%`, hs.signal)) + `</div>`;
   if (C0.liquidity_chain && C0.liquidity_chain.length) h += `<div class="panel"><div class="chain">${C0.liquidity_chain.map((s, i) => `${i ? '<div class="arr">▶</div>' : ""}<div class="step" style="border-color:${s.color || "#2f7d6b"}"><div class="h" style="background:${s.color || "#2f7d6b"}">${esc(s.title)}</div><div class="b">${rich(s.detail)}</div></div>`).join("")}</div></div>`;
+  const CT = L.credit_tiers;
+  if (CT && CT.tiers) h += `<p><b>信用利差分層：</b><b style="color:${CT.level >= 3 ? "#d1453b" : CT.level >= 1 ? "#e8a23a" : "#2f9a72"}">${esc(CT.name)}</b> — ${esc(CT.text)}${(CT.notes || []).length ? "（" + esc(CT.notes[0]) + "）" : ""}</p>`;
   if (C0.qra_note) h += `<p><b>財政部 QRA：</b>${rich(C0.qra_note)}</p>`;
   h += plainBox(C0.plain_liquidity);
-  h += `<p><a href="liquidity.html?r=${esc(key)}"><b>→ 打開完整「資金足跡週報」</b></a>：H.4.1 五步驟、準備金瀑布圖、四週趨勢、TGA 情境、利率階梯、信用與金融情勢、公債標售、MMF、CFTC、QRA、預測答案表。</p>`;
+  h += `<p><a href="liquidity.html?r=${esc(key)}"><b>→ 打開完整「資金足跡週報」</b></a>：H.4.1 五步驟、準備金瀑布圖、四週趨勢、TGA 情境、利率階梯、信用分層、信用與金融情勢、公債標售、MMF、CFTC、QRA、預測答案表。</p>`;
   return h;
 }
 

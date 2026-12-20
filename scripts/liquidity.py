@@ -18,6 +18,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+from credit_tiers import FRED_IDS as CREDIT_TIER_IDS, TIERS as CREDIT_TIERS, evaluate_tiers
 from liqcalc import (bid_to_cover_band, direction_check, fixed_signal, last_on_or_before, pct_rank,
                      pct_signal, r, rmp_summary, tga_scenarios, waterfall, worse)
 
@@ -625,6 +626,20 @@ def build_liquidity() -> dict:
         except Exception as e:  # noqa: BLE001
             log(f"FRED {sid} 失敗：{e}")
             rates_block.append({"name": nm, "group": "FRED（選用）", "value": None, "note": f"FRED 失敗（{type(e).__name__}）"})
+    # 信用利差分層（CCC／B／BB／BBB）：風險停在哪一層、往哪一層移動
+    try:
+        tier_start = (today - timedelta(days=760)).isoformat()   # 一年位置＋60 日熱力圖需要約兩年
+        ts = {sid: fred(sid, tier_start) for sid in CREDIT_TIER_IDS}
+        if all(v is None for v in ts.values()):
+            raise RuntimeError("未設定 FRED_API_KEY")
+        ser = {sid: [[d.strftime("%Y-%m-%d"), float(v)] for d, v in (x if x is not None else pd.Series(dtype=float)).items()]
+               for sid, x in ts.items()}
+        out["credit_tiers"] = evaluate_tiers(ser)
+        for id_, sid, nm, desc in CREDIT_TIERS:
+            rates_block.append(ind(f"{nm} 利差（{sid}）", ts.get(sid), bad="high", group="信用分層", max_age=21, note=f"★ 一年分布；{desc}"))
+        log(f"信用分層：{out['credit_tiers']['name']}")
+    except Exception as e:  # noqa: BLE001
+        log(f"信用分層失敗：{type(e).__name__} {e}")
     out["rates"] = rates_block
 
     try:
