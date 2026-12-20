@@ -102,6 +102,38 @@ function indTable(list){
     : `<tr><td class="l">${esc(x.name)}</td><td class="num"><b>${f(x.value, x.unit === "bp" ? 0 : x.unit === "B" ? 1 : (Math.abs(x.value) < 10 ? (x.unit === "" ? 4 : 2) : 2))}</b>${x.unit === "%" ? "%" : x.unit === "bp" ? "bp" : ""}</td><td>${md(x.date)}</td><td class="num ${cls(x.chg_wk)}">${sg(x.chg_wk, (x.chg_unit === "bp" || x.unit === "bp") ? 0 : (Math.abs(x.chg_wk) < 1 ? 3 : 2), (x.chg_unit === "bp" || x.unit === "bp") ? "bp" : "")}</td><td>${nz(x.pct) ? x.pct + "%" : "—"}<br>${rangeBar(x)}</td><td>${sig(x.signal)}</td><td class="l small">${esc(x.note || "")}</td></tr>`));
 }
 
+// ------------------------------------------------------------------ 跨領域同步度（本週宏觀總結）
+function renderSync(Y){
+  if (!Y || !Y.domains) return empty("跨領域同步度資料未取得（讀自每日觀察）");
+  const LC = {none:"#2f9a72", info:"#8b9690", yellow:"#e8a23a", red:"#d1453b"};
+  const W = Y.week || {dates: [], rows: [], n: []};
+  const onNames = Y.domains.filter(d => d.on).map(d => d.name);
+  const wkOn = (W.rows || []).filter(r => r.days_on).map(r => `${r.name} ${r.days_on} 天`);
+  const lead = `本週同步度最高 <b>${W.peak ?? "—"}/4</b>${W.peak_date ? `（${md(W.peak_date)}）` : ""}；最近一天 <b style="color:${LC[Y.light]}">${Y.n}/4 ${esc(Y.light_name)}</b>` +
+    `${onNames.length ? `，惡化中：${esc(onNames.join("、"))}` : "，四個領域都沒有惡化"}。` +
+    `本週有惡化的領域：${wkOn.length ? esc(wkOn.join("、")) : "無"}。背離判讀：<b>${esc(Y.quadrant.name)}</b>（${esc(Y.quadrant.text)}）。` +
+    `資金流向轉變訊號：<b>${Y.turn && Y.turn.on ? "成立" : "未成立"}</b>。`;
+  const cell = v => `<td style="text-align:center;background:${v ? "#d1453b22" : "transparent"}">${v ? "<b style='color:#d1453b'>●</b>" : "<span style='color:#c5cdc9'>○</span>"}</td>`;
+  const grid = tbl(["領域", ...W.dates.map(d => md(d)), "本週天數", "這一輪起點"], (W.rows || []).map(r => {
+      const dm = Y.domains.find(x => x.id === r.id) || {};
+      return `<tr><td class="l"><b>${esc(r.name)}</b><br><span class="small note">${esc(dm.desc || "")}</span></td>${r.cells.map(cell).join("")}<td class="num">${r.days_on}</td><td>${dm.since ? md(dm.since) : "—"}</td></tr>`;
+    }).concat([`<tr><td class="l"><b>同步度</b></td>${(W.n || []).map(n => `<td class="num"><b style="color:${n >= 3 ? "#d1453b" : n >= 2 ? "#e8a23a" : "#17231e"}">${n}/4</b></td>`).join("")}<td></td><td></td></tr>`]));
+  const T = Y.timeline || {}, ds = T.dates || [];
+  const tl = `<div class="panel">${Y.domains.map(d => {
+      const segs = (T.segs || {})[d.id] || [];
+      return `<div style="display:grid;grid-template-columns:72px 1fr;gap:8px;align-items:center;margin-bottom:3px;font-size:12px"><span>${esc(d.name)}</span><div style="display:flex;gap:1px;height:14px">${ds.map(x => `<span style="flex:1;border-radius:1px;background:${segs.some(([a, b]) => a <= x && x <= b) ? "#d1453b" : "#eef2f0"}" title="${x}"></span>`).join("")}</div></div>`;
+    }).join("")}<p class="note">${ds.length ? md(ds[0]) + " → " + md(ds[ds.length - 1]) : ""}，每格一個交易日；紅格＝該領域當天惡化中。${Y.contagion ? "<b>傳染順序：</b>" + esc(Y.contagion) : "目前沒有正在惡化的領域。"}</p></div>`;
+  const q = Y.quadrant.key, Q = (k, t, sub) => `<td style="padding:8px;border:1px solid #dfe6e2;background:${q === k ? "#e8a23a22" : "#fff"};font-weight:${q === k ? 700 : 400}">${t}<br><span class="small note">${sub}</span></td>`;
+  const quad = `<table style="border-collapse:collapse;width:100%"><tr><td></td><td class="small note" style="text-align:center">同步度低（&lt;2）</td><td class="small note" style="text-align:center">同步度高（≥2）</td></tr>
+    <tr><td class="small note">情緒恐慌</td>${Q("event", "事件衝擊型", "水管沒壞，常是快修復")}${Q("full", "全面危機", "不接刀")}</tr>
+    <tr><td class="small note">情緒平靜</td>${Q("normal", "正常", "")}${Q("complacent", "系統惡化、市場平靜", "最危險")}</tr></table>`;
+  const ic = v => v === true ? "✅" : v === false ? "▫️" : "❔";
+  const turn = `<b style="color:${Y.turn.on ? "#2f9a72" : "#8b9690"}">資金流向轉變（底部訊號）：${Y.turn.on ? "成立" : "未成立"}</b><ul class="bul">${Y.turn.checks.map(c => `<li>${ic(c.on)} ${esc(c.text)}</li>`).join("")}</ul>`;
+  return `<div class="callout">${lead}</div>` + grid + `<h3>傳染順序 — 最近 60 個交易日</h3>` + tl +
+    `<div class="two"><div class="panel"><b>背離矩陣：同步度 × 情緒</b>（VIX ${nz(Y.sentiment?.vix) ? f(Y.sentiment.vix, 1) : "—"}、CNN ${nz(Y.sentiment?.fg) ? Math.round(Y.sentiment.fg) : "—"}）${quad}</div><div class="panel">${turn}</div></div>` +
+    `<p class="note">四個「原因」領域：國債（2Y／10Y 十日上升 ≥ 15bp、MOVE 一年 80% 以上且上升）、信用（整體 HY 或單 B／BB／BBB 較前一週中位數擴大 ≥ 5%）、短期資金（SOFR−IORB ≥ 5bp、SOFR 第 99 百分位−IORB ≥ 15bp、SRF ≥ 5B；排除月底月初與繳稅日）、美元（DXY 十日上升 ≥ 2%、日圓十日升值 ≥ 3%）。黃燈：≥ 2 個領域連續 3 天；紅燈：≥ 3 個，或 ≥ 2 個連續 5 天。股市情緒（VIX、CNN 恐懼與貪婪）不算入同步度，只用來看背離。數據讀自每日觀察（${esc(Y.source_updated || "")}）；門檻為經驗值，尚未回測。</p>`;
+}
+
 // ------------------------------------------------------------------ 信用利差分層
 function heatRGB(p){
   if (!nz(p)) return "#eef2f0";
@@ -146,10 +178,13 @@ function render(D, L, C, key, X){
     k("#c9463c", "TGA 財政部帳戶（週三）", B(tga.wed), " B", `週平均 ${sg(tga.chg_wk)} · 一年位置 ${nz(tga.pct) ? tga.pct + "%" : "—"}`) +
     k("#6a4fd1", "國內逆回購（週三）", B(rrpd.wed), " B", `緩衝墊 · ${rrpd.signal || ""}`) +
     k("#2f8a5a", "淨流動性（週三）", B(nl.level), " B", `一週 ${sg(nl.chg)} · 簡易變化 ${sg(nl.simple_chg)}`);
-  $("#navtop").innerHTML = `<a href="index.html${key ? "?r=" + key : ""}">← 回到美股板塊週報</a><a href="#credit">信用分層</a><a href="#rmp">RMP 購債</a><a href="#qra">財政部 QRA</a><a href="#regs">法規追蹤</a><a href="#score">預測答案表</a>`;
+  $("#navtop").innerHTML = `<a href="index.html${key ? "?r=" + key : ""}">← 回到美股板塊週報</a><a href="#sync">宏觀總結</a><a href="#credit">信用分層</a><a href="#rmp">RMP 購債</a><a href="#qra">財政部 QRA</a><a href="#regs">法規追蹤</a><a href="#score">預測答案表</a>`;
 
   let h = "";
   if (H.error) h += `<div class="plain"><b class="lbl">注意</b>— ${esc(H.error)}</div>`;
+
+  // 本週宏觀總結：跨領域同步度（放在最前面）
+  h += sec("sync", "本週宏觀總結 — 跨領域同步度", renderSync(L.sync));
 
   // 一眼看懂
   const flowRows = [
