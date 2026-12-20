@@ -102,6 +102,34 @@ function indTable(list){
     : `<tr><td class="l">${esc(x.name)}</td><td class="num"><b>${f(x.value, x.unit === "bp" ? 0 : x.unit === "B" ? 1 : (Math.abs(x.value) < 10 ? (x.unit === "" ? 4 : 2) : 2))}</b>${x.unit === "%" ? "%" : x.unit === "bp" ? "bp" : ""}</td><td>${md(x.date)}</td><td class="num ${cls(x.chg_wk)}">${sg(x.chg_wk, (x.chg_unit === "bp" || x.unit === "bp") ? 0 : (Math.abs(x.chg_wk) < 1 ? 3 : 2), (x.chg_unit === "bp" || x.unit === "bp") ? "bp" : "")}</td><td>${nz(x.pct) ? x.pct + "%" : "—"}<br>${rangeBar(x)}</td><td>${sig(x.signal)}</td><td class="l small">${esc(x.note || "")}</td></tr>`));
 }
 
+// ------------------------------------------------------------------ 信用利差分層
+function heatRGB(p){
+  if (!nz(p)) return "#eef2f0";
+  const st = [[0,[47,154,114]],[50,[226,232,229]],[80,[232,162,58]],[100,[209,69,59]]];
+  let a = st[0], b = st[st.length-1];
+  for (let k = 0; k < st.length-1; k++) if (p >= st[k][0] && p <= st[k+1][0]) { a = st[k]; b = st[k+1]; break; }
+  const t = (p - a[0]) / ((b[0] - a[0]) || 1);
+  return `rgb(${a[1].map((x, j) => Math.round(x + (b[1][j] - x) * t)).join(",")})`;
+}
+function renderCreditTiers(T){
+  if (!T || !T.tiers) return empty("信用分層資料未取得（需要 FRED_API_KEY）");
+  const LC = {0:"#2f9a72",1:"#e8a23a",2:"#e8a23a",3:"#d1453b",4:"#d1453b"};
+  const steps = ["平靜","底層 CCC","中層 B","頂層 BB","投資等級 BBB"];
+  const lad = `<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0">${steps.map((n, k) => `<div style="text-align:center;font-size:12px;padding:5px 2px;border-radius:6px;border:1px solid ${k === T.level ? LC[k] : "#dfe6e2"};background:${k === T.level ? LC[k] + "22" : "#f6f8f7"};color:${k === T.level ? LC[k] : "#8b9690"};font-weight:${k === T.level ? 700 : 400}">${n}</div>`).join("")}</div>`;
+  const mv = x => x.move === "widen" ? `<b style="color:#d1453b">擴大中</b>` : x.move === "tight" ? `<b style="color:#2f9a72">收斂中</b>` : "持平";
+  const rowT = x => x.value == null ? "" : `<tr><td class="l"><b>${esc(x.name)}</b><br><span class="small note">${esc(x.desc || "")}</span></td><td class="num"><b>${f(x.value, 2)}</b>%</td><td class="num">${f(x.base_week, 2)}%</td><td class="num ${cls(x.chg_bp)}">${sg(x.chg_bp, 0, "bp")}<br><span class="small">${nz(x.chg_pct) ? (x.chg_pct > 0 ? "+" : "") + x.chg_pct.toFixed(1) + "%" : ""}</span></td><td>${nz(x.pct1y) ? x.pct1y + "%" : "—"}<br>${rangeBar({value: x.value, lo: x.lo1y, hi: x.hi1y})}</td><td>${mv(x)}${x.hot ? '<br><span class="small" style="color:#e8a23a">一年高檔</span>' : ""}</td></tr>`;
+  const rowG = g => `<tr><td class="l">${esc(g.name)}</td><td class="num"><b>${f(g.value, 2)}</b></td><td class="num ${cls(g.chg_bp)}">${sg(g.chg_bp, 0, "bp")}</td><td>${nz(g.pct1y) ? g.pct1y + "%" : "—"}</td><td class="l small">${g.chg_bp <= -5 ? "差距縮小：上一層追上來，或下一層好轉" : g.chg_bp >= 5 ? "差距拉大：下一層惡化較快" : "持平"}</td></tr>`;
+  const H = T.heat || {}, base = H.ccc || [];
+  const heat = base.length ? `<div class="panel">${[["bbb","BBB"],["bb","BB"],["b","單 B"],["ccc","CCC 以下"]].map(([k, n]) => {
+      const m = Object.fromEntries((H[k] || []).map(x => [x[0], x[1]]));
+      return `<div style="display:grid;grid-template-columns:72px 1fr;gap:8px;align-items:center;margin-bottom:3px;font-size:12px"><span>${n}</span><div style="display:flex;gap:1px;height:16px">${base.map(([d]) => `<span style="flex:1;border-radius:1px;background:${heatRGB(m[d])}" title="${d} ${n}：一年位置 ${m[d] ?? "—"}%"></span>`).join("")}</div></div>`;
+    }).join("")}<p class="note">${md(base[0][0])} → ${md(base[base.length-1][0])}，每格一個交易日；顏色＝當天在自己一年內的位置（綠低、紅高）。由下往上變紅＝風險往上層蔓延。</p></div>` : "";
+  return `<div class="callout"><b style="color:${LC[T.level]}">${esc(T.name)}</b>　${esc(T.text)}${(T.notes || []).length ? "<br>" + T.notes.map(n => "⚠ " + esc(n)).join("<br>") : ""}</div>` + lad +
+    tbl(["評等", "OAS", "前一週中位數", "較前一週中位數", "一年位置", "狀態"], T.tiers.map(rowT).concat([rowT(T.ref)])) +
+    `<h3>層與層的差距</h3>` + tbl(["差距", "百分點", "較前一週中位數", "一年位置", "解讀"], (T.gaps || []).map(rowG)) + heat +
+    `<p class="note">變動以「最新值 − 前一週（6～10 個交易日前）5 筆的中位數」計算，避開單日跳動；各層水位不同（CCC 十幾%、BBB 約 1%），所以「有沒有在動」用變動 %（≥ 5% 且 ≥ 5bp）判斷。判讀取「正在擴大的最上面一層」。資料：FRED ICE BofA OAS（BAMLH0A3HYC、BAMLH0A2HYB、BAMLH0A1HYBB、BAMLC0A4CBBB、BAMLH0A0HYM2）。</p>`;
+}
+
 // ------------------------------------------------------------------ render
 function render(D, L, C, key, X){
   X = X || {};
@@ -118,7 +146,7 @@ function render(D, L, C, key, X){
     k("#c9463c", "TGA 財政部帳戶（週三）", B(tga.wed), " B", `週平均 ${sg(tga.chg_wk)} · 一年位置 ${nz(tga.pct) ? tga.pct + "%" : "—"}`) +
     k("#6a4fd1", "國內逆回購（週三）", B(rrpd.wed), " B", `緩衝墊 · ${rrpd.signal || ""}`) +
     k("#2f8a5a", "淨流動性（週三）", B(nl.level), " B", `一週 ${sg(nl.chg)} · 簡易變化 ${sg(nl.simple_chg)}`);
-  $("#navtop").innerHTML = `<a href="index.html${key ? "?r=" + key : ""}">← 回到美股板塊週報</a><a href="#rmp">RMP 購債</a><a href="#qra">財政部 QRA</a><a href="#regs">法規追蹤</a><a href="#score">預測答案表</a>`;
+  $("#navtop").innerHTML = `<a href="index.html${key ? "?r=" + key : ""}">← 回到美股板塊週報</a><a href="#credit">信用分層</a><a href="#rmp">RMP 購債</a><a href="#qra">財政部 QRA</a><a href="#regs">法規追蹤</a><a href="#score">預測答案表</a>`;
 
   let h = "";
   if (H.error) h += `<div class="plain"><b class="lbl">注意</b>— ${esc(H.error)}</div>`;
@@ -145,6 +173,9 @@ function render(D, L, C, key, X){
   h += sec("lights", "訊號燈 — 整體判定", tbl(["判定", "指標", "週平均／週三", "週變化", "一年位置", "基準"], lightRows) +
     `<p class="note">★＝參考最近一年分布（約 61 週）；☆＝沒有外部依據、自訂的研習門檻；○＝只記方向。邊界值歸入較差的一側。</p>` +
     (C0.liquidity_watch && C0.liquidity_watch.length ? `<h3>本週需要確認的事項</h3><ul class="bul">${C0.liquidity_watch.map(x => `<li>${rich(x)}</li>`).join("")}</ul>` : ""));
+
+  // 信用分層
+  h += sec("credit", "信用利差分層 — 風險停在哪一層、往哪一層移動", renderCreditTiers(L.credit_tiers));
 
   // 五步驟
   const steps = C0.liquidity_steps && C0.liquidity_steps.length ? C0.liquidity_steps : autoSteps(H);
