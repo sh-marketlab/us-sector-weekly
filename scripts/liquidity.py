@@ -530,6 +530,43 @@ def rmp_block(h41: dict, sofr_iorb_bp=None) -> dict:
 
 
 # ============================================================ 組裝
+SYNC_URLS = [
+    "https://raw.githubusercontent.com/sh-marketlab/liquidity-dashboard/main/docs/watch_data.json",
+    "https://sh-marketlab.github.io/liquidity-dashboard/watch_data.json",
+]
+
+
+def sync_from_daily() -> dict:
+    """跨領域同步度：直接讀每日觀察（liquidity-dashboard）每天算好的結果，兩邊數字一致、不重複抓資料。
+    週報只取快照，並整理出本週（週一到最近交易日）每天每個領域的狀態。"""
+    last_err = None
+    for url in SYNC_URLS:
+        try:
+            j = get(url, timeout=30).json()
+            sy = j.get("sync")
+            if not sy:
+                raise ValueError("watch_data.json 沒有 sync 欄位")
+            dates = sy["timeline"]["dates"]
+            last = date.fromisoformat(dates[-1])
+            monday = last - timedelta(days=last.weekday())
+            week = [d for d in dates if date.fromisoformat(d) >= monday]
+            idx = {d: i for i, d in enumerate(dates)}
+            rows = []
+            for dm in sy["domains"]:
+                segs = sy["timeline"]["segs"].get(dm["id"]) or []
+                cells = [any(a <= d <= b for a, b in segs) for d in week]
+                rows.append({"id": dm["id"], "name": dm["name"], "cells": cells, "days_on": sum(cells)})
+            ns = [sy["timeline"]["n"][idx[d]] for d in week]
+            peak = max(ns) if ns else 0
+            sy["week"] = {"dates": week, "rows": rows, "n": ns, "peak": peak,
+                          "peak_date": week[ns.index(peak)] if ns else None}
+            sy["source_updated"] = j.get("updated")
+            return sy
+        except Exception as e:  # noqa: BLE001
+            last_err = e
+    raise RuntimeError(f"每日觀察同步度讀取失敗：{last_err}")
+
+
 def build_liquidity() -> dict:
     out: dict = {"generated_at": datetime.utcnow().isoformat(timespec="seconds") + "Z", "log": LOG}
     qra = None
@@ -641,6 +678,12 @@ def build_liquidity() -> dict:
     except Exception as e:  # noqa: BLE001
         log(f"信用分層失敗：{type(e).__name__} {e}")
     out["rates"] = rates_block
+
+    try:
+        out["sync"] = sync_from_daily()
+        log(f"跨領域同步度：{out['sync']['n']}/4 {out['sync']['light_name']}")
+    except Exception as e:  # noqa: BLE001
+        log(f"跨領域同步度失敗：{type(e).__name__} {e}")
 
     try:
         out["market"] = yahoo_block()
