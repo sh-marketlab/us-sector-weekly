@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "how_to_update": "排程任務每週四搜尋各項目的最新進度（Federal Register 刊登、意見期截止、定案、生效、法遵日），有變化就更新 status、stage 與 milestones，並在 commentary 的 reg_note 說明。",
  "items": [
   {
@@ -9,7 +9,7 @@
    "agency": "SEC（美國證管會）",
    "release": "Release No. 34-107081；File No. S7-2026-41；RIN 3235-AN48",
    "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
-   "stage": "提案（意見徵詢前）",
+   "stage": "提案（意見徵詢中，至 2027/2/16）",
    "status": "注意",
    "milestones": [
     {
@@ -18,13 +18,13 @@
      "status": "done"
     },
     {
-     "date": null,
-     "event": "刊登 Federal Register（意見期由此起算）",
-     "status": "pending"
+     "date": "2026-12-17",
+     "event": "刊登 Federal Register（文件號 2026-25711，意見期由此起算）",
+     "status": "done"
     },
     {
-     "date": null,
-     "event": "意見期截止：Federal Register 刊登後 60 天",
+     "date": "2027-02-16",
+     "event": "意見期截止：刊登後 60 天（2/15 遇假日順延）",
      "status": "pending"
     },
     {
@@ -75,8 +75,17 @@
     {
      "name": "CoinDesk（2026/12/8）",
      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+    },
+    {
+     "name": "Federal Register 公開檢閱版（2026-25711）",
+     "url": "https://public-inspection.federalregister.gov/2026-25711.pdf"
+    },
+    {
+     "name": "Digital Policy Alert（意見期日期）",
+     "url": "https://digitalpolicyalert.org/change/23209-broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security-crypto-assets"
     }
-   ]
+   ],
+   "updated": "2026-12-25"
   }
  ]
 }
