@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:51:08+00:00",
+ "generated_at": "2026-12-25T09:52:52+00:00",
  "unit": "B",
  "weeks": [
   {
@@ -314,7 +314,7 @@
   },
   {
    "week_ending": "2026-12-23",
-   "source": "ICI（截至 2026/12/23；使用者提供 ICI 週資料 Excel 檔 mm_summary_data_2026.xls，12/25 補入）",
+   "source": "ICI 官方週資料（截至 2026/12/23；ICI 官網 MMF 統計 Excel 檔 mm_summary_data_2026.xls，由使用者下載提供，12/25 補入）",
    "commentary_file": "2026-12-24-thu.json",
    "gov_total": {
     "assets": 6678.58,
