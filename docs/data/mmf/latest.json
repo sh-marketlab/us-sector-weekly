@@ -1,55 +1,55 @@
 {
- "generated_at": "2026-12-25T09:49:45+00:00",
+ "generated_at": "2026-12-25T09:51:08+00:00",
  "unit": "B",
- "week_ending": "2026-12-16",
- "source": "ICI 原頁（截至 2026/12/16；12/17 發布），與使用者 12/18 提供的新聞稿 PDF 數字一致",
- "commentary_file": "2026-12-18-fri.json",
+ "week_ending": "2026-12-23",
+ "source": "ICI（截至 2026/12/23；使用者提供 ICI 週資料 Excel 檔 mm_summary_data_2026.xls，12/25 補入）",
+ "commentary_file": "2026-12-24-thu.json",
  "gov_total": {
-  "assets": 6676.04,
-  "chg": -29.44
+  "assets": 6678.58,
+  "chg": 2.54
  },
  "gov_retail": {
-  "assets": 1997.03,
-  "chg": 1.31
+  "assets": 2015.99,
+  "chg": 18.96
  },
  "gov_inst": {
-  "assets": 4679.02,
-  "chg": -30.75
+  "assets": 4662.59,
+  "chg": -16.42
  },
  "prime_total": {
-  "assets": 1227.19,
-  "chg": 2.79
+  "assets": 1233.22,
+  "chg": 6.03
  },
  "prime_retail": {
-  "assets": 984.35,
-  "chg": 0.37
+  "assets": 989.96,
+  "chg": 5.61
  },
  "prime_inst": {
-  "assets": 242.84,
-  "chg": 2.41
+  "assets": 243.26,
+  "chg": 0.41
  },
  "taxexempt_total": {
-  "assets": 164.33,
-  "chg": 3.43
+  "assets": 169.22,
+  "chg": 4.88
  },
  "taxexempt_retail": {
-  "assets": 148.91,
-  "chg": 1.78
+  "assets": 153.18,
+  "chg": 4.27
  },
  "taxexempt_inst": {
-  "assets": 15.42,
-  "chg": 1.65
+  "assets": 16.04,
+  "chg": 0.61
  },
  "total": {
-  "assets": 8067.57,
-  "chg": -23.22
+  "assets": 8081.02,
+  "chg": 13.45
  },
  "retail": {
-  "assets": 3130.29,
-  "chg": 3.47
+  "assets": 3159.13,
+  "chg": 28.84
  },
  "inst": {
-  "assets": 4937.28,
-  "chg": -26.69
+  "assets": 4921.89,
+  "chg": -15.39
  }
 }
