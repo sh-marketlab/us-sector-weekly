@@ -34,6 +34,8 @@ docs/data/commentary/<session_date>-<session>.json   例：2026-11-06-fri.json
 18. **RMP（準備金管理購債）**：讀 `liquidity.rmp`（計畫額 `history`／`current`、實際買進 `recent`、`h41_check`）。三件事分開寫：① 計畫額較上期上調／下調／暫停（這才是政策訊號，每月中公布一次）；② 本期已執行量與進度（操作日不均勻，只看「如期／超前／落後」）；③ H.4.1 淨增估計（公債＋MBS 週三變化）。每筆操作含 MBS 再投資，不能把買進總額全部當成 RMP；也不要把單週準備金變化歸因給 RMP（單週 TGA 波動常是 RMP 的數倍）。紐約聯準銀行公布新一期計畫後，更新 `docs/data/rmp/schedule.json`（加一列 start／end／rmp_b／reinv_b、改 `updated`）。寫在 `rmp_note`、`plain_rmp`。
 19. **法規追蹤**：每週四搜尋 `docs/data/regs/tracker.json` 每個項目的進度（Federal Register 刊登、意見期截止、定案、生效、法遵日）。有變化就更新該項目的 `stage`、`milestones`（填日期、status 改 done）、`updated`，並在 `reg_note` 用 1–2 句說明對準備金、Bills、回購或公債需求的傳導（標解讀）。沒有變化就寫「本週無新進度」。新增追蹤項目要由使用者提出。
 
+20. **禁用來源**：方格子（vocus.cc）上的文章內容無法保證正確，一律不搜尋引用、不列入 `sources`，也不用來核對數字。台股收盤、法人買賣超請用證交所（經 latest.json）、中央社、經濟日報、工商時報等媒體原文。
+
 ## 欄位（全部選填，沒有就省略）
 
 ```jsonc
