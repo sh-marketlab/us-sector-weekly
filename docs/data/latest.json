@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T22:48:48+00:00",
- "session": "thu",
+ "generated_at": "2026-12-25T22:49:07+00:00",
+ "session": "fri",
  "session_date": "2026-12-24",
  "thu_date": null,
- "market_closed_today": false,
+ "market_closed_today": true,
  "rules_note": "☆ 自訂、無外部參考點的門檻：強勢=週內相對SPY ≥+1.0pp 且當日資金分數>0；偏強=≥+0.3pp；弱勢=≤−1.0pp 且當日資金分數<0；偏弱=≤−0.3pp；其餘中性。由上往下依序判定。量比≥1.5 標示放量。",
  "us": {
   "benchmark": {
@@ -162,16 +162,8 @@
    {
     "ticker": "XLE",
     "name": "能源",
-    "date": "2026-12-24",
-    "close": 62.08,
-    "day_pct": 0.88,
-    "wtd_pct": 4.07,
-    "m1_pct": 3.38,
-    "vol_ratio": 0.34,
-    "flow": 0.3,
-    "stale": false,
-    "rs_pp": 2.3,
-    "signal": "強勢"
+    "rs_pp": null,
+    "signal": "保留"
    },
    {
     "ticker": "XLB",
@@ -567,28 +559,14 @@
    {
     "key": "energy",
     "name": "能源",
-    "day_pct": 0.72,
-    "wtd_pct": 4.03,
-    "m1_pct": 1.22,
-    "vol_ratio": 0.32,
-    "flow": 0.24,
-    "rs_pp": 2.26,
+    "day_pct": 0.67,
+    "wtd_pct": 4.02,
+    "m1_pct": 0.5,
+    "vol_ratio": 0.31,
+    "flow": 0.21,
+    "rs_pp": 2.25,
     "signal": "強勢",
     "members": [
-     {
-      "ticker": "XLE",
-      "name": "XLE",
-      "date": "2026-12-24",
-      "close": 62.08,
-      "day_pct": 0.88,
-      "wtd_pct": 4.07,
-      "m1_pct": 3.38,
-      "vol_ratio": 0.34,
-      "flow": 0.3,
-      "stale": false,
-      "rs_pp": 2.3,
-      "signal": "強勢"
-     },
      {
       "ticker": "XOP",
       "name": "XOP",
@@ -988,12 +966,6 @@
     1.9,
     2.55
    ],
-   "XLE": [
-    1.51,
-    3.01,
-    3.17,
-    4.07
-   ],
    "XLB": [
     0.6,
     0.68,
@@ -1038,9 +1010,9 @@
    {
     "ticker": "DX-Y.NYB",
     "name": "美元指數",
-    "value": 106.064,
+    "value": 106.06,
     "day_pct": -0.29,
-    "wtd_pct": -0.21
+    "wtd_pct": -0.22
    },
    {
     "ticker": "CL=F",
@@ -1059,29 +1031,29 @@
   ]
  },
  "taiwan": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "relation": "before",
-  "reacts_to_us": "2026-12-22",
+  "reacts_to_us": "2026-12-23",
   "indices": [
    {
     "ticker": "^TWII",
     "name": "加權指數",
-    "date": "2026-12-23",
-    "close": 37271.1289,
-    "day_pct": -3.61,
-    "wtd_pct": -3.03,
-    "m1_pct": -7.11,
-    "vol_ratio": 1.03,
-    "flow": -3.73,
+    "date": "2026-12-24",
+    "close": 38040.0195,
+    "day_pct": 2.06,
+    "wtd_pct": -1.03,
+    "m1_pct": -0.41,
+    "vol_ratio": 0.9,
+    "flow": 1.85,
     "stale": false
    }
   ],
   "usdtwd": {
-   "date": "2026-12-23",
-   "close": 33.0779,
-   "day_pct": 0.19,
-   "wtd_pct": -0.06,
-   "m1_pct": 0.7,
+   "date": "2026-12-24",
+   "close": 33.0537,
+   "day_pct": -0.07,
+   "wtd_pct": -0.14,
+   "m1_pct": 0.4,
    "vol_ratio": null,
    "flow": null,
    "stale": false
@@ -1245,50 +1217,50 @@
    },
    {
     "date": "2026-12-24",
-    "premium_pct": 8.32
+    "premium_pct": 8.55
    }
   ],
   "mapping": [
    {
     "key": "semis",
     "us_name": "半導體",
-    "us_ref_date": "2026-12-22",
-    "us_day_pct": -4.13,
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 1.84,
     "us_wtd_pct": -3.35,
     "tw_name": "台股半導體",
-    "tw_day_pct": -5.09,
-    "tw_wtd_pct": -4.07,
+    "tw_day_pct": 1.34,
+    "tw_wtd_pct": -2.78,
     "members": [
      {
       "ticker": "2330.TW",
-      "close": 2065.0,
-      "day_pct": -3.73,
-      "wtd_pct": -2.82,
-      "vol_ratio": 0.68,
+      "close": 2120.0,
+      "day_pct": 2.66,
+      "wtd_pct": -0.24,
+      "vol_ratio": 0.42,
       "stale": false
      },
      {
       "ticker": "2454.TW",
-      "close": 3510.0,
-      "day_pct": -5.9,
-      "wtd_pct": -3.31,
-      "vol_ratio": 0.79,
+      "close": 3515.0,
+      "day_pct": 0.14,
+      "wtd_pct": -3.17,
+      "vol_ratio": 0.51,
       "stale": false
      },
      {
       "ticker": "2303.TW",
-      "close": 82.1,
-      "day_pct": -4.42,
-      "wtd_pct": -4.53,
-      "vol_ratio": 0.68,
+      "close": 82.3,
+      "day_pct": 0.24,
+      "wtd_pct": -4.3,
+      "vol_ratio": 0.58,
       "stale": false
      },
      {
       "ticker": "3711.TW",
-      "close": 496.5,
-      "day_pct": -6.32,
-      "wtd_pct": -5.61,
-      "vol_ratio": 0.74,
+      "close": 508.0,
+      "day_pct": 2.32,
+      "wtd_pct": -3.42,
+      "vol_ratio": 0.71,
       "stale": false
      }
     ]
@@ -1296,43 +1268,43 @@
    {
     "key": "megacap",
     "us_name": "科技巨頭",
-    "us_ref_date": "2026-12-22",
-    "us_day_pct": -0.3,
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 0.73,
     "us_wtd_pct": 2.41,
     "tw_name": "台股 AI 伺服器",
-    "tw_day_pct": -2.39,
-    "tw_wtd_pct": -1.29,
+    "tw_day_pct": 3.9,
+    "tw_wtd_pct": 2.54,
     "members": [
      {
       "ticker": "2382.TW",
-      "close": 289.5,
-      "day_pct": 1.05,
-      "wtd_pct": 3.02,
-      "vol_ratio": 1.57,
+      "close": 296.0,
+      "day_pct": 2.25,
+      "wtd_pct": 5.34,
+      "vol_ratio": 1.35,
       "stale": false
      },
      {
       "ticker": "2317.TW",
-      "close": 219.5,
-      "day_pct": -2.66,
-      "wtd_pct": -1.35,
-      "vol_ratio": 0.79,
+      "close": 225.0,
+      "day_pct": 2.51,
+      "wtd_pct": 1.12,
+      "vol_ratio": 0.71,
       "stale": false
      },
      {
       "ticker": "3231.TW",
-      "close": 143.5,
-      "day_pct": -3.04,
-      "wtd_pct": -3.37,
-      "vol_ratio": 0.59,
+      "close": 147.0,
+      "day_pct": 2.44,
+      "wtd_pct": -1.01,
+      "vol_ratio": 0.58,
       "stale": false
      },
      {
       "ticker": "6669.TW",
-      "close": 1545.0,
-      "day_pct": -4.92,
-      "wtd_pct": -3.44,
-      "vol_ratio": 1.25,
+      "close": 1675.0,
+      "day_pct": 8.41,
+      "wtd_pct": 4.69,
+      "vol_ratio": 1.29,
       "stale": false
      }
     ]
@@ -1340,51 +1312,51 @@
    {
     "key": "dc_grid",
     "us_name": "資料中心與電網",
-    "us_ref_date": "2026-12-22",
-    "us_day_pct": -1.64,
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 1.19,
     "us_wtd_pct": 1.51,
     "tw_name": "台股重電·散熱",
-    "tw_day_pct": -4.63,
-    "tw_wtd_pct": -6.6,
+    "tw_day_pct": 4.19,
+    "tw_wtd_pct": -2.88,
     "members": [
      {
       "ticker": "1513.TW",
-      "close": 139.0,
-      "day_pct": -0.71,
-      "wtd_pct": 0.36,
-      "vol_ratio": 0.95,
+      "close": 139.5,
+      "day_pct": 0.36,
+      "wtd_pct": 0.72,
+      "vol_ratio": 0.56,
       "stale": false
      },
      {
       "ticker": "1519.TW",
-      "close": 590.0,
-      "day_pct": -2.16,
-      "wtd_pct": -4.38,
+      "close": 611.0,
+      "day_pct": 3.56,
+      "wtd_pct": -0.97,
       "vol_ratio": 1.03,
       "stale": false
      },
      {
       "ticker": "1503.TW",
-      "close": 168.0,
-      "day_pct": -0.59,
-      "wtd_pct": 0.9,
-      "vol_ratio": 0.82,
+      "close": 172.0,
+      "day_pct": 2.38,
+      "wtd_pct": 3.3,
+      "vol_ratio": 0.99,
       "stale": false
      },
      {
       "ticker": "3017.TW",
-      "close": 2115.0,
-      "day_pct": -9.81,
-      "wtd_pct": -15.57,
-      "vol_ratio": 0.71,
+      "close": 2325.0,
+      "day_pct": 9.93,
+      "wtd_pct": -7.19,
+      "vol_ratio": 0.93,
       "stale": false
      },
      {
       "ticker": "3324.TWO",
-      "close": 759.0,
-      "day_pct": -9.86,
-      "wtd_pct": -14.33,
-      "vol_ratio": 0.54,
+      "close": 795.0,
+      "day_pct": 4.74,
+      "wtd_pct": -10.27,
+      "vol_ratio": 1.02,
       "stale": false
      }
     ]
@@ -1392,19 +1364,19 @@
    {
     "key": "ai_software",
     "us_name": "AI 軟體與資安",
-    "us_ref_date": "2026-12-22",
-    "us_day_pct": -0.55,
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 0.55,
     "us_wtd_pct": 1.71,
     "tw_name": "台股網通",
-    "tw_day_pct": -9.94,
-    "tw_wtd_pct": -18.75,
+    "tw_day_pct": 6.35,
+    "tw_wtd_pct": -13.59,
     "members": [
      {
       "ticker": "2345.TW",
-      "close": 1495.0,
-      "day_pct": -9.94,
-      "wtd_pct": -18.75,
-      "vol_ratio": 1.05,
+      "close": 1590.0,
+      "day_pct": 6.35,
+      "wtd_pct": -13.59,
+      "vol_ratio": 0.72,
       "stale": false
      }
     ]
@@ -1412,41 +1384,53 @@
    {
     "key": "defensive",
     "us_name": "防禦（金融·必需·食品水）",
-    "us_ref_date": "2026-12-22",
-    "us_day_pct": 0.48,
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 0.43,
     "us_wtd_pct": 1.49,
     "tw_name": "台股金融",
-    "tw_day_pct": -1.18,
-    "tw_wtd_pct": 0.74,
+    "tw_day_pct": 0.92,
+    "tw_wtd_pct": 1.7,
     "members": [
      {
       "ticker": "2881.TW",
-      "close": 125.5,
-      "day_pct": -1.95,
-      "wtd_pct": -2.33,
-      "vol_ratio": 0.76,
+      "close": 124.5,
+      "day_pct": -0.8,
+      "wtd_pct": -3.11,
+      "vol_ratio": 1.07,
       "stale": false
      },
      {
       "ticker": "2882.TW",
-      "close": 94.2,
-      "day_pct": -1.77,
-      "wtd_pct": 0.0,
-      "vol_ratio": 0.56,
+      "close": 95.5,
+      "day_pct": 1.38,
+      "wtd_pct": 1.38,
+      "vol_ratio": 0.43,
       "stale": false
      },
      {
       "ticker": "2891.TW",
-      "close": 55.2,
-      "day_pct": 0.18,
-      "wtd_pct": 4.55,
-      "vol_ratio": 2.01,
+      "close": 56.4,
+      "day_pct": 2.17,
+      "wtd_pct": 6.82,
+      "vol_ratio": 1.78,
       "stale": false
      }
     ]
    }
   ],
   "foreign_flows": [
+   {
+    "date": "2026-12-24",
+    "foreign_net_e8": 253.0,
+    "detail": {
+     "自營商(自行買賣)": 14.51,
+     "自營商(避險)": 6.18,
+     "投信": -49.9,
+     "外資及陸資(不含外資自營商)": 253.0,
+     "外資自營商": 0.0,
+     "合計": 223.79
+    }
+   },
    {
     "date": "2026-12-23",
     "foreign_net_e8": 104.37,
@@ -1494,23 +1478,11 @@
      "外資自營商": 0.0,
      "合計": 214.7
     }
-   },
-   {
-    "date": "2026-12-17",
-    "foreign_net_e8": -96.22,
-    "detail": {
-     "自營商(自行買賣)": 37.35,
-     "自營商(避險)": 19.59,
-     "投信": 195.12,
-     "外資及陸資(不含外資自營商)": -96.22,
-     "外資自營商": 0.0,
-     "合計": 155.84
-    }
    }
   ]
  },
  "liquidity": {
-  "generated_at": "2026-12-24T22:48:48Z",
+  "generated_at": "2026-12-25T22:49:07Z",
   "log": [
    "H.4.1 週別 68（本次補抓 0），最新週 2026-12-16",
    "信用分層：底層高檔",
@@ -6257,7 +6229,7 @@
    }
   ],
   "sync": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "n": 0,
    "total": 4,
    "light": "none",
@@ -6281,7 +6253,7 @@
      "on": false,
      "why": [],
      "since": null,
-     "asof": "2026-12-22",
+     "asof": "2026-12-23",
      "missing": []
     },
     {
@@ -6291,7 +6263,7 @@
      "on": false,
      "why": [],
      "since": null,
-     "asof": "2026-12-22",
+     "asof": "2026-12-23",
      "missing": []
     },
     {
@@ -6301,14 +6273,13 @@
      "on": false,
      "why": [],
      "since": null,
-     "asof": "2026-12-23",
+     "asof": "2026-12-24",
      "missing": []
     }
    ],
    "contagion": "",
    "timeline": {
     "dates": [
-     "2026-09-28",
      "2026-09-29",
      "2026-09-30",
      "2026-10-01",
@@ -6367,12 +6338,13 @@
      "2026-12-18",
      "2026-12-21",
      "2026-12-22",
-     "2026-12-23"
+     "2026-12-23",
+     "2026-12-24"
     ],
     "segs": {
      "rates": [
       [
-       "2026-09-28",
+       "2026-09-29",
        "2026-10-09"
       ],
       [
@@ -6390,7 +6362,7 @@
      ],
      "credit": [
       [
-       "2026-09-28",
+       "2026-09-29",
        "2026-10-06"
       ],
       [
@@ -6438,7 +6410,6 @@
      2,
      2,
      2,
-     2,
      1,
      0,
      1,
@@ -6487,6 +6458,7 @@
      1,
      1,
      1,
+     0,
      0,
      0,
      0,
@@ -6495,8 +6467,8 @@
     ]
    },
    "sentiment": {
-    "vix": 15.68,
-    "fg": 48.7,
+    "vix": 14.82,
+    "fg": 54.3,
     "panic": false,
     "greed": false
    },
@@ -6511,7 +6483,7 @@
      {
       "id": "1",
       "on": true,
-      "text": "同步度近 60 日曾 ≥ 3/4（最高 3/4），之後連續 5 日 ≤ 1/4（目前連續 9 日）"
+      "text": "同步度近 60 日曾 ≥ 3/4（最高 3/4），之後連續 5 日 ≤ 1/4（目前連續 10 日）"
      },
      {
       "id": "2",
@@ -6557,13 +6529,15 @@
     "dates": [
      "2026-12-21",
      "2026-12-22",
-     "2026-12-23"
+     "2026-12-23",
+     "2026-12-24"
     ],
     "rows": [
      {
       "id": "rates",
       "name": "國債",
       "cells": [
+       false,
        false,
        false,
        false
@@ -6576,6 +6550,7 @@
       "cells": [
        false,
        false,
+       false,
        false
       ],
       "days_on": 0
@@ -6584,6 +6559,7 @@
       "id": "funding",
       "name": "短期資金",
       "cells": [
+       false,
        false,
        false,
        false
@@ -6596,6 +6572,7 @@
       "cells": [
        false,
        false,
+       false,
        false
       ],
       "days_on": 0
@@ -6604,12 +6581,13 @@
     "n": [
      0,
      0,
+     0,
      0
     ],
     "peak": 0,
     "peak_date": "2026-12-21"
    },
-   "source_updated": "2026-12-24 03:08 UTC"
+   "source_updated": "2026-12-25 02:59 UTC"
   },
   "market": {
    "credit": [
@@ -6818,10 +6796,10 @@
     {
      "name": "美元兌新台幣",
      "group": "全球與匯率",
-     "value": 32.99,
+     "value": 32.98,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": -0.08,
+     "date": "2026-12-25",
+     "chg_wk": -0.12,
      "chg_unit": "abs",
      "pct": 94.0,
      "lo": 31.11,
@@ -6832,12 +6810,12 @@
     {
      "name": "美元兌日圓",
      "group": "全球與匯率",
-     "value": 161.95,
+     "value": 161.8,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": -0.19,
+     "date": "2026-12-25",
+     "chg_wk": 0.3,
      "chg_unit": "abs",
-     "pct": 92.0,
+     "pct": 91.0,
      "lo": 152.45,
      "hi": 163.86,
      "signal": "方向",
@@ -6848,10 +6826,10 @@
      "group": "全球與匯率",
      "value": 6.67,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": -0.04,
+     "date": "2026-12-25",
+     "chg_wk": -0.03,
      "chg_unit": "abs",
-     "pct": 8.0,
+     "pct": 10.0,
      "lo": 6.65,
      "hi": 7.03,
      "signal": "方向",
@@ -6862,10 +6840,10 @@
      "group": "全球與匯率",
      "value": 1.07,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": 0.0,
+     "date": "2026-12-25",
+     "chg_wk": -0.0,
      "chg_unit": "abs",
-     "pct": 1.0,
+     "pct": 2.0,
      "lo": 1.07,
      "hi": 1.2,
      "signal": "方向",
@@ -6874,10 +6852,10 @@
     {
      "name": "美元兌韓元",
      "group": "全球與匯率",
-     "value": 1332.98,
+     "value": 1332.78,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": -20.22,
+     "date": "2026-12-25",
+     "chg_wk": -6.02,
      "chg_unit": "abs",
      "pct": 9.0,
      "lo": 1311.71,
@@ -6916,12 +6894,12 @@
     {
      "name": "日經 225",
      "group": "全球與匯率",
-     "value": 60196.63,
+     "value": 60615.39,
      "unit": "",
-     "date": "2026-12-23",
-     "chg_wk": 2163.52,
+     "date": "2026-12-24",
+     "chg_wk": 849.43,
      "chg_unit": "abs",
-     "pct": 45.0,
+     "pct": 47.0,
      "lo": 50339.48,
      "hi": 72366.34,
      "signal": "方向",
@@ -7044,12 +7022,12 @@
     {
      "name": "比特幣",
      "group": "原物料與加密貨幣",
-     "value": 48904.42,
+     "value": 49806.43,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": 4131.89,
+     "date": "2026-12-25",
+     "chg_wk": 4103.6,
      "chg_unit": "abs",
-     "pct": 5.0,
+     "pct": 6.0,
      "lo": 43018.34,
      "hi": 96929.33,
      "signal": "方向",
@@ -7058,12 +7036,12 @@
     {
      "name": "以太幣",
      "group": "原物料與加密貨幣",
-     "value": 1553.89,
+     "value": 1588.2,
      "unit": "",
-     "date": "2026-12-24",
-     "chg_wk": 118.65,
+     "date": "2026-12-25",
+     "chg_wk": 73.41,
      "chg_unit": "abs",
-     "pct": 5.0,
+     "pct": 8.0,
      "lo": 1327.89,
      "hi": 3354.72,
      "signal": "方向",
@@ -7174,18 +7152,6 @@
    }
   ],
   "auctions": [
-   {
-    "date": "2026-12-15",
-    "type": "Bill",
-    "term": "6-Week",
-    "size_b": 90.0,
-    "rate": 4.213,
-    "btc": 2.88,
-    "band": "普通",
-    "dealer_pct": 31.5,
-    "indirect_pct": 64.7,
-    "reopening": "Yes"
-   },
    {
     "date": "2026-12-16",
     "type": "Bill",
@@ -7570,7 +7536,7 @@
     "executed_b": 11.2,
     "ops": 3,
     "pct_done": 50.0,
-    "pct_time": 34.0,
+    "pct_time": 38.0,
     "pace": "如期"
    },
    "h41_check": {
@@ -7686,7 +7652,7 @@
    "policy": "FOMC 指示：在適當時機透過 RMP 增加 SOMA 持有，以維持充裕準備金；買 Bills，必要時買剩餘期限 3 年以內公債；不買 4 週內到期。金額依準備金供需預測逐月設定，非固定路徑。"
   },
   "regs": {
-   "updated": "2026-12-18",
+   "updated": "2026-12-25",
    "how_to_update": "排程任務每週四搜尋各項目的最新進度（Federal Register 刊登、意見期截止、定案、生效、法遵日），有變化就更新 status、stage 與 milestones，並在 commentary 的 reg_note 說明。",
    "items": [
     {
@@ -7696,7 +7662,7 @@
      "agency": "SEC（美國證管會）",
      "release": "Release No. 34-107081；File No. S7-2026-41；RIN 3235-AN48",
      "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
-     "stage": "提案（意見徵詢前）",
+     "stage": "提案（意見徵詢中，至 2027/2/16）",
      "status": "注意",
      "milestones": [
       {
@@ -7705,13 +7671,13 @@
        "status": "done"
       },
       {
-       "date": null,
-       "event": "刊登 Federal Register（意見期由此起算）",
-       "status": "pending"
+       "date": "2026-12-17",
+       "event": "刊登 Federal Register（文件號 2026-25711，意見期由此起算）",
+       "status": "done"
       },
       {
-       "date": null,
-       "event": "意見期截止：Federal Register 刊登後 60 天",
+       "date": "2027-02-16",
+       "event": "意見期截止：刊登後 60 天（2/15 遇假日順延）",
        "status": "pending"
       },
       {
@@ -7762,8 +7728,17 @@
       {
        "name": "CoinDesk（2026/12/8）",
        "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+      },
+      {
+       "name": "Federal Register 公開檢閱版（2026-25711）",
+       "url": "https://public-inspection.federalregister.gov/2026-25711.pdf"
+      },
+      {
+       "name": "Digital Policy Alert（意見期日期）",
+       "url": "https://digitalpolicyalert.org/change/23209-broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security-crypto-assets"
       }
-     ]
+     ],
+     "updated": "2026-12-25"
     }
    ]
   },

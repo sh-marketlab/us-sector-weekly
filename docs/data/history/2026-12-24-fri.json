@@ -1,0 +1,7963 @@
+{
+ "generated_at": "2026-12-25T22:49:07+00:00",
+ "session": "fri",
+ "session_date": "2026-12-24",
+ "thu_date": null,
+ "market_closed_today": true,
+ "rules_note": "☆ 自訂、無外部參考點的門檻：強勢=週內相對SPY ≥+1.0pp 且當日資金分數>0；偏強=≥+0.3pp；弱勢=≤−1.0pp 且當日資金分數<0；偏弱=≤−0.3pp；其餘中性。由上往下依序判定。量比≥1.5 標示放量。",
+ "us": {
+  "benchmark": {
+   "date": "2026-12-24",
+   "close": 740.23,
+   "day_pct": 0.79,
+   "wtd_pct": 1.77,
+   "m1_pct": 3.32,
+   "vol_ratio": 0.51,
+   "flow": 0.41,
+   "stale": false
+  },
+  "indices": [
+   {
+    "ticker": "SPY",
+    "name": "S&P 500",
+    "date": "2026-12-24",
+    "close": 740.23,
+    "day_pct": 0.79,
+    "wtd_pct": 1.77,
+    "m1_pct": 3.32,
+    "vol_ratio": 0.51,
+    "flow": 0.41,
+    "stale": false,
+    "rs_pp": 0.0,
+    "signal": "中性"
+   },
+   {
+    "ticker": "QQQ",
+    "name": "那斯達克100",
+    "date": "2026-12-24",
+    "close": 680.84,
+    "day_pct": 0.53,
+    "wtd_pct": 0.61,
+    "m1_pct": 6.88,
+    "vol_ratio": 0.39,
+    "flow": 0.21,
+    "stale": false,
+    "rs_pp": -1.16,
+    "signal": "偏弱"
+   },
+   {
+    "ticker": "DIA",
+    "name": "道瓊工業",
+    "date": "2026-12-24",
+    "close": 504.53,
+    "day_pct": 0.87,
+    "wtd_pct": 1.86,
+    "m1_pct": 1.19,
+    "vol_ratio": 0.48,
+    "flow": 0.42,
+    "stale": false,
+    "rs_pp": 0.09,
+    "signal": "中性"
+   },
+   {
+    "ticker": "IWM",
+    "name": "羅素2000",
+    "date": "2026-12-24",
+    "close": 268.07,
+    "day_pct": 0.49,
+    "wtd_pct": 0.47,
+    "m1_pct": 0.76,
+    "vol_ratio": 0.35,
+    "flow": 0.17,
+    "stale": false,
+    "rs_pp": -1.3,
+    "signal": "偏弱"
+   }
+  ],
+  "sectors": [
+   {
+    "ticker": "XLK",
+    "name": "資訊科技",
+    "date": "2026-12-24",
+    "close": 167.56,
+    "day_pct": 0.45,
+    "wtd_pct": -0.27,
+    "m1_pct": 6.83,
+    "vol_ratio": 0.29,
+    "flow": 0.13,
+    "stale": false,
+    "rs_pp": -2.04,
+    "signal": "偏弱"
+   },
+   {
+    "ticker": "XLC",
+    "name": "通訊服務",
+    "date": "2026-12-24",
+    "close": 118.03,
+    "day_pct": 1.21,
+    "wtd_pct": 3.88,
+    "m1_pct": 13.37,
+    "vol_ratio": 0.5,
+    "flow": 0.61,
+    "stale": false,
+    "rs_pp": 2.11,
+    "signal": "強勢"
+   },
+   {
+    "ticker": "XLY",
+    "name": "非必需消費",
+    "date": "2026-12-24",
+    "close": 119.01,
+    "day_pct": 0.52,
+    "wtd_pct": 1.37,
+    "m1_pct": 1.33,
+    "vol_ratio": 0.38,
+    "flow": 0.2,
+    "stale": false,
+    "rs_pp": -0.4,
+    "signal": "偏弱"
+   },
+   {
+    "ticker": "XLF",
+    "name": "金融",
+    "date": "2026-12-24",
+    "close": 56.1,
+    "day_pct": 1.04,
+    "wtd_pct": 2.57,
+    "m1_pct": 0.37,
+    "vol_ratio": 0.3,
+    "flow": 0.32,
+    "stale": false,
+    "rs_pp": 0.8,
+    "signal": "偏強"
+   },
+   {
+    "ticker": "XLV",
+    "name": "醫療保健",
+    "date": "2026-12-24",
+    "close": 181.48,
+    "day_pct": 0.96,
+    "wtd_pct": 2.34,
+    "m1_pct": -1.36,
+    "vol_ratio": 0.3,
+    "flow": 0.29,
+    "stale": false,
+    "rs_pp": 0.57,
+    "signal": "偏強"
+   },
+   {
+    "ticker": "XLI",
+    "name": "工業",
+    "date": "2026-12-24",
+    "close": 169.66,
+    "day_pct": 0.65,
+    "wtd_pct": 2.55,
+    "m1_pct": 5.33,
+    "vol_ratio": 0.33,
+    "flow": 0.21,
+    "stale": false,
+    "rs_pp": 0.78,
+    "signal": "偏強"
+   },
+   {
+    "ticker": "XLE",
+    "name": "能源",
+    "rs_pp": null,
+    "signal": "保留"
+   },
+   {
+    "ticker": "XLB",
+    "name": "原物料",
+    "date": "2026-12-24",
+    "close": 49.73,
+    "day_pct": 0.85,
+    "wtd_pct": 2.41,
+    "m1_pct": -0.06,
+    "vol_ratio": 0.33,
+    "flow": 0.28,
+    "stale": false,
+    "rs_pp": 0.64,
+    "signal": "偏強"
+   },
+   {
+    "ticker": "XLP",
+    "name": "必需消費",
+    "date": "2026-12-24",
+    "close": 89.01,
+    "day_pct": 0.72,
+    "wtd_pct": 0.86,
+    "m1_pct": -2.15,
+    "vol_ratio": 0.27,
+    "flow": 0.19,
+    "stale": false,
+    "rs_pp": -0.91,
+    "signal": "偏弱"
+   },
+   {
+    "ticker": "XLU",
+    "name": "公用事業",
+    "date": "2026-12-24",
+    "close": 43.69,
+    "day_pct": 0.78,
+    "wtd_pct": 2.51,
+    "m1_pct": 1.49,
+    "vol_ratio": 0.3,
+    "flow": 0.24,
+    "stale": false,
+    "rs_pp": 0.74,
+    "signal": "偏強"
+   },
+   {
+    "ticker": "XLRE",
+    "name": "不動產",
+    "date": "2026-12-24",
+    "close": 45.17,
+    "day_pct": 1.19,
+    "wtd_pct": 2.96,
+    "m1_pct": 4.95,
+    "vol_ratio": 0.42,
+    "flow": 0.5,
+    "stale": false,
+    "rs_pp": 1.19,
+    "signal": "強勢"
+   }
+  ],
+  "groups": [
+   {
+    "key": "megacap",
+    "name": "科技巨頭",
+    "day_pct": 0.77,
+    "wtd_pct": 2.41,
+    "m1_pct": 3.45,
+    "vol_ratio": 0.35,
+    "flow": 0.25,
+    "rs_pp": 0.64,
+    "signal": "偏強",
+    "members": [
+     {
+      "ticker": "AAPL",
+      "name": "AAPL",
+      "date": "2026-12-24",
+      "close": 345.67,
+      "day_pct": 0.95,
+      "wtd_pct": 2.34,
+      "m1_pct": -2.37,
+      "vol_ratio": 0.29,
+      "flow": 0.27,
+      "stale": false,
+      "rs_pp": 0.57,
+      "signal": "偏強"
+     },
+     {
+      "ticker": "MSFT",
+      "name": "MSFT",
+      "date": "2026-12-24",
+      "close": 466.63,
+      "day_pct": 1.4,
+      "wtd_pct": 3.2,
+      "m1_pct": -5.95,
+      "vol_ratio": 0.26,
+      "flow": 0.36,
+      "stale": false,
+      "rs_pp": 1.43,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "GOOGL",
+      "name": "GOOGL",
+      "date": "2026-12-24",
+      "close": 292.91,
+      "day_pct": 1.21,
+      "wtd_pct": 3.69,
+      "m1_pct": 5.05,
+      "vol_ratio": 0.37,
+      "flow": 0.45,
+      "stale": false,
+      "rs_pp": 1.92,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "AMZN",
+      "name": "AMZN",
+      "date": "2026-12-24",
+      "close": 274.21,
+      "day_pct": 0.35,
+      "wtd_pct": 3.72,
+      "m1_pct": 8.69,
+      "vol_ratio": 0.33,
+      "flow": 0.11,
+      "stale": false,
+      "rs_pp": 1.95,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "META",
+      "name": "META",
+      "date": "2026-12-24",
+      "close": 736.89,
+      "day_pct": 0.91,
+      "wtd_pct": 3.43,
+      "m1_pct": 25.03,
+      "vol_ratio": 0.36,
+      "flow": 0.33,
+      "stale": false,
+      "rs_pp": 1.66,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "date": "2026-12-24",
+      "close": 141.83,
+      "day_pct": 0.72,
+      "wtd_pct": 0.43,
+      "m1_pct": -8.57,
+      "vol_ratio": 0.42,
+      "flow": 0.31,
+      "stale": false,
+      "rs_pp": -1.34,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "TSLA",
+      "name": "TSLA",
+      "date": "2026-12-24",
+      "close": 393.52,
+      "day_pct": -0.13,
+      "wtd_pct": 0.05,
+      "m1_pct": 2.3,
+      "vol_ratio": 0.4,
+      "flow": -0.05,
+      "stale": false,
+      "rs_pp": -1.72,
+      "signal": "弱勢"
+     }
+    ]
+   },
+   {
+    "key": "semis",
+    "name": "半導體",
+    "day_pct": -0.75,
+    "wtd_pct": -3.35,
+    "m1_pct": 9.69,
+    "vol_ratio": 0.36,
+    "flow": -0.27,
+    "rs_pp": -5.12,
+    "signal": "弱勢",
+    "members": [
+     {
+      "ticker": "SMH",
+      "name": "SMH",
+      "date": "2026-12-24",
+      "close": 448.65,
+      "day_pct": -0.67,
+      "wtd_pct": -4.41,
+      "m1_pct": 5.41,
+      "vol_ratio": 0.46,
+      "flow": -0.31,
+      "stale": false,
+      "rs_pp": -6.18,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "SOXX",
+      "name": "SOXX",
+      "date": "2026-12-24",
+      "close": 141.76,
+      "day_pct": -0.96,
+      "wtd_pct": -4.69,
+      "m1_pct": 10.39,
+      "vol_ratio": 0.29,
+      "flow": -0.28,
+      "stale": false,
+      "rs_pp": -6.46,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "date": "2026-12-24",
+      "close": 141.83,
+      "day_pct": 0.72,
+      "wtd_pct": 0.43,
+      "m1_pct": -8.57,
+      "vol_ratio": 0.42,
+      "flow": 0.31,
+      "stale": false,
+      "rs_pp": -1.34,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "date": "2026-12-24",
+      "close": 398.38,
+      "day_pct": -0.32,
+      "wtd_pct": 2.06,
+      "m1_pct": 32.56,
+      "vol_ratio": 0.28,
+      "flow": -0.09,
+      "stale": false,
+      "rs_pp": 0.29,
+      "signal": "中性"
+     },
+     {
+      "ticker": "AMD",
+      "name": "AMD",
+      "date": "2026-12-24",
+      "close": 481.1,
+      "day_pct": -1.34,
+      "wtd_pct": -6.19,
+      "m1_pct": 16.41,
+      "vol_ratio": 0.34,
+      "flow": -0.45,
+      "stale": false,
+      "rs_pp": -7.96,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "TSM",
+      "name": "TSM",
+      "date": "2026-12-24",
+      "close": 348.11,
+      "day_pct": -0.5,
+      "wtd_pct": -1.96,
+      "m1_pct": -0.0,
+      "vol_ratio": 0.29,
+      "flow": -0.15,
+      "stale": false,
+      "rs_pp": -3.73,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "MU",
+      "name": "MU",
+      "date": "2026-12-24",
+      "close": 760.19,
+      "day_pct": -1.41,
+      "wtd_pct": -5.73,
+      "m1_pct": 20.71,
+      "vol_ratio": 0.39,
+      "flow": -0.55,
+      "stale": false,
+      "rs_pp": -7.5,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "ASML",
+      "name": "ASML",
+      "date": "2026-12-24",
+      "close": 1344.54,
+      "day_pct": -1.5,
+      "wtd_pct": -6.27,
+      "m1_pct": 0.63,
+      "vol_ratio": 0.4,
+      "flow": -0.6,
+      "stale": false,
+      "rs_pp": -8.04,
+      "signal": "弱勢"
+     }
+    ]
+   },
+   {
+    "key": "defensive",
+    "name": "防禦（金融·必需·食品水）",
+    "day_pct": 0.81,
+    "wtd_pct": 1.49,
+    "m1_pct": -0.83,
+    "vol_ratio": 0.27,
+    "flow": 0.22,
+    "rs_pp": -0.28,
+    "signal": "中性",
+    "members": [
+     {
+      "ticker": "XLF",
+      "name": "XLF",
+      "date": "2026-12-24",
+      "close": 56.1,
+      "day_pct": 1.04,
+      "wtd_pct": 2.57,
+      "m1_pct": 0.37,
+      "vol_ratio": 0.3,
+      "flow": 0.32,
+      "stale": false,
+      "rs_pp": 0.8,
+      "signal": "偏強"
+     },
+     {
+      "ticker": "XLP",
+      "name": "XLP",
+      "date": "2026-12-24",
+      "close": 89.01,
+      "day_pct": 0.72,
+      "wtd_pct": 0.86,
+      "m1_pct": -2.15,
+      "vol_ratio": 0.27,
+      "flow": 0.19,
+      "stale": false,
+      "rs_pp": -0.91,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "PHO",
+      "name": "PHO",
+      "date": "2026-12-24",
+      "close": 75.96,
+      "day_pct": 0.97,
+      "wtd_pct": 1.12,
+      "m1_pct": -0.68,
+      "vol_ratio": 0.24,
+      "flow": 0.23,
+      "stale": false,
+      "rs_pp": -0.65,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "KO",
+      "name": "KO",
+      "date": "2026-12-24",
+      "close": 94.07,
+      "day_pct": 0.51,
+      "wtd_pct": 0.74,
+      "m1_pct": -3.1,
+      "vol_ratio": 0.36,
+      "flow": 0.19,
+      "stale": false,
+      "rs_pp": -1.03,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "PG",
+      "name": "PG",
+      "date": "2026-12-24",
+      "close": 176.49,
+      "day_pct": 0.78,
+      "wtd_pct": 1.27,
+      "m1_pct": 2.33,
+      "vol_ratio": 0.23,
+      "flow": 0.18,
+      "stale": false,
+      "rs_pp": -0.5,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "JPM",
+      "name": "JPM",
+      "date": "2026-12-24",
+      "close": 311.5,
+      "day_pct": 0.81,
+      "wtd_pct": 2.39,
+      "m1_pct": -1.77,
+      "vol_ratio": 0.25,
+      "flow": 0.2,
+      "stale": false,
+      "rs_pp": 0.62,
+      "signal": "偏強"
+     }
+    ]
+   },
+   {
+    "key": "energy",
+    "name": "能源",
+    "day_pct": 0.67,
+    "wtd_pct": 4.02,
+    "m1_pct": 0.5,
+    "vol_ratio": 0.31,
+    "flow": 0.21,
+    "rs_pp": 2.25,
+    "signal": "強勢",
+    "members": [
+     {
+      "ticker": "XOP",
+      "name": "XOP",
+      "date": "2026-12-24",
+      "close": 164.92,
+      "day_pct": 0.81,
+      "wtd_pct": 3.69,
+      "m1_pct": -0.21,
+      "vol_ratio": 0.35,
+      "flow": 0.28,
+      "stale": false,
+      "rs_pp": 1.92,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "XOM",
+      "name": "XOM",
+      "date": "2026-12-24",
+      "close": 160.16,
+      "day_pct": 0.62,
+      "wtd_pct": 3.79,
+      "m1_pct": 1.22,
+      "vol_ratio": 0.33,
+      "flow": 0.21,
+      "stale": false,
+      "rs_pp": 2.02,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "CVX",
+      "name": "CVX",
+      "date": "2026-12-24",
+      "close": 209.73,
+      "day_pct": 0.59,
+      "wtd_pct": 4.57,
+      "m1_pct": 0.48,
+      "vol_ratio": 0.26,
+      "flow": 0.15,
+      "stale": false,
+      "rs_pp": 2.8,
+      "signal": "強勢"
+     }
+    ]
+   },
+   {
+    "key": "frontier",
+    "name": "太空·量子·長壽",
+    "day_pct": 0.43,
+    "wtd_pct": -7.97,
+    "m1_pct": 24.69,
+    "vol_ratio": 0.34,
+    "flow": 0.13,
+    "rs_pp": -9.74,
+    "signal": "偏弱",
+    "members": [
+     {
+      "ticker": "UFO",
+      "name": "UFO",
+      "date": "2026-12-24",
+      "close": 41.59,
+      "day_pct": -0.24,
+      "wtd_pct": 1.19,
+      "m1_pct": 12.77,
+      "vol_ratio": 0.26,
+      "flow": -0.06,
+      "stale": false,
+      "rs_pp": -0.58,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "RKLB",
+      "name": "RKLB",
+      "date": "2026-12-24",
+      "close": 56.44,
+      "day_pct": -1.66,
+      "wtd_pct": -5.82,
+      "m1_pct": 22.75,
+      "vol_ratio": 0.42,
+      "flow": -0.7,
+      "stale": false,
+      "rs_pp": -7.59,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "IONQ",
+      "name": "IONQ",
+      "date": "2026-12-24",
+      "close": 31.02,
+      "day_pct": -0.61,
+      "wtd_pct": -15.52,
+      "m1_pct": 38.48,
+      "vol_ratio": 0.35,
+      "flow": -0.21,
+      "stale": false,
+      "rs_pp": -17.29,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "RGTI",
+      "name": "RGTI",
+      "date": "2026-12-24",
+      "close": 10.78,
+      "day_pct": 1.13,
+      "wtd_pct": -18.4,
+      "m1_pct": 42.03,
+      "vol_ratio": 0.37,
+      "flow": 0.42,
+      "stale": false,
+      "rs_pp": -20.17,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "QBTS",
+      "name": "QBTS",
+      "date": "2026-12-24",
+      "close": 9.18,
+      "day_pct": 2.4,
+      "wtd_pct": -11.9,
+      "m1_pct": 36.2,
+      "vol_ratio": 0.36,
+      "flow": 0.86,
+      "stale": false,
+      "rs_pp": -13.67,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "LLY",
+      "name": "LLY",
+      "date": "2026-12-24",
+      "close": 1349.8101,
+      "day_pct": 1.55,
+      "wtd_pct": 2.65,
+      "m1_pct": -4.1,
+      "vol_ratio": 0.3,
+      "flow": 0.46,
+      "stale": false,
+      "rs_pp": 0.88,
+      "signal": "偏強"
+     }
+    ]
+   },
+   {
+    "key": "ai_software",
+    "name": "AI 軟體與資安",
+    "day_pct": 1.15,
+    "wtd_pct": 1.71,
+    "m1_pct": 19.68,
+    "vol_ratio": 0.34,
+    "flow": 0.39,
+    "rs_pp": -0.06,
+    "signal": "中性",
+    "members": [
+     {
+      "ticker": "IGV",
+      "name": "IGV",
+      "date": "2026-12-24",
+      "close": 104.87,
+      "day_pct": 1.25,
+      "wtd_pct": 0.42,
+      "m1_pct": 9.98,
+      "vol_ratio": 0.23,
+      "flow": 0.29,
+      "stale": false,
+      "rs_pp": -1.35,
+      "signal": "偏弱"
+     },
+     {
+      "ticker": "CIBR",
+      "name": "CIBR",
+      "date": "2026-12-24",
+      "close": 119.2,
+      "day_pct": 0.84,
+      "wtd_pct": 2.44,
+      "m1_pct": 26.4,
+      "vol_ratio": 0.47,
+      "flow": 0.39,
+      "stale": false,
+      "rs_pp": 0.67,
+      "signal": "偏強"
+     },
+     {
+      "ticker": "PLTR",
+      "name": "PLTR",
+      "date": "2026-12-24",
+      "close": 208.16,
+      "day_pct": 0.16,
+      "wtd_pct": 1.91,
+      "m1_pct": 29.15,
+      "vol_ratio": 0.39,
+      "flow": 0.06,
+      "stale": false,
+      "rs_pp": 0.14,
+      "signal": "中性"
+     },
+     {
+      "ticker": "CRWD",
+      "name": "CRWD",
+      "date": "2026-12-24",
+      "close": 259.64,
+      "day_pct": 1.0,
+      "wtd_pct": 1.76,
+      "m1_pct": 23.13,
+      "vol_ratio": 0.29,
+      "flow": 0.29,
+      "stale": false,
+      "rs_pp": -0.01,
+      "signal": "中性"
+     },
+     {
+      "ticker": "PANW",
+      "name": "PANW",
+      "date": "2026-12-24",
+      "close": 500.95,
+      "day_pct": 0.88,
+      "wtd_pct": 2.77,
+      "m1_pct": 41.92,
+      "vol_ratio": 0.34,
+      "flow": 0.3,
+      "stale": false,
+      "rs_pp": 1.0,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "NOW",
+      "name": "NOW",
+      "date": "2026-12-24",
+      "close": 80.26,
+      "day_pct": 2.79,
+      "wtd_pct": 0.97,
+      "m1_pct": -12.51,
+      "vol_ratio": 0.35,
+      "flow": 0.98,
+      "stale": false,
+      "rs_pp": -0.8,
+      "signal": "偏弱"
+     }
+    ]
+   },
+   {
+    "key": "dc_grid",
+    "name": "資料中心與電網",
+    "day_pct": 0.19,
+    "wtd_pct": 1.51,
+    "m1_pct": 11.32,
+    "vol_ratio": 0.25,
+    "flow": 0.06,
+    "rs_pp": -0.26,
+    "signal": "中性",
+    "members": [
+     {
+      "ticker": "GRID",
+      "name": "GRID",
+      "date": "2026-12-24",
+      "close": 161.47,
+      "day_pct": 0.62,
+      "wtd_pct": 1.55,
+      "m1_pct": 7.02,
+      "vol_ratio": 0.22,
+      "flow": 0.13,
+      "stale": false,
+      "rs_pp": -0.22,
+      "signal": "中性"
+     },
+     {
+      "ticker": "VRT",
+      "name": "VRT",
+      "date": "2026-12-24",
+      "close": 185.55,
+      "day_pct": -0.76,
+      "wtd_pct": -3.26,
+      "m1_pct": 6.75,
+      "vol_ratio": 0.25,
+      "flow": -0.19,
+      "stale": false,
+      "rs_pp": -5.03,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "ETN",
+      "name": "ETN",
+      "date": "2026-12-24",
+      "close": 335.28,
+      "day_pct": -0.18,
+      "wtd_pct": -0.02,
+      "m1_pct": 5.01,
+      "vol_ratio": 0.21,
+      "flow": -0.04,
+      "stale": false,
+      "rs_pp": -1.79,
+      "signal": "弱勢"
+     },
+     {
+      "ticker": "PWR",
+      "name": "PWR",
+      "date": "2026-12-24",
+      "close": 667.85,
+      "day_pct": 0.45,
+      "wtd_pct": 1.5,
+      "m1_pct": 13.26,
+      "vol_ratio": 0.24,
+      "flow": 0.11,
+      "stale": false,
+      "rs_pp": -0.27,
+      "signal": "中性"
+     },
+     {
+      "ticker": "CEG",
+      "name": "CEG",
+      "date": "2026-12-24",
+      "close": 280.655,
+      "day_pct": -0.36,
+      "wtd_pct": 2.55,
+      "m1_pct": 14.63,
+      "vol_ratio": 0.23,
+      "flow": -0.08,
+      "stale": false,
+      "rs_pp": 0.78,
+      "signal": "偏強"
+     },
+     {
+      "ticker": "VST",
+      "name": "VST",
+      "date": "2026-12-24",
+      "close": 148.74,
+      "day_pct": 0.55,
+      "wtd_pct": 6.51,
+      "m1_pct": 23.4,
+      "vol_ratio": 0.26,
+      "flow": 0.14,
+      "stale": false,
+      "rs_pp": 4.74,
+      "signal": "強勢"
+     },
+     {
+      "ticker": "EQIX",
+      "name": "EQIX",
+      "date": "2026-12-24",
+      "close": 1072.96,
+      "day_pct": 1.04,
+      "wtd_pct": 1.77,
+      "m1_pct": 9.18,
+      "vol_ratio": 0.34,
+      "flow": 0.36,
+      "stale": false,
+      "rs_pp": 0.0,
+      "signal": "中性"
+     }
+    ]
+   }
+  ],
+  "week_dates": [
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24"
+  ],
+  "week_path": {
+   "SPY": [
+    0.56,
+    0.18,
+    0.97,
+    1.77
+   ],
+   "XLK": [
+    0.34,
+    -1.95,
+    -0.72,
+    -0.27
+   ],
+   "XLC": [
+    1.42,
+    2.3,
+    2.64,
+    3.88
+   ],
+   "XLY": [
+    0.12,
+    0.58,
+    0.84,
+    1.37
+   ],
+   "XLF": [
+    0.46,
+    1.01,
+    1.5,
+    2.57
+   ],
+   "XLV": [
+    0.41,
+    0.68,
+    1.37,
+    2.34
+   ],
+   "XLI": [
+    0.79,
+    0.61,
+    1.9,
+    2.55
+   ],
+   "XLB": [
+    0.6,
+    0.68,
+    1.55,
+    2.41
+   ],
+   "XLP": [
+    -1.12,
+    -0.33,
+    0.14,
+    0.86
+   ],
+   "XLU": [
+    0.52,
+    1.1,
+    1.71,
+    2.51
+   ],
+   "XLRE": [
+    0.15,
+    0.84,
+    1.75,
+    2.96
+   ]
+  },
+  "macro": [
+   {
+    "ticker": "^VIX",
+    "name": "VIX 恐慌指數",
+    "value": 14.82,
+    "day_pct": -5.48,
+    "wtd_pct": -14.78
+   },
+   {
+    "ticker": "^TNX",
+    "name": "美10年債殖利率",
+    "value": 5.028,
+    "day_pct": 0.0,
+    "wtd_pct": 0.98,
+    "day_bp": 0.0
+   },
+   {
+    "ticker": "DX-Y.NYB",
+    "name": "美元指數",
+    "value": 106.06,
+    "day_pct": -0.29,
+    "wtd_pct": -0.22
+   },
+   {
+    "ticker": "CL=F",
+    "name": "WTI 原油",
+    "value": 80.93,
+    "day_pct": -0.44,
+    "wtd_pct": -0.39
+   },
+   {
+    "ticker": "GC=F",
+    "name": "黃金",
+    "value": 3646.7,
+    "day_pct": 0.78,
+    "wtd_pct": -0.85
+   }
+  ]
+ },
+ "taiwan": {
+  "date": "2026-12-24",
+  "relation": "before",
+  "reacts_to_us": "2026-12-23",
+  "indices": [
+   {
+    "ticker": "^TWII",
+    "name": "加權指數",
+    "date": "2026-12-24",
+    "close": 38040.0195,
+    "day_pct": 2.06,
+    "wtd_pct": -1.03,
+    "m1_pct": -0.41,
+    "vol_ratio": 0.9,
+    "flow": 1.85,
+    "stale": false
+   }
+  ],
+  "usdtwd": {
+   "date": "2026-12-24",
+   "close": 33.0537,
+   "day_pct": -0.07,
+   "wtd_pct": -0.14,
+   "m1_pct": 0.4,
+   "vol_ratio": null,
+   "flow": null,
+   "stale": false
+  },
+  "adr_premium": [
+   {
+    "date": "2026-10-29",
+    "premium_pct": 15.83
+   },
+   {
+    "date": "2026-10-30",
+    "premium_pct": 11.64
+   },
+   {
+    "date": "2026-11-02",
+    "premium_pct": 11.59
+   },
+   {
+    "date": "2026-11-03",
+    "premium_pct": 14.97
+   },
+   {
+    "date": "2026-11-04",
+    "premium_pct": 14.66
+   },
+   {
+    "date": "2026-11-05",
+    "premium_pct": 3.5
+   },
+   {
+    "date": "2026-11-06",
+    "premium_pct": 16.47
+   },
+   {
+    "date": "2026-11-09",
+    "premium_pct": 13.95
+   },
+   {
+    "date": "2026-11-10",
+    "premium_pct": 13.81
+   },
+   {
+    "date": "2026-11-11",
+    "premium_pct": 13.77
+   },
+   {
+    "date": "2026-11-12",
+    "premium_pct": 13.91
+   },
+   {
+    "date": "2026-11-13",
+    "premium_pct": 11.8
+   },
+   {
+    "date": "2026-11-16",
+    "premium_pct": 10.88
+   },
+   {
+    "date": "2026-11-17",
+    "premium_pct": 9.3
+   },
+   {
+    "date": "2026-11-18",
+    "premium_pct": 9.76
+   },
+   {
+    "date": "2026-11-19",
+    "premium_pct": 10.44
+   },
+   {
+    "date": "2026-11-20",
+    "premium_pct": 5.28
+   },
+   {
+    "date": "2026-11-23",
+    "premium_pct": 18.08
+   },
+   {
+    "date": "2026-11-24",
+    "premium_pct": 2.9
+   },
+   {
+    "date": "2026-11-25",
+    "premium_pct": 4.86
+   },
+   {
+    "date": "2026-11-27",
+    "premium_pct": 6.73
+   },
+   {
+    "date": "2026-11-30",
+    "premium_pct": 5.74
+   },
+   {
+    "date": "2026-12-01",
+    "premium_pct": 9.11
+   },
+   {
+    "date": "2026-12-02",
+    "premium_pct": 5.59
+   },
+   {
+    "date": "2026-12-03",
+    "premium_pct": 7.11
+   },
+   {
+    "date": "2026-12-04",
+    "premium_pct": 4.43
+   },
+   {
+    "date": "2026-12-07",
+    "premium_pct": 5.25
+   },
+   {
+    "date": "2026-12-08",
+    "premium_pct": 4.53
+   },
+   {
+    "date": "2026-12-09",
+    "premium_pct": 6.19
+   },
+   {
+    "date": "2026-12-10",
+    "premium_pct": 1.42
+   },
+   {
+    "date": "2026-12-11",
+    "premium_pct": 8.8
+   },
+   {
+    "date": "2026-12-14",
+    "premium_pct": 4.19
+   },
+   {
+    "date": "2026-12-15",
+    "premium_pct": 4.92
+   },
+   {
+    "date": "2026-12-16",
+    "premium_pct": 9.28
+   },
+   {
+    "date": "2026-12-17",
+    "premium_pct": 12.99
+   },
+   {
+    "date": "2026-12-18",
+    "premium_pct": 10.61
+   },
+   {
+    "date": "2026-12-21",
+    "premium_pct": 8.0
+   },
+   {
+    "date": "2026-12-22",
+    "premium_pct": 6.85
+   },
+   {
+    "date": "2026-12-23",
+    "premium_pct": 12.08
+   },
+   {
+    "date": "2026-12-24",
+    "premium_pct": 8.55
+   }
+  ],
+  "mapping": [
+   {
+    "key": "semis",
+    "us_name": "半導體",
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 1.84,
+    "us_wtd_pct": -3.35,
+    "tw_name": "台股半導體",
+    "tw_day_pct": 1.34,
+    "tw_wtd_pct": -2.78,
+    "members": [
+     {
+      "ticker": "2330.TW",
+      "close": 2120.0,
+      "day_pct": 2.66,
+      "wtd_pct": -0.24,
+      "vol_ratio": 0.42,
+      "stale": false
+     },
+     {
+      "ticker": "2454.TW",
+      "close": 3515.0,
+      "day_pct": 0.14,
+      "wtd_pct": -3.17,
+      "vol_ratio": 0.51,
+      "stale": false
+     },
+     {
+      "ticker": "2303.TW",
+      "close": 82.3,
+      "day_pct": 0.24,
+      "wtd_pct": -4.3,
+      "vol_ratio": 0.58,
+      "stale": false
+     },
+     {
+      "ticker": "3711.TW",
+      "close": 508.0,
+      "day_pct": 2.32,
+      "wtd_pct": -3.42,
+      "vol_ratio": 0.71,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "megacap",
+    "us_name": "科技巨頭",
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 0.73,
+    "us_wtd_pct": 2.41,
+    "tw_name": "台股 AI 伺服器",
+    "tw_day_pct": 3.9,
+    "tw_wtd_pct": 2.54,
+    "members": [
+     {
+      "ticker": "2382.TW",
+      "close": 296.0,
+      "day_pct": 2.25,
+      "wtd_pct": 5.34,
+      "vol_ratio": 1.35,
+      "stale": false
+     },
+     {
+      "ticker": "2317.TW",
+      "close": 225.0,
+      "day_pct": 2.51,
+      "wtd_pct": 1.12,
+      "vol_ratio": 0.71,
+      "stale": false
+     },
+     {
+      "ticker": "3231.TW",
+      "close": 147.0,
+      "day_pct": 2.44,
+      "wtd_pct": -1.01,
+      "vol_ratio": 0.58,
+      "stale": false
+     },
+     {
+      "ticker": "6669.TW",
+      "close": 1675.0,
+      "day_pct": 8.41,
+      "wtd_pct": 4.69,
+      "vol_ratio": 1.29,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "dc_grid",
+    "us_name": "資料中心與電網",
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 1.19,
+    "us_wtd_pct": 1.51,
+    "tw_name": "台股重電·散熱",
+    "tw_day_pct": 4.19,
+    "tw_wtd_pct": -2.88,
+    "members": [
+     {
+      "ticker": "1513.TW",
+      "close": 139.5,
+      "day_pct": 0.36,
+      "wtd_pct": 0.72,
+      "vol_ratio": 0.56,
+      "stale": false
+     },
+     {
+      "ticker": "1519.TW",
+      "close": 611.0,
+      "day_pct": 3.56,
+      "wtd_pct": -0.97,
+      "vol_ratio": 1.03,
+      "stale": false
+     },
+     {
+      "ticker": "1503.TW",
+      "close": 172.0,
+      "day_pct": 2.38,
+      "wtd_pct": 3.3,
+      "vol_ratio": 0.99,
+      "stale": false
+     },
+     {
+      "ticker": "3017.TW",
+      "close": 2325.0,
+      "day_pct": 9.93,
+      "wtd_pct": -7.19,
+      "vol_ratio": 0.93,
+      "stale": false
+     },
+     {
+      "ticker": "3324.TWO",
+      "close": 795.0,
+      "day_pct": 4.74,
+      "wtd_pct": -10.27,
+      "vol_ratio": 1.02,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "ai_software",
+    "us_name": "AI 軟體與資安",
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 0.55,
+    "us_wtd_pct": 1.71,
+    "tw_name": "台股網通",
+    "tw_day_pct": 6.35,
+    "tw_wtd_pct": -13.59,
+    "members": [
+     {
+      "ticker": "2345.TW",
+      "close": 1590.0,
+      "day_pct": 6.35,
+      "wtd_pct": -13.59,
+      "vol_ratio": 0.72,
+      "stale": false
+     }
+    ]
+   },
+   {
+    "key": "defensive",
+    "us_name": "防禦（金融·必需·食品水）",
+    "us_ref_date": "2026-12-23",
+    "us_day_pct": 0.43,
+    "us_wtd_pct": 1.49,
+    "tw_name": "台股金融",
+    "tw_day_pct": 0.92,
+    "tw_wtd_pct": 1.7,
+    "members": [
+     {
+      "ticker": "2881.TW",
+      "close": 124.5,
+      "day_pct": -0.8,
+      "wtd_pct": -3.11,
+      "vol_ratio": 1.07,
+      "stale": false
+     },
+     {
+      "ticker": "2882.TW",
+      "close": 95.5,
+      "day_pct": 1.38,
+      "wtd_pct": 1.38,
+      "vol_ratio": 0.43,
+      "stale": false
+     },
+     {
+      "ticker": "2891.TW",
+      "close": 56.4,
+      "day_pct": 2.17,
+      "wtd_pct": 6.82,
+      "vol_ratio": 1.78,
+      "stale": false
+     }
+    ]
+   }
+  ],
+  "foreign_flows": [
+   {
+    "date": "2026-12-24",
+    "foreign_net_e8": 253.0,
+    "detail": {
+     "自營商(自行買賣)": 14.51,
+     "自營商(避險)": 6.18,
+     "投信": -49.9,
+     "外資及陸資(不含外資自營商)": 253.0,
+     "外資自營商": 0.0,
+     "合計": 223.79
+    }
+   },
+   {
+    "date": "2026-12-23",
+    "foreign_net_e8": 104.37,
+    "detail": {
+     "自營商(自行買賣)": -35.93,
+     "自營商(避險)": -22.81,
+     "投信": -95.12,
+     "外資及陸資(不含外資自營商)": 104.37,
+     "外資自營商": 0.0,
+     "合計": -49.49
+    }
+   },
+   {
+    "date": "2026-12-22",
+    "foreign_net_e8": -158.11,
+    "detail": {
+     "自營商(自行買賣)": 3.92,
+     "自營商(避險)": -3.8,
+     "投信": -20.6,
+     "外資及陸資(不含外資自營商)": -158.11,
+     "外資自營商": 0.0,
+     "合計": -178.59
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "foreign_net_e8": 505.59,
+    "detail": {
+     "自營商(自行買賣)": 75.08,
+     "自營商(避險)": 22.74,
+     "投信": 41.8,
+     "外資及陸資(不含外資自營商)": 505.59,
+     "外資自營商": 0.0,
+     "合計": 645.21
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "foreign_net_e8": 207.71,
+    "detail": {
+     "自營商(自行買賣)": 29.38,
+     "自營商(避險)": -11.57,
+     "投信": -10.82,
+     "外資及陸資(不含外資自營商)": 207.71,
+     "外資自營商": 0.0,
+     "合計": 214.7
+    }
+   }
+  ]
+ },
+ "liquidity": {
+  "generated_at": "2026-12-25T22:49:07Z",
+  "log": [
+   "H.4.1 週別 68（本次補抓 0），最新週 2026-12-16",
+   "信用分層：底層高檔",
+   "跨領域同步度：0/4 未同步"
+  ],
+  "qra_key": "2026-11",
+  "h41": {
+   "week": "2026-12-16",
+   "prev_week": "2026-12-09",
+   "weeks_in_history": 68,
+   "cards": [
+    {
+     "key": "reserves",
+     "name": "銀行準備金",
+     "avg": 2995.7,
+     "wed": 2919.5,
+     "chg_wk": 3.4,
+     "chg_wed": -123.4,
+     "chg_yr": 36.7,
+     "pct": 66.0,
+     "signal": "正常",
+     "note": "★ 一年分布：第 20 百分位以下▲、第 5 百分位以下■；單週減少 ≥500 億美元也列▲"
+    },
+    {
+     "key": "tga",
+     "name": "TGA 財政部帳戶",
+     "avg": 849.7,
+     "wed": 924.4,
+     "chg_wk": -17.8,
+     "chg_wed": 101.4,
+     "chg_yr": 16.6,
+     "pct": 30.0,
+     "signal": "正常",
+     "note": "★ 一年分布：第 80 百分位以上▲、第 95 百分位以上■"
+    },
+    {
+     "key": "rrp_others",
+     "name": "國內逆回購（Others）",
+     "avg": 2.0,
+     "wed": 9.9,
+     "chg_wk": 1.5,
+     "chg_wed": 9.6,
+     "chg_yr": -0.8,
+     "pct": null,
+     "signal": "注意",
+     "note": "☆ 低於 1,000 億美元▲（緩衝幾乎耗盡）"
+    },
+    {
+     "key": "primary",
+     "name": "貼現窗口 Primary credit",
+     "avg": 8.7,
+     "wed": 8.9,
+     "chg_wk": 0.1,
+     "chg_wed": 0.1,
+     "chg_yr": -0.1,
+     "pct": null,
+     "signal": "注意",
+     "note": "☆ <50 億●、50–150 億▲、≥150 億■"
+    },
+    {
+     "key": "secondary",
+     "name": "Secondary credit",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "警告",
+     "note": "☆ 只要不為 0 即■"
+    },
+    {
+     "key": "swaps",
+     "name": "央行美元交換",
+     "avg": 0.1,
+     "wed": 0.1,
+     "chg_wk": -0.0,
+     "chg_wed": -0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "正常",
+     "note": "☆ <10 億●、10–50 億▲、≥50 億■"
+    },
+    {
+     "key": "repo_fima",
+     "name": "FIMA 回購",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": -0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "注意",
+     "note": "☆ 0 正常，大於 0▲"
+    },
+    {
+     "key": "repo_others",
+     "name": "常備回購 SRF 等",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": -0.2,
+     "chg_wed": -0.0,
+     "chg_yr": -3.0,
+     "pct": null,
+     "signal": "正常",
+     "note": "☆ 接近 0●，達 10 億美元以上▲"
+    },
+    {
+     "key": "bills",
+     "name": "聯準會持有 Bills",
+     "avg": 595.3,
+     "wed": 598.9,
+     "chg_wk": 3.4,
+     "chg_wed": 4.2,
+     "chg_yr": 394.4,
+     "pct": null,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "key": "custody_ust",
+     "name": "外國機構保管公債",
+     "avg": 2544.1,
+     "wed": 2551.2,
+     "chg_wk": 27.8,
+     "chg_wed": 28.8,
+     "chg_yr": -221.8,
+     "pct": null,
+     "signal": "方向",
+     "note": "○ 只記方向；持續減少▲"
+    }
+   ],
+   "rows": [
+    {
+     "key": "fed_credit",
+     "name": "聯準會信用供給 Reserve Bank credit",
+     "avg": 6699.0,
+     "wed": 6703.6,
+     "chg_wk": 6.0,
+     "chg_wed": 6.8,
+     "chg_yr": 196.9,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "supply",
+     "name": "供給因素合計",
+     "avg": 6797.1,
+     "wed": 6801.6,
+     "chg_wk": 5.9,
+     "chg_wed": 6.5,
+     "chg_yr": 196.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "ust",
+     "name": "美國公債",
+     "avg": 4603.0,
+     "wed": 4606.6,
+     "chg_wk": 3.5,
+     "chg_wed": 4.3,
+     "chg_yr": 408.4,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "bills",
+     "name": "Bills 短期公債",
+     "avg": 595.3,
+     "wed": 598.9,
+     "chg_wk": 3.4,
+     "chg_wed": 4.2,
+     "chg_yr": 394.4,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "nb_nominal",
+     "name": "名目 Notes 與 Bonds",
+     "avg": 3618.8,
+     "wed": 3618.8,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 48.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "tips",
+     "name": "TIPS",
+     "avg": 279.6,
+     "wed": 279.6,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": -30.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "mbs",
+     "name": "MBS",
+     "avg": 1869.4,
+     "wed": 1869.4,
+     "chg_wk": -0.2,
+     "chg_wed": -0.2,
+     "chg_yr": -184.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "repo_fima",
+     "name": "回購：FIMA",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": -0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "repo_others",
+     "name": "回購：其他（SRF 等）",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": -0.2,
+     "chg_wed": -0.0,
+     "chg_yr": -3.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "primary",
+     "name": "Primary credit",
+     "avg": 8.7,
+     "wed": 8.9,
+     "chg_wk": 0.1,
+     "chg_wed": 0.1,
+     "chg_yr": -0.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "secondary",
+     "name": "Secondary credit",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "seasonal",
+     "name": "Seasonal credit",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "swaps",
+     "name": "央行美元交換",
+     "avg": 0.1,
+     "wed": 0.1,
+     "chg_wk": -0.0,
+     "chg_wed": -0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "currency",
+     "name": "流通現金",
+     "avg": 2524.3,
+     "wed": 2526.9,
+     "chg_wk": 5.7,
+     "chg_wed": 6.0,
+     "chg_yr": 98.2,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "rrp",
+     "name": "逆回購合計",
+     "avg": 332.7,
+     "wed": 339.5,
+     "chg_wk": 0.4,
+     "chg_wed": 9.6,
+     "chg_yr": 1.2,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "rrp_foreign",
+     "name": "逆回購：海外官方",
+     "avg": 330.7,
+     "wed": 329.6,
+     "chg_wk": -1.1,
+     "chg_wed": -0.0,
+     "chg_yr": 2.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "rrp_others",
+     "name": "逆回購：國內 Others",
+     "avg": 2.0,
+     "wed": 9.9,
+     "chg_wk": 1.5,
+     "chg_wed": 9.6,
+     "chg_yr": -0.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "term_dep",
+     "name": "定期存款",
+     "avg": 0.0,
+     "wed": 0.0,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "tga",
+     "name": "TGA",
+     "avg": 849.7,
+     "wed": 924.4,
+     "chg_wk": -17.8,
+     "chg_wed": 101.4,
+     "chg_yr": 16.6,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "dep_foreign",
+     "name": "海外官方存款",
+     "avg": 9.5,
+     "wed": 9.5,
+     "chg_wk": 0.0,
+     "chg_wed": 0.0,
+     "chg_yr": 0.0,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "dep_other",
+     "name": "其他存款",
+     "avg": 259.2,
+     "wed": 255.4,
+     "chg_wk": 16.3,
+     "chg_wed": 15.5,
+     "chg_yr": 28.3,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "other_liab",
+     "name": "其他負債與資本",
+     "avg": -174.3,
+     "wed": -173.8,
+     "chg_wk": -2.1,
+     "chg_wed": -2.5,
+     "chg_yr": 16.4,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "reserves",
+     "name": "準備金",
+     "avg": 2995.7,
+     "wed": 2919.5,
+     "chg_wk": 3.4,
+     "chg_wed": -123.4,
+     "chg_yr": 36.7,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    }
+   ],
+   "memo": [
+    {
+     "key": "custody",
+     "name": "外國機構保管證券合計",
+     "avg": 2812.4,
+     "wed": 2819.3,
+     "chg_wk": 27.9,
+     "chg_wed": 28.6,
+     "chg_yr": -262.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "custody_ust",
+     "name": "其中：可交易美國公債",
+     "avg": 2544.1,
+     "wed": 2551.2,
+     "chg_wk": 27.8,
+     "chg_wed": 28.8,
+     "chg_yr": -221.8,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "custody_agency",
+     "name": "其中：機構債與 MBS",
+     "avg": 195.2,
+     "wed": 195.1,
+     "chg_wk": 0.1,
+     "chg_wed": 0.0,
+     "chg_yr": -35.4,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "custody_other",
+     "name": "其中：其他",
+     "avg": 73.1,
+     "wed": 73.0,
+     "chg_wk": 0.0,
+     "chg_wed": -0.1,
+     "chg_yr": -4.9,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    },
+    {
+     "key": "sec_lent",
+     "name": "借出證券（隔夜）",
+     "avg": 39.3,
+     "wed": 34.6,
+     "chg_wk": 0.1,
+     "chg_wed": -8.0,
+     "chg_yr": 7.1,
+     "pct": null,
+     "signal": "方向",
+     "note": ""
+    }
+   ],
+   "waterfall": [
+    {
+     "name": "聯準會供給",
+     "impact": 5.9
+    },
+    {
+     "name": "TGA",
+     "impact": 17.8
+    },
+    {
+     "name": "其他存款等",
+     "impact": -16.3
+    },
+    {
+     "name": "現金",
+     "impact": -5.7
+    },
+    {
+     "name": "逆回購",
+     "impact": -0.4
+    },
+    {
+     "name": "其他負債與資本",
+     "impact": 2.1
+    },
+    {
+     "name": "合計 準備金",
+     "impact": 3.4,
+     "total": true
+    }
+   ],
+   "net_liquidity": {
+    "total_assets_wed": 6749.7,
+    "total_assets_chg": 6.6,
+    "level": 5485.8,
+    "level_domestic": 5815.4,
+    "chg": -104.4,
+    "chg_domestic": -104.4,
+    "simple_chg": 22.3,
+    "simple_chg_prev": 80.2,
+    "formula": "淨流動性＝總資產（週三）－TGA（週三）－逆回購（週三）；簡易流動性變化＝Δ供給－ΔTGA－Δ國內逆回購（週平均）"
+   },
+   "trend": [
+    {
+     "week": "2026-11-25",
+     "reserves": 2963.7,
+     "reserves_chg": -16.0,
+     "tga": 902.0,
+     "tga_chg": -14.6,
+     "rrp": 320.0,
+     "rrp_chg": -4.4,
+     "total_assets": 6732.0,
+     "signal": "正常"
+    },
+    {
+     "week": "2026-12-02",
+     "reserves": 2905.4,
+     "reserves_chg": -58.2,
+     "tga": 962.7,
+     "tga_chg": 60.7,
+     "rrp": 334.4,
+     "rrp_chg": 14.4,
+     "total_assets": 6737.8,
+     "signal": "注意"
+    },
+    {
+     "week": "2026-12-09",
+     "reserves": 2992.3,
+     "reserves_chg": 86.9,
+     "tga": 867.5,
+     "tga_chg": -95.2,
+     "rrp": 332.3,
+     "rrp_chg": -2.1,
+     "total_assets": 6743.1,
+     "signal": "正常"
+    },
+    {
+     "week": "2026-12-16",
+     "reserves": 2995.7,
+     "reserves_chg": 3.4,
+     "tga": 849.7,
+     "tga_chg": -17.8,
+     "rrp": 332.7,
+     "rrp_chg": 0.4,
+     "total_assets": 6749.7,
+     "signal": "正常"
+    }
+   ],
+   "direction": [
+    {
+     "name": "銀行準備金",
+     "chg_wed": -123.4,
+     "chg_avg": 3.4,
+     "verdict": "方向不同，趨勢以週平均判讀"
+    },
+    {
+     "name": "TGA",
+     "chg_wed": 101.4,
+     "chg_avg": -17.8,
+     "verdict": "方向不同，趨勢以週平均判讀"
+    },
+    {
+     "name": "逆回購總額",
+     "chg_wed": 9.6,
+     "chg_avg": 0.4,
+     "verdict": "方向一致"
+    },
+    {
+     "name": "聯準會供給",
+     "chg_wed": 6.6,
+     "chg_avg": 5.9,
+     "verdict": "方向一致"
+    },
+    {
+     "name": "MBS",
+     "chg_wed": -0.2,
+     "chg_avg": -0.2,
+     "verdict": "方向一致"
+    }
+   ],
+   "maturity": [
+    {
+     "bucket": "15 天內",
+     "holdings": 135.9,
+     "share": 3.0,
+     "weekly_change": 18.1
+    },
+    {
+     "bucket": "16–90 天",
+     "holdings": 437.4,
+     "share": 9.5,
+     "weekly_change": -19.0
+    },
+    {
+     "bucket": "91 天–1 年",
+     "holdings": 507.1,
+     "share": 11.0,
+     "weekly_change": 5.5
+    },
+    {
+     "bucket": "1–5 年",
+     "holdings": 1426.5,
+     "share": 31.0,
+     "weekly_change": -0.3
+    },
+    {
+     "bucket": "5–10 年",
+     "holdings": 465.9,
+     "share": 10.1,
+     "weekly_change": 0.0
+    },
+    {
+     "bucket": "10 年以上",
+     "holdings": 1633.8,
+     "share": 35.5,
+     "weekly_change": 0.1
+    }
+   ],
+   "maturity_note": "一年內到期 1080.4，占 23.5%（計算）",
+   "tga_scenarios": [
+    {
+     "name": "A 過峰後下降",
+     "path": "降至財政部年底假設 850",
+     "tga_change": -74.4,
+     "reserves_end": 2993.9,
+     "pct": 62.0,
+     "signal": "正常"
+    },
+    {
+     "name": "B 繼續累積",
+     "path": "升至財政部高峰估計上緣 1,075",
+     "tga_change": 150.6,
+     "reserves_end": 2768.9,
+     "pct": 0.0,
+     "signal": "警告"
+    },
+    {
+     "name": "C 橫盤",
+     "path": "維持目前水準",
+     "tga_change": 0.0,
+     "reserves_end": 2919.5,
+     "pct": 20.0,
+     "signal": "注意"
+    }
+   ],
+   "reserves_range": {
+    "min": 2848.0,
+    "max": 3142.7,
+    "p5": 2862.6,
+    "p20": 2924.9
+   }
+  },
+  "rate_ladder": {
+   "target": [
+    4.0,
+    4.25
+   ],
+   "items": [
+    {
+     "name": "隔夜逆回購 ON RRP（下限）",
+     "rate": 4.0,
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "有效聯邦基金利率 EFFR",
+     "rate": 4.14,
+     "date": "2026-12-23",
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "準備金餘額利率 IORB",
+     "rate": 4.15,
+     "src": "計算：目標區間上限 -0.10（依 FOMC 執行說明慣例）"
+    },
+    {
+     "name": "SOFR",
+     "rate": 4.19,
+     "date": "2026-12-23",
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "常備回購 SRF（上限）",
+     "rate": 4.25,
+     "src": "紐約聯準銀行"
+    },
+    {
+     "name": "1 個月期 T-bill",
+     "rate": 4.23,
+     "date": "2026-12-24",
+     "src": "財政部（約當殖利率）"
+    },
+    {
+     "name": "3 個月期 T-bill",
+     "rate": 4.45,
+     "date": "2026-12-24",
+     "src": "財政部（約當殖利率）"
+    }
+   ]
+  },
+  "credit_tiers": {
+   "level": 1,
+   "name": "底層高檔",
+   "text": "各層這週沒有明顯擴大，但 CCC 已在一年高檔：壓力停在最底層",
+   "notes": [
+    "正在收斂：單 B、BB"
+   ],
+   "widening": [],
+   "tiers": [
+    {
+     "id": "ccc",
+     "name": "CCC 以下",
+     "desc": "最底層：最先出事、大眾最少看",
+     "value": 13.32,
+     "date": "2026-12-23",
+     "base_week": 13.74,
+     "chg_bp": -42.0,
+     "chg_pct": -3.1,
+     "pct1y": 89,
+     "lo1y": 8.38,
+     "hi1y": 14.17,
+     "move": "flat",
+     "hot": true,
+     "spark": [
+      [
+       "2026-06-25",
+       9.68
+      ],
+      [
+       "2026-06-26",
+       9.73
+      ],
+      [
+       "2026-06-29",
+       9.67
+      ],
+      [
+       "2026-06-30",
+       9.7
+      ],
+      [
+       "2026-07-01",
+       9.68
+      ],
+      [
+       "2026-07-02",
+       9.71
+      ],
+      [
+       "2026-07-03",
+       9.69
+      ],
+      [
+       "2026-07-06",
+       9.67
+      ],
+      [
+       "2026-07-07",
+       9.64
+      ],
+      [
+       "2026-07-08",
+       9.75
+      ],
+      [
+       "2026-07-09",
+       9.74
+      ],
+      [
+       "2026-07-10",
+       9.7
+      ],
+      [
+       "2026-07-13",
+       9.72
+      ],
+      [
+       "2026-07-14",
+       9.73
+      ],
+      [
+       "2026-07-15",
+       9.69
+      ],
+      [
+       "2026-07-16",
+       9.7
+      ],
+      [
+       "2026-07-17",
+       9.75
+      ],
+      [
+       "2026-07-20",
+       9.77
+      ],
+      [
+       "2026-07-21",
+       9.78
+      ],
+      [
+       "2026-07-22",
+       9.81
+      ],
+      [
+       "2026-07-23",
+       9.91
+      ],
+      [
+       "2026-07-24",
+       9.96
+      ],
+      [
+       "2026-07-27",
+       10.01
+      ],
+      [
+       "2026-07-28",
+       10.05
+      ],
+      [
+       "2026-07-29",
+       10.13
+      ],
+      [
+       "2026-07-30",
+       10.06
+      ],
+      [
+       "2026-07-31",
+       10.34
+      ],
+      [
+       "2026-08-03",
+       10.28
+      ],
+      [
+       "2026-08-04",
+       10.19
+      ],
+      [
+       "2026-08-05",
+       10.23
+      ],
+      [
+       "2026-08-06",
+       10.17
+      ],
+      [
+       "2026-08-07",
+       10.13
+      ],
+      [
+       "2026-08-10",
+       10.14
+      ],
+      [
+       "2026-08-11",
+       10.23
+      ],
+      [
+       "2026-08-12",
+       10.2
+      ],
+      [
+       "2026-08-13",
+       10.24
+      ],
+      [
+       "2026-08-14",
+       10.12
+      ],
+      [
+       "2026-08-17",
+       10.18
+      ],
+      [
+       "2026-08-18",
+       10.27
+      ],
+      [
+       "2026-08-19",
+       10.3
+      ],
+      [
+       "2026-08-20",
+       10.35
+      ],
+      [
+       "2026-08-21",
+       10.37
+      ],
+      [
+       "2026-08-24",
+       10.36
+      ],
+      [
+       "2026-08-25",
+       10.39
+      ],
+      [
+       "2026-08-26",
+       10.31
+      ],
+      [
+       "2026-08-27",
+       10.31
+      ],
+      [
+       "2026-08-28",
+       10.26
+      ],
+      [
+       "2026-08-31",
+       10.42
+      ],
+      [
+       "2026-09-01",
+       10.49
+      ],
+      [
+       "2026-09-02",
+       10.53
+      ],
+      [
+       "2026-09-03",
+       10.51
+      ],
+      [
+       "2026-09-04",
+       10.54
+      ],
+      [
+       "2026-09-07",
+       10.55
+      ],
+      [
+       "2026-09-08",
+       10.56
+      ],
+      [
+       "2026-09-09",
+       10.64
+      ],
+      [
+       "2026-09-10",
+       10.7
+      ],
+      [
+       "2026-09-11",
+       10.76
+      ],
+      [
+       "2026-09-14",
+       10.81
+      ],
+      [
+       "2026-09-15",
+       10.85
+      ],
+      [
+       "2026-09-16",
+       10.76
+      ],
+      [
+       "2026-09-17",
+       10.76
+      ],
+      [
+       "2026-09-18",
+       10.83
+      ],
+      [
+       "2026-09-21",
+       10.77
+      ],
+      [
+       "2026-09-22",
+       10.75
+      ],
+      [
+       "2026-09-23",
+       10.93
+      ],
+      [
+       "2026-09-24",
+       11.12
+      ],
+      [
+       "2026-09-25",
+       11.28
+      ],
+      [
+       "2026-09-28",
+       11.46
+      ],
+      [
+       "2026-09-29",
+       11.57
+      ],
+      [
+       "2026-09-30",
+       11.79
+      ],
+      [
+       "2026-10-01",
+       12.15
+      ],
+      [
+       "2026-10-02",
+       12.02
+      ],
+      [
+       "2026-10-05",
+       12.11
+      ],
+      [
+       "2026-10-06",
+       12.14
+      ],
+      [
+       "2026-10-07",
+       12.29
+      ],
+      [
+       "2026-10-08",
+       12.52
+      ],
+      [
+       "2026-10-09",
+       12.53
+      ],
+      [
+       "2026-10-12",
+       12.53
+      ],
+      [
+       "2026-10-13",
+       12.67
+      ],
+      [
+       "2026-10-14",
+       12.82
+      ],
+      [
+       "2026-10-15",
+       12.78
+      ],
+      [
+       "2026-10-16",
+       12.97
+      ],
+      [
+       "2026-10-19",
+       13.1
+      ],
+      [
+       "2026-10-20",
+       13.27
+      ],
+      [
+       "2026-10-21",
+       13.07
+      ],
+      [
+       "2026-10-22",
+       13.4
+      ],
+      [
+       "2026-10-23",
+       13.56
+      ],
+      [
+       "2026-10-26",
+       13.45
+      ],
+      [
+       "2026-10-27",
+       13.21
+      ],
+      [
+       "2026-10-28",
+       13.07
+      ],
+      [
+       "2026-10-29",
+       13.25
+      ],
+      [
+       "2026-10-30",
+       13.27
+      ],
+      [
+       "2026-11-02",
+       13.19
+      ],
+      [
+       "2026-11-03",
+       13.16
+      ],
+      [
+       "2026-11-04",
+       12.97
+      ],
+      [
+       "2026-11-05",
+       13.2
+      ],
+      [
+       "2026-11-06",
+       13.17
+      ],
+      [
+       "2026-11-09",
+       13.11
+      ],
+      [
+       "2026-11-10",
+       13.31
+      ],
+      [
+       "2026-11-11",
+       13.3
+      ],
+      [
+       "2026-11-12",
+       13.14
+      ],
+      [
+       "2026-11-13",
+       13.16
+      ],
+      [
+       "2026-11-16",
+       13.1
+      ],
+      [
+       "2026-11-17",
+       13.29
+      ],
+      [
+       "2026-11-18",
+       13.53
+      ],
+      [
+       "2026-11-19",
+       13.61
+      ],
+      [
+       "2026-11-20",
+       14.02
+      ],
+      [
+       "2026-11-23",
+       13.87
+      ],
+      [
+       "2026-11-24",
+       14.05
+      ],
+      [
+       "2026-11-25",
+       14.17
+      ],
+      [
+       "2026-11-26",
+       14.17
+      ],
+      [
+       "2026-11-27",
+       14.09
+      ],
+      [
+       "2026-11-30",
+       13.71
+      ],
+      [
+       "2026-12-01",
+       13.53
+      ],
+      [
+       "2026-12-02",
+       13.46
+      ],
+      [
+       "2026-12-03",
+       13.5
+      ],
+      [
+       "2026-12-04",
+       13.58
+      ],
+      [
+       "2026-12-07",
+       13.64
+      ],
+      [
+       "2026-12-08",
+       13.59
+      ],
+      [
+       "2026-12-09",
+       13.69
+      ],
+      [
+       "2026-12-10",
+       13.81
+      ],
+      [
+       "2026-12-11",
+       13.8
+      ],
+      [
+       "2026-12-14",
+       13.74
+      ],
+      [
+       "2026-12-15",
+       13.7
+      ],
+      [
+       "2026-12-16",
+       13.7
+      ],
+      [
+       "2026-12-17",
+       13.54
+      ],
+      [
+       "2026-12-18",
+       13.49
+      ],
+      [
+       "2026-12-21",
+       13.42
+      ],
+      [
+       "2026-12-22",
+       13.41
+      ],
+      [
+       "2026-12-23",
+       13.32
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "name": "單 B",
+     "desc": "中層：舉債擴張型企業（AI 資料中心新債多在這一帶）",
+     "value": 3.96,
+     "date": "2026-12-23",
+     "base_week": 4.28,
+     "chg_bp": -32.0,
+     "chg_pct": -7.5,
+     "pct1y": 93,
+     "lo1y": 2.7,
+     "hi1y": 4.37,
+     "move": "tight",
+     "hot": true,
+     "spark": [
+      [
+       "2026-06-25",
+       2.97
+      ],
+      [
+       "2026-06-26",
+       3.04
+      ],
+      [
+       "2026-06-29",
+       3.0
+      ],
+      [
+       "2026-06-30",
+       2.99
+      ],
+      [
+       "2026-07-01",
+       2.97
+      ],
+      [
+       "2026-07-02",
+       2.96
+      ],
+      [
+       "2026-07-03",
+       2.96
+      ],
+      [
+       "2026-07-06",
+       2.92
+      ],
+      [
+       "2026-07-07",
+       2.87
+      ],
+      [
+       "2026-07-08",
+       2.9
+      ],
+      [
+       "2026-07-09",
+       2.89
+      ],
+      [
+       "2026-07-10",
+       2.87
+      ],
+      [
+       "2026-07-13",
+       2.87
+      ],
+      [
+       "2026-07-14",
+       2.92
+      ],
+      [
+       "2026-07-15",
+       2.9
+      ],
+      [
+       "2026-07-16",
+       2.9
+      ],
+      [
+       "2026-07-17",
+       2.91
+      ],
+      [
+       "2026-07-20",
+       2.86
+      ],
+      [
+       "2026-07-21",
+       2.86
+      ],
+      [
+       "2026-07-22",
+       2.85
+      ],
+      [
+       "2026-07-23",
+       2.94
+      ],
+      [
+       "2026-07-24",
+       2.96
+      ],
+      [
+       "2026-07-27",
+       2.97
+      ],
+      [
+       "2026-07-28",
+       2.98
+      ],
+      [
+       "2026-07-29",
+       3.03
+      ],
+      [
+       "2026-07-30",
+       2.99
+      ],
+      [
+       "2026-07-31",
+       3.04
+      ],
+      [
+       "2026-08-03",
+       2.95
+      ],
+      [
+       "2026-08-04",
+       2.88
+      ],
+      [
+       "2026-08-05",
+       2.9
+      ],
+      [
+       "2026-08-06",
+       2.87
+      ],
+      [
+       "2026-08-07",
+       2.88
+      ],
+      [
+       "2026-08-10",
+       2.88
+      ],
+      [
+       "2026-08-11",
+       2.9
+      ],
+      [
+       "2026-08-12",
+       2.88
+      ],
+      [
+       "2026-08-13",
+       2.88
+      ],
+      [
+       "2026-08-14",
+       2.85
+      ],
+      [
+       "2026-08-17",
+       2.88
+      ],
+      [
+       "2026-08-18",
+       2.94
+      ],
+      [
+       "2026-08-19",
+       2.91
+      ],
+      [
+       "2026-08-20",
+       2.94
+      ],
+      [
+       "2026-08-21",
+       2.88
+      ],
+      [
+       "2026-08-24",
+       2.85
+      ],
+      [
+       "2026-08-25",
+       2.84
+      ],
+      [
+       "2026-08-26",
+       2.82
+      ],
+      [
+       "2026-08-27",
+       2.76
+      ],
+      [
+       "2026-08-28",
+       2.72
+      ],
+      [
+       "2026-08-31",
+       2.72
+      ],
+      [
+       "2026-09-01",
+       2.75
+      ],
+      [
+       "2026-09-02",
+       2.76
+      ],
+      [
+       "2026-09-03",
+       2.76
+      ],
+      [
+       "2026-09-04",
+       2.77
+      ],
+      [
+       "2026-09-07",
+       2.77
+      ],
+      [
+       "2026-09-08",
+       2.76
+      ],
+      [
+       "2026-09-09",
+       2.8
+      ],
+      [
+       "2026-09-10",
+       2.8
+      ],
+      [
+       "2026-09-11",
+       2.73
+      ],
+      [
+       "2026-09-14",
+       2.79
+      ],
+      [
+       "2026-09-15",
+       2.85
+      ],
+      [
+       "2026-09-16",
+       2.78
+      ],
+      [
+       "2026-09-17",
+       2.77
+      ],
+      [
+       "2026-09-18",
+       2.73
+      ],
+      [
+       "2026-09-21",
+       2.7
+      ],
+      [
+       "2026-09-22",
+       2.71
+      ],
+      [
+       "2026-09-23",
+       2.78
+      ],
+      [
+       "2026-09-24",
+       2.86
+      ],
+      [
+       "2026-09-25",
+       3.0
+      ],
+      [
+       "2026-09-28",
+       3.09
+      ],
+      [
+       "2026-09-29",
+       3.16
+      ],
+      [
+       "2026-09-30",
+       3.16
+      ],
+      [
+       "2026-10-01",
+       3.29
+      ],
+      [
+       "2026-10-02",
+       3.12
+      ],
+      [
+       "2026-10-05",
+       3.14
+      ],
+      [
+       "2026-10-06",
+       3.02
+      ],
+      [
+       "2026-10-07",
+       3.08
+      ],
+      [
+       "2026-10-08",
+       3.15
+      ],
+      [
+       "2026-10-09",
+       3.1
+      ],
+      [
+       "2026-10-12",
+       3.1
+      ],
+      [
+       "2026-10-13",
+       3.17
+      ],
+      [
+       "2026-10-14",
+       3.29
+      ],
+      [
+       "2026-10-15",
+       3.26
+      ],
+      [
+       "2026-10-16",
+       3.35
+      ],
+      [
+       "2026-10-19",
+       3.36
+      ],
+      [
+       "2026-10-20",
+       3.38
+      ],
+      [
+       "2026-10-21",
+       3.32
+      ],
+      [
+       "2026-10-22",
+       3.46
+      ],
+      [
+       "2026-10-23",
+       3.43
+      ],
+      [
+       "2026-10-26",
+       3.36
+      ],
+      [
+       "2026-10-27",
+       3.22
+      ],
+      [
+       "2026-10-28",
+       3.18
+      ],
+      [
+       "2026-10-29",
+       3.32
+      ],
+      [
+       "2026-10-30",
+       3.6
+      ],
+      [
+       "2026-11-02",
+       3.63
+      ],
+      [
+       "2026-11-03",
+       3.62
+      ],
+      [
+       "2026-11-04",
+       3.51
+      ],
+      [
+       "2026-11-05",
+       3.67
+      ],
+      [
+       "2026-11-06",
+       3.61
+      ],
+      [
+       "2026-11-09",
+       3.5
+      ],
+      [
+       "2026-11-10",
+       3.47
+      ],
+      [
+       "2026-11-11",
+       3.47
+      ],
+      [
+       "2026-11-12",
+       3.39
+      ],
+      [
+       "2026-11-13",
+       3.44
+      ],
+      [
+       "2026-11-16",
+       3.57
+      ],
+      [
+       "2026-11-17",
+       3.68
+      ],
+      [
+       "2026-11-18",
+       3.73
+      ],
+      [
+       "2026-11-19",
+       3.8
+      ],
+      [
+       "2026-11-20",
+       4.08
+      ],
+      [
+       "2026-11-23",
+       3.93
+      ],
+      [
+       "2026-11-24",
+       4.05
+      ],
+      [
+       "2026-11-25",
+       4.13
+      ],
+      [
+       "2026-11-26",
+       4.13
+      ],
+      [
+       "2026-11-27",
+       4.04
+      ],
+      [
+       "2026-11-30",
+       3.95
+      ],
+      [
+       "2026-12-01",
+       3.86
+      ],
+      [
+       "2026-12-02",
+       3.81
+      ],
+      [
+       "2026-12-03",
+       3.81
+      ],
+      [
+       "2026-12-04",
+       3.88
+      ],
+      [
+       "2026-12-07",
+       3.99
+      ],
+      [
+       "2026-12-08",
+       3.97
+      ],
+      [
+       "2026-12-09",
+       4.04
+      ],
+      [
+       "2026-12-10",
+       4.17
+      ],
+      [
+       "2026-12-11",
+       4.21
+      ],
+      [
+       "2026-12-14",
+       4.28
+      ],
+      [
+       "2026-12-15",
+       4.37
+      ],
+      [
+       "2026-12-16",
+       4.37
+      ],
+      [
+       "2026-12-17",
+       4.16
+      ],
+      [
+       "2026-12-18",
+       4.09
+      ],
+      [
+       "2026-12-21",
+       3.99
+      ],
+      [
+       "2026-12-22",
+       3.99
+      ],
+      [
+       "2026-12-23",
+       3.96
+      ]
+     ]
+    },
+    {
+     "id": "bb",
+     "name": "BB",
+     "desc": "垃圾債頂層：整體 HY 的大部分權重",
+     "value": 2.08,
+     "date": "2026-12-23",
+     "base_week": 2.36,
+     "chg_bp": -28.0,
+     "chg_pct": -11.9,
+     "pct1y": 89,
+     "lo1y": 1.5,
+     "hi1y": 2.41,
+     "move": "tight",
+     "hot": true,
+     "spark": [
+      [
+       "2026-06-25",
+       1.67
+      ],
+      [
+       "2026-06-26",
+       1.73
+      ],
+      [
+       "2026-06-29",
+       1.69
+      ],
+      [
+       "2026-06-30",
+       1.64
+      ],
+      [
+       "2026-07-01",
+       1.63
+      ],
+      [
+       "2026-07-02",
+       1.64
+      ],
+      [
+       "2026-07-03",
+       1.64
+      ],
+      [
+       "2026-07-06",
+       1.62
+      ],
+      [
+       "2026-07-07",
+       1.57
+      ],
+      [
+       "2026-07-08",
+       1.6
+      ],
+      [
+       "2026-07-09",
+       1.59
+      ],
+      [
+       "2026-07-10",
+       1.59
+      ],
+      [
+       "2026-07-13",
+       1.58
+      ],
+      [
+       "2026-07-14",
+       1.61
+      ],
+      [
+       "2026-07-15",
+       1.62
+      ],
+      [
+       "2026-07-16",
+       1.61
+      ],
+      [
+       "2026-07-17",
+       1.63
+      ],
+      [
+       "2026-07-20",
+       1.6
+      ],
+      [
+       "2026-07-21",
+       1.58
+      ],
+      [
+       "2026-07-22",
+       1.57
+      ],
+      [
+       "2026-07-23",
+       1.66
+      ],
+      [
+       "2026-07-24",
+       1.68
+      ],
+      [
+       "2026-07-27",
+       1.7
+      ],
+      [
+       "2026-07-28",
+       1.73
+      ],
+      [
+       "2026-07-29",
+       1.76
+      ],
+      [
+       "2026-07-30",
+       1.74
+      ],
+      [
+       "2026-07-31",
+       1.73
+      ],
+      [
+       "2026-08-03",
+       1.67
+      ],
+      [
+       "2026-08-04",
+       1.63
+      ],
+      [
+       "2026-08-05",
+       1.65
+      ],
+      [
+       "2026-08-06",
+       1.61
+      ],
+      [
+       "2026-08-07",
+       1.6
+      ],
+      [
+       "2026-08-10",
+       1.59
+      ],
+      [
+       "2026-08-11",
+       1.6
+      ],
+      [
+       "2026-08-12",
+       1.6
+      ],
+      [
+       "2026-08-13",
+       1.6
+      ],
+      [
+       "2026-08-14",
+       1.57
+      ],
+      [
+       "2026-08-17",
+       1.59
+      ],
+      [
+       "2026-08-18",
+       1.63
+      ],
+      [
+       "2026-08-19",
+       1.61
+      ],
+      [
+       "2026-08-20",
+       1.63
+      ],
+      [
+       "2026-08-21",
+       1.58
+      ],
+      [
+       "2026-08-24",
+       1.57
+      ],
+      [
+       "2026-08-25",
+       1.58
+      ],
+      [
+       "2026-08-26",
+       1.56
+      ],
+      [
+       "2026-08-27",
+       1.53
+      ],
+      [
+       "2026-08-28",
+       1.5
+      ],
+      [
+       "2026-08-31",
+       1.52
+      ],
+      [
+       "2026-09-01",
+       1.52
+      ],
+      [
+       "2026-09-02",
+       1.53
+      ],
+      [
+       "2026-09-03",
+       1.52
+      ],
+      [
+       "2026-09-04",
+       1.55
+      ],
+      [
+       "2026-09-07",
+       1.55
+      ],
+      [
+       "2026-09-08",
+       1.55
+      ],
+      [
+       "2026-09-09",
+       1.58
+      ],
+      [
+       "2026-09-10",
+       1.55
+      ],
+      [
+       "2026-09-11",
+       1.5
+      ],
+      [
+       "2026-09-14",
+       1.56
+      ],
+      [
+       "2026-09-15",
+       1.61
+      ],
+      [
+       "2026-09-16",
+       1.55
+      ],
+      [
+       "2026-09-17",
+       1.56
+      ],
+      [
+       "2026-09-18",
+       1.55
+      ],
+      [
+       "2026-09-21",
+       1.53
+      ],
+      [
+       "2026-09-22",
+       1.56
+      ],
+      [
+       "2026-09-23",
+       1.59
+      ],
+      [
+       "2026-09-24",
+       1.64
+      ],
+      [
+       "2026-09-25",
+       1.76
+      ],
+      [
+       "2026-09-28",
+       1.83
+      ],
+      [
+       "2026-09-29",
+       1.89
+      ],
+      [
+       "2026-09-30",
+       1.94
+      ],
+      [
+       "2026-10-01",
+       2.04
+      ],
+      [
+       "2026-10-02",
+       1.91
+      ],
+      [
+       "2026-10-05",
+       1.93
+      ],
+      [
+       "2026-10-06",
+       1.85
+      ],
+      [
+       "2026-10-07",
+       1.89
+      ],
+      [
+       "2026-10-08",
+       1.94
+      ],
+      [
+       "2026-10-09",
+       1.88
+      ],
+      [
+       "2026-10-12",
+       1.88
+      ],
+      [
+       "2026-10-13",
+       1.91
+      ],
+      [
+       "2026-10-14",
+       1.99
+      ],
+      [
+       "2026-10-15",
+       1.97
+      ],
+      [
+       "2026-10-16",
+       2.03
+      ],
+      [
+       "2026-10-19",
+       2.0
+      ],
+      [
+       "2026-10-20",
+       2.02
+      ],
+      [
+       "2026-10-21",
+       1.98
+      ],
+      [
+       "2026-10-22",
+       2.1
+      ],
+      [
+       "2026-10-23",
+       2.06
+      ],
+      [
+       "2026-10-26",
+       1.98
+      ],
+      [
+       "2026-10-27",
+       1.87
+      ],
+      [
+       "2026-10-28",
+       1.84
+      ],
+      [
+       "2026-10-29",
+       1.94
+      ],
+      [
+       "2026-10-30",
+       2.09
+      ],
+      [
+       "2026-11-02",
+       2.06
+      ],
+      [
+       "2026-11-03",
+       2.03
+      ],
+      [
+       "2026-11-04",
+       1.99
+      ],
+      [
+       "2026-11-05",
+       2.13
+      ],
+      [
+       "2026-11-06",
+       2.08
+      ],
+      [
+       "2026-11-09",
+       2.0
+      ],
+      [
+       "2026-11-10",
+       1.93
+      ],
+      [
+       "2026-11-11",
+       1.93
+      ],
+      [
+       "2026-11-12",
+       1.83
+      ],
+      [
+       "2026-11-13",
+       1.86
+      ],
+      [
+       "2026-11-16",
+       1.96
+      ],
+      [
+       "2026-11-17",
+       2.04
+      ],
+      [
+       "2026-11-18",
+       2.05
+      ],
+      [
+       "2026-11-19",
+       2.1
+      ],
+      [
+       "2026-11-20",
+       2.29
+      ],
+      [
+       "2026-11-23",
+       2.19
+      ],
+      [
+       "2026-11-24",
+       2.25
+      ],
+      [
+       "2026-11-25",
+       2.28
+      ],
+      [
+       "2026-11-26",
+       2.28
+      ],
+      [
+       "2026-11-27",
+       2.19
+      ],
+      [
+       "2026-11-30",
+       2.13
+      ],
+      [
+       "2026-12-01",
+       2.06
+      ],
+      [
+       "2026-12-02",
+       2.04
+      ],
+      [
+       "2026-12-03",
+       2.04
+      ],
+      [
+       "2026-12-04",
+       2.1
+      ],
+      [
+       "2026-12-07",
+       2.17
+      ],
+      [
+       "2026-12-08",
+       2.14
+      ],
+      [
+       "2026-12-09",
+       2.17
+      ],
+      [
+       "2026-12-10",
+       2.27
+      ],
+      [
+       "2026-12-11",
+       2.3
+      ],
+      [
+       "2026-12-14",
+       2.36
+      ],
+      [
+       "2026-12-15",
+       2.41
+      ],
+      [
+       "2026-12-16",
+       2.39
+      ],
+      [
+       "2026-12-17",
+       2.22
+      ],
+      [
+       "2026-12-18",
+       2.17
+      ],
+      [
+       "2026-12-21",
+       2.1
+      ],
+      [
+       "2026-12-22",
+       2.11
+      ],
+      [
+       "2026-12-23",
+       2.08
+      ]
+     ]
+    },
+    {
+     "id": "bbb",
+     "name": "BBB",
+     "desc": "投資等級底層：降評就變墮落天使",
+     "value": 1.21,
+     "date": "2026-12-23",
+     "base_week": 1.26,
+     "chg_bp": -5.0,
+     "chg_pct": -4.0,
+     "pct1y": 94,
+     "lo1y": 0.92,
+     "hi1y": 1.29,
+     "move": "flat",
+     "hot": true,
+     "spark": [
+      [
+       "2026-06-25",
+       0.95
+      ],
+      [
+       "2026-06-26",
+       0.96
+      ],
+      [
+       "2026-06-29",
+       0.95
+      ],
+      [
+       "2026-06-30",
+       0.95
+      ],
+      [
+       "2026-07-01",
+       0.94
+      ],
+      [
+       "2026-07-02",
+       0.94
+      ],
+      [
+       "2026-07-03",
+       0.94
+      ],
+      [
+       "2026-07-06",
+       0.94
+      ],
+      [
+       "2026-07-07",
+       0.94
+      ],
+      [
+       "2026-07-08",
+       0.94
+      ],
+      [
+       "2026-07-09",
+       0.94
+      ],
+      [
+       "2026-07-10",
+       0.96
+      ],
+      [
+       "2026-07-13",
+       0.96
+      ],
+      [
+       "2026-07-14",
+       0.97
+      ],
+      [
+       "2026-07-15",
+       0.97
+      ],
+      [
+       "2026-07-16",
+       0.96
+      ],
+      [
+       "2026-07-17",
+       0.97
+      ],
+      [
+       "2026-07-20",
+       0.97
+      ],
+      [
+       "2026-07-21",
+       0.97
+      ],
+      [
+       "2026-07-22",
+       0.96
+      ],
+      [
+       "2026-07-23",
+       0.98
+      ],
+      [
+       "2026-07-24",
+       0.99
+      ],
+      [
+       "2026-07-27",
+       1.0
+      ],
+      [
+       "2026-07-28",
+       1.0
+      ],
+      [
+       "2026-07-29",
+       1.0
+      ],
+      [
+       "2026-07-30",
+       0.99
+      ],
+      [
+       "2026-07-31",
+       0.99
+      ],
+      [
+       "2026-08-03",
+       0.97
+      ],
+      [
+       "2026-08-04",
+       0.97
+      ],
+      [
+       "2026-08-05",
+       0.96
+      ],
+      [
+       "2026-08-06",
+       0.97
+      ],
+      [
+       "2026-08-07",
+       0.97
+      ],
+      [
+       "2026-08-10",
+       0.97
+      ],
+      [
+       "2026-08-11",
+       0.98
+      ],
+      [
+       "2026-08-12",
+       0.98
+      ],
+      [
+       "2026-08-13",
+       0.98
+      ],
+      [
+       "2026-08-14",
+       0.98
+      ],
+      [
+       "2026-08-17",
+       0.99
+      ],
+      [
+       "2026-08-18",
+       1.0
+      ],
+      [
+       "2026-08-19",
+       1.0
+      ],
+      [
+       "2026-08-20",
+       1.0
+      ],
+      [
+       "2026-08-21",
+       1.0
+      ],
+      [
+       "2026-08-24",
+       1.0
+      ],
+      [
+       "2026-08-25",
+       1.0
+      ],
+      [
+       "2026-08-26",
+       0.99
+      ],
+      [
+       "2026-08-27",
+       0.98
+      ],
+      [
+       "2026-08-28",
+       0.97
+      ],
+      [
+       "2026-08-31",
+       0.98
+      ],
+      [
+       "2026-09-01",
+       0.99
+      ],
+      [
+       "2026-09-02",
+       0.99
+      ],
+      [
+       "2026-09-03",
+       1.0
+      ],
+      [
+       "2026-09-04",
+       0.99
+      ],
+      [
+       "2026-09-07",
+       0.99
+      ],
+      [
+       "2026-09-08",
+       0.99
+      ],
+      [
+       "2026-09-09",
+       0.99
+      ],
+      [
+       "2026-09-10",
+       0.98
+      ],
+      [
+       "2026-09-11",
+       0.97
+      ],
+      [
+       "2026-09-14",
+       0.98
+      ],
+      [
+       "2026-09-15",
+       0.98
+      ],
+      [
+       "2026-09-16",
+       0.96
+      ],
+      [
+       "2026-09-17",
+       0.95
+      ],
+      [
+       "2026-09-18",
+       0.94
+      ],
+      [
+       "2026-09-21",
+       0.95
+      ],
+      [
+       "2026-09-22",
+       0.95
+      ],
+      [
+       "2026-09-23",
+       0.95
+      ],
+      [
+       "2026-09-24",
+       0.97
+      ],
+      [
+       "2026-09-25",
+       0.99
+      ],
+      [
+       "2026-09-28",
+       1.02
+      ],
+      [
+       "2026-09-29",
+       1.02
+      ],
+      [
+       "2026-09-30",
+       1.03
+      ],
+      [
+       "2026-10-01",
+       1.06
+      ],
+      [
+       "2026-10-02",
+       1.04
+      ],
+      [
+       "2026-10-05",
+       1.04
+      ],
+      [
+       "2026-10-06",
+       1.02
+      ],
+      [
+       "2026-10-07",
+       1.02
+      ],
+      [
+       "2026-10-08",
+       1.02
+      ],
+      [
+       "2026-10-09",
+       1.02
+      ],
+      [
+       "2026-10-12",
+       1.02
+      ],
+      [
+       "2026-10-13",
+       1.03
+      ],
+      [
+       "2026-10-14",
+       1.04
+      ],
+      [
+       "2026-10-15",
+       1.05
+      ],
+      [
+       "2026-10-16",
+       1.06
+      ],
+      [
+       "2026-10-19",
+       1.08
+      ],
+      [
+       "2026-10-20",
+       1.08
+      ],
+      [
+       "2026-10-21",
+       1.09
+      ],
+      [
+       "2026-10-22",
+       1.11
+      ],
+      [
+       "2026-10-23",
+       1.13
+      ],
+      [
+       "2026-10-26",
+       1.12
+      ],
+      [
+       "2026-10-27",
+       1.09
+      ],
+      [
+       "2026-10-28",
+       1.07
+      ],
+      [
+       "2026-10-29",
+       1.1
+      ],
+      [
+       "2026-10-30",
+       1.16
+      ],
+      [
+       "2026-11-02",
+       1.17
+      ],
+      [
+       "2026-11-03",
+       1.16
+      ],
+      [
+       "2026-11-04",
+       1.13
+      ],
+      [
+       "2026-11-05",
+       1.16
+      ],
+      [
+       "2026-11-06",
+       1.16
+      ],
+      [
+       "2026-11-09",
+       1.13
+      ],
+      [
+       "2026-11-10",
+       1.12
+      ],
+      [
+       "2026-11-11",
+       1.12
+      ],
+      [
+       "2026-11-12",
+       1.11
+      ],
+      [
+       "2026-11-13",
+       1.11
+      ],
+      [
+       "2026-11-16",
+       1.12
+      ],
+      [
+       "2026-11-17",
+       1.15
+      ],
+      [
+       "2026-11-18",
+       1.16
+      ],
+      [
+       "2026-11-19",
+       1.17
+      ],
+      [
+       "2026-11-20",
+       1.22
+      ],
+      [
+       "2026-11-23",
+       1.2
+      ],
+      [
+       "2026-11-24",
+       1.22
+      ],
+      [
+       "2026-11-25",
+       1.24
+      ],
+      [
+       "2026-11-26",
+       1.24
+      ],
+      [
+       "2026-11-27",
+       1.22
+      ],
+      [
+       "2026-11-30",
+       1.21
+      ],
+      [
+       "2026-12-01",
+       1.2
+      ],
+      [
+       "2026-12-02",
+       1.18
+      ],
+      [
+       "2026-12-03",
+       1.17
+      ],
+      [
+       "2026-12-04",
+       1.18
+      ],
+      [
+       "2026-12-07",
+       1.21
+      ],
+      [
+       "2026-12-08",
+       1.2
+      ],
+      [
+       "2026-12-09",
+       1.2
+      ],
+      [
+       "2026-12-10",
+       1.21
+      ],
+      [
+       "2026-12-11",
+       1.24
+      ],
+      [
+       "2026-12-14",
+       1.26
+      ],
+      [
+       "2026-12-15",
+       1.28
+      ],
+      [
+       "2026-12-16",
+       1.29
+      ],
+      [
+       "2026-12-17",
+       1.25
+      ],
+      [
+       "2026-12-18",
+       1.22
+      ],
+      [
+       "2026-12-21",
+       1.21
+      ],
+      [
+       "2026-12-22",
+       1.22
+      ],
+      [
+       "2026-12-23",
+       1.21
+      ]
+     ]
+    }
+   ],
+   "ref": {
+    "id": "hy",
+    "name": "整體 HY",
+    "desc": "大眾看的平均值（被 BB 權重拉低）",
+    "value": 3.55,
+    "date": "2026-12-23",
+    "base_week": 3.85,
+    "chg_bp": -30.0,
+    "chg_pct": -7.8,
+    "pct1y": 92,
+    "lo1y": 2.6,
+    "hi1y": 3.91,
+    "move": "tight",
+    "hot": true,
+    "spark": [
+     [
+      "2026-06-25",
+      2.78
+     ],
+     [
+      "2026-06-26",
+      2.83
+     ],
+     [
+      "2026-06-29",
+      2.8
+     ],
+     [
+      "2026-06-30",
+      2.75
+     ],
+     [
+      "2026-07-01",
+      2.74
+     ],
+     [
+      "2026-07-02",
+      2.75
+     ],
+     [
+      "2026-07-03",
+      2.74
+     ],
+     [
+      "2026-07-06",
+      2.72
+     ],
+     [
+      "2026-07-07",
+      2.67
+     ],
+     [
+      "2026-07-08",
+      2.7
+     ],
+     [
+      "2026-07-09",
+      2.7
+     ],
+     [
+      "2026-07-10",
+      2.69
+     ],
+     [
+      "2026-07-13",
+      2.69
+     ],
+     [
+      "2026-07-14",
+      2.72
+     ],
+     [
+      "2026-07-15",
+      2.71
+     ],
+     [
+      "2026-07-16",
+      2.71
+     ],
+     [
+      "2026-07-17",
+      2.73
+     ],
+     [
+      "2026-07-20",
+      2.69
+     ],
+     [
+      "2026-07-21",
+      2.69
+     ],
+     [
+      "2026-07-22",
+      2.68
+     ],
+     [
+      "2026-07-23",
+      2.77
+     ],
+     [
+      "2026-07-24",
+      2.79
+     ],
+     [
+      "2026-07-27",
+      2.81
+     ],
+     [
+      "2026-07-28",
+      2.84
+     ],
+     [
+      "2026-07-29",
+      2.87
+     ],
+     [
+      "2026-07-30",
+      2.84
+     ],
+     [
+      "2026-07-31",
+      2.85
+     ],
+     [
+      "2026-08-03",
+      2.78
+     ],
+     [
+      "2026-08-04",
+      2.73
+     ],
+     [
+      "2026-08-05",
+      2.75
+     ],
+     [
+      "2026-08-06",
+      2.71
+     ],
+     [
+      "2026-08-07",
+      2.7
+     ],
+     [
+      "2026-08-10",
+      2.7
+     ],
+     [
+      "2026-08-11",
+      2.72
+     ],
+     [
+      "2026-08-12",
+      2.71
+     ],
+     [
+      "2026-08-13",
+      2.71
+     ],
+     [
+      "2026-08-14",
+      2.67
+     ],
+     [
+      "2026-08-17",
+      2.7
+     ],
+     [
+      "2026-08-18",
+      2.75
+     ],
+     [
+      "2026-08-19",
+      2.73
+     ],
+     [
+      "2026-08-20",
+      2.75
+     ],
+     [
+      "2026-08-21",
+      2.7
+     ],
+     [
+      "2026-08-24",
+      2.69
+     ],
+     [
+      "2026-08-25",
+      2.7
+     ],
+     [
+      "2026-08-26",
+      2.67
+     ],
+     [
+      "2026-08-27",
+      2.63
+     ],
+     [
+      "2026-08-28",
+      2.6
+     ],
+     [
+      "2026-08-31",
+      2.63
+     ],
+     [
+      "2026-09-01",
+      2.65
+     ],
+     [
+      "2026-09-02",
+      2.66
+     ],
+     [
+      "2026-09-03",
+      2.65
+     ],
+     [
+      "2026-09-04",
+      2.68
+     ],
+     [
+      "2026-09-07",
+      2.68
+     ],
+     [
+      "2026-09-08",
+      2.67
+     ],
+     [
+      "2026-09-09",
+      2.71
+     ],
+     [
+      "2026-09-10",
+      2.7
+     ],
+     [
+      "2026-09-11",
+      2.65
+     ],
+     [
+      "2026-09-14",
+      2.71
+     ],
+     [
+      "2026-09-15",
+      2.76
+     ],
+     [
+      "2026-09-16",
+      2.7
+     ],
+     [
+      "2026-09-17",
+      2.7
+     ],
+     [
+      "2026-09-18",
+      2.68
+     ],
+     [
+      "2026-09-21",
+      2.66
+     ],
+     [
+      "2026-09-22",
+      2.68
+     ],
+     [
+      "2026-09-23",
+      2.73
+     ],
+     [
+      "2026-09-24",
+      2.8
+     ],
+     [
+      "2026-09-25",
+      2.93
+     ],
+     [
+      "2026-09-28",
+      3.02
+     ],
+     [
+      "2026-09-29",
+      3.08
+     ],
+     [
+      "2026-09-30",
+      3.12
+     ],
+     [
+      "2026-10-01",
+      3.24
+     ],
+     [
+      "2026-10-02",
+      3.1
+     ],
+     [
+      "2026-10-05",
+      3.12
+     ],
+     [
+      "2026-10-06",
+      3.03
+     ],
+     [
+      "2026-10-07",
+      3.09
+     ],
+     [
+      "2026-10-08",
+      3.15
+     ],
+     [
+      "2026-10-09",
+      3.11
+     ],
+     [
+      "2026-10-12",
+      3.11
+     ],
+     [
+      "2026-10-13",
+      3.16
+     ],
+     [
+      "2026-10-14",
+      3.25
+     ],
+     [
+      "2026-10-15",
+      3.23
+     ],
+     [
+      "2026-10-16",
+      3.31
+     ],
+     [
+      "2026-10-19",
+      3.29
+     ],
+     [
+      "2026-10-20",
+      3.33
+     ],
+     [
+      "2026-10-21",
+      3.27
+     ],
+     [
+      "2026-10-22",
+      3.4
+     ],
+     [
+      "2026-10-23",
+      3.38
+     ],
+     [
+      "2026-10-26",
+      3.3
+     ],
+     [
+      "2026-10-27",
+      3.18
+     ],
+     [
+      "2026-10-28",
+      3.14
+     ],
+     [
+      "2026-10-29",
+      3.26
+     ],
+     [
+      "2026-10-30",
+      3.44
+     ],
+     [
+      "2026-11-02",
+      3.43
+     ],
+     [
+      "2026-11-03",
+      3.4
+     ],
+     [
+      "2026-11-04",
+      3.32
+     ],
+     [
+      "2026-11-05",
+      3.48
+     ],
+     [
+      "2026-11-06",
+      3.42
+     ],
+     [
+      "2026-11-09",
+      3.34
+     ],
+     [
+      "2026-11-10",
+      3.3
+     ],
+     [
+      "2026-11-11",
+      3.3
+     ],
+     [
+      "2026-11-12",
+      3.2
+     ],
+     [
+      "2026-11-13",
+      3.23
+     ],
+     [
+      "2026-11-16",
+      3.34
+     ],
+     [
+      "2026-11-17",
+      3.43
+     ],
+     [
+      "2026-11-18",
+      3.47
+     ],
+     [
+      "2026-11-19",
+      3.52
+     ],
+     [
+      "2026-11-20",
+      3.76
+     ],
+     [
+      "2026-11-23",
+      3.63
+     ],
+     [
+      "2026-11-24",
+      3.72
+     ],
+     [
+      "2026-11-25",
+      3.77
+     ],
+     [
+      "2026-11-26",
+      3.77
+     ],
+     [
+      "2026-11-27",
+      3.68
+     ],
+     [
+      "2026-11-30",
+      3.6
+     ],
+     [
+      "2026-12-01",
+      3.51
+     ],
+     [
+      "2026-12-02",
+      3.48
+     ],
+     [
+      "2026-12-03",
+      3.48
+     ],
+     [
+      "2026-12-04",
+      3.55
+     ],
+     [
+      "2026-12-07",
+      3.63
+     ],
+     [
+      "2026-12-08",
+      3.6
+     ],
+     [
+      "2026-12-09",
+      3.65
+     ],
+     [
+      "2026-12-10",
+      3.76
+     ],
+     [
+      "2026-12-11",
+      3.8
+     ],
+     [
+      "2026-12-14",
+      3.85
+     ],
+     [
+      "2026-12-15",
+      3.91
+     ],
+     [
+      "2026-12-16",
+      3.89
+     ],
+     [
+      "2026-12-17",
+      3.71
+     ],
+     [
+      "2026-12-18",
+      3.65
+     ],
+     [
+      "2026-12-21",
+      3.57
+     ],
+     [
+      "2026-12-22",
+      3.58
+     ],
+     [
+      "2026-12-23",
+      3.55
+     ]
+    ]
+   },
+   "gaps": [
+    {
+     "id": "ccc_b",
+     "name": "CCC 以下 − 單 B",
+     "value": 9.36,
+     "chg_bp": -10.0,
+     "pct1y": 79
+    },
+    {
+     "id": "b_bb",
+     "name": "單 B − BB",
+     "value": 1.88,
+     "chg_bp": -4.0,
+     "pct1y": 96
+    },
+    {
+     "id": "bb_bbb",
+     "name": "BB − BBB",
+     "value": 0.87,
+     "chg_bp": -23.0,
+     "pct1y": 78
+    }
+   ],
+   "heat": {
+    "ccc": [
+     [
+      "2026-10-01",
+      100
+     ],
+     [
+      "2026-10-02",
+      99
+     ],
+     [
+      "2026-10-05",
+      99
+     ],
+     [
+      "2026-10-06",
+      99
+     ],
+     [
+      "2026-10-07",
+      100
+     ],
+     [
+      "2026-10-08",
+      100
+     ],
+     [
+      "2026-10-09",
+      100
+     ],
+     [
+      "2026-10-12",
+      100
+     ],
+     [
+      "2026-10-13",
+      100
+     ],
+     [
+      "2026-10-14",
+      100
+     ],
+     [
+      "2026-10-15",
+      99
+     ],
+     [
+      "2026-10-16",
+      100
+     ],
+     [
+      "2026-10-19",
+      100
+     ],
+     [
+      "2026-10-20",
+      100
+     ],
+     [
+      "2026-10-21",
+      99
+     ],
+     [
+      "2026-10-22",
+      100
+     ],
+     [
+      "2026-10-23",
+      100
+     ],
+     [
+      "2026-10-26",
+      99
+     ],
+     [
+      "2026-10-27",
+      98
+     ],
+     [
+      "2026-10-28",
+      97
+     ],
+     [
+      "2026-10-29",
+      98
+     ],
+     [
+      "2026-10-30",
+      98
+     ],
+     [
+      "2026-11-02",
+      97
+     ],
+     [
+      "2026-11-03",
+      97
+     ],
+     [
+      "2026-11-04",
+      95
+     ],
+     [
+      "2026-11-05",
+      97
+     ],
+     [
+      "2026-11-06",
+      96
+     ],
+     [
+      "2026-11-09",
+      95
+     ],
+     [
+      "2026-11-10",
+      99
+     ],
+     [
+      "2026-11-11",
+      98
+     ],
+     [
+      "2026-11-12",
+      95
+     ],
+     [
+      "2026-11-13",
+      95
+     ],
+     [
+      "2026-11-16",
+      93
+     ],
+     [
+      "2026-11-17",
+      98
+     ],
+     [
+      "2026-11-18",
+      99
+     ],
+     [
+      "2026-11-19",
+      100
+     ],
+     [
+      "2026-11-20",
+      100
+     ],
+     [
+      "2026-11-23",
+      99
+     ],
+     [
+      "2026-11-24",
+      100
+     ],
+     [
+      "2026-11-25",
+      100
+     ],
+     [
+      "2026-11-26",
+      100
+     ],
+     [
+      "2026-11-27",
+      99
+     ],
+     [
+      "2026-11-30",
+      97
+     ],
+     [
+      "2026-12-01",
+      96
+     ],
+     [
+      "2026-12-02",
+      95
+     ],
+     [
+      "2026-12-03",
+      95
+     ],
+     [
+      "2026-12-04",
+      97
+     ],
+     [
+      "2026-12-07",
+      97
+     ],
+     [
+      "2026-12-08",
+      96
+     ],
+     [
+      "2026-12-09",
+      97
+     ],
+     [
+      "2026-12-10",
+      97
+     ],
+     [
+      "2026-12-11",
+      97
+     ],
+     [
+      "2026-12-14",
+      97
+     ],
+     [
+      "2026-12-15",
+      96
+     ],
+     [
+      "2026-12-16",
+      96
+     ],
+     [
+      "2026-12-17",
+      93
+     ],
+     [
+      "2026-12-18",
+      91
+     ],
+     [
+      "2026-12-21",
+      90
+     ],
+     [
+      "2026-12-22",
+      89
+     ],
+     [
+      "2026-12-23",
+      89
+     ]
+    ],
+    "b": [
+     [
+      "2026-10-01",
+      86
+     ],
+     [
+      "2026-10-02",
+      73
+     ],
+     [
+      "2026-10-05",
+      74
+     ],
+     [
+      "2026-10-06",
+      51
+     ],
+     [
+      "2026-10-07",
+      65
+     ],
+     [
+      "2026-10-08",
+      75
+     ],
+     [
+      "2026-10-09",
+      68
+     ],
+     [
+      "2026-10-12",
+      68
+     ],
+     [
+      "2026-10-13",
+      78
+     ],
+     [
+      "2026-10-14",
+      86
+     ],
+     [
+      "2026-10-15",
+      84
+     ],
+     [
+      "2026-10-16",
+      88
+     ],
+     [
+      "2026-10-19",
+      89
+     ],
+     [
+      "2026-10-20",
+      90
+     ],
+     [
+      "2026-10-21",
+      86
+     ],
+     [
+      "2026-10-22",
+      93
+     ],
+     [
+      "2026-10-23",
+      91
+     ],
+     [
+      "2026-10-26",
+      87
+     ],
+     [
+      "2026-10-27",
+      79
+     ],
+     [
+      "2026-10-28",
+      76
+     ],
+     [
+      "2026-10-29",
+      85
+     ],
+     [
+      "2026-10-30",
+      98
+     ],
+     [
+      "2026-11-02",
+      99
+     ],
+     [
+      "2026-11-03",
+      99
+     ],
+     [
+      "2026-11-04",
+      95
+     ],
+     [
+      "2026-11-05",
+      99
+     ],
+     [
+      "2026-11-06",
+      97
+     ],
+     [
+      "2026-11-09",
+      93
+     ],
+     [
+      "2026-11-10",
+      91
+     ],
+     [
+      "2026-11-11",
+      91
+     ],
+     [
+      "2026-11-12",
+      87
+     ],
+     [
+      "2026-11-13",
+      88
+     ],
+     [
+      "2026-11-16",
+      95
+     ],
+     [
+      "2026-11-17",
+      99
+     ],
+     [
+      "2026-11-18",
+      99
+     ],
+     [
+      "2026-11-19",
+      100
+     ],
+     [
+      "2026-11-20",
+      100
+     ],
+     [
+      "2026-11-23",
+      99
+     ],
+     [
+      "2026-11-24",
+      99
+     ],
+     [
+      "2026-11-25",
+      100
+     ],
+     [
+      "2026-11-26",
+      100
+     ],
+     [
+      "2026-11-27",
+      98
+     ],
+     [
+      "2026-11-30",
+      98
+     ],
+     [
+      "2026-12-01",
+      97
+     ],
+     [
+      "2026-12-02",
+      97
+     ],
+     [
+      "2026-12-03",
+      96
+     ],
+     [
+      "2026-12-04",
+      97
+     ],
+     [
+      "2026-12-07",
+      98
+     ],
+     [
+      "2026-12-08",
+      97
+     ],
+     [
+      "2026-12-09",
+      98
+     ],
+     [
+      "2026-12-10",
+      100
+     ],
+     [
+      "2026-12-11",
+      100
+     ],
+     [
+      "2026-12-14",
+      100
+     ],
+     [
+      "2026-12-15",
+      100
+     ],
+     [
+      "2026-12-16",
+      100
+     ],
+     [
+      "2026-12-17",
+      98
+     ],
+     [
+      "2026-12-18",
+      97
+     ],
+     [
+      "2026-12-21",
+      94
+     ],
+     [
+      "2026-12-22",
+      94
+     ],
+     [
+      "2026-12-23",
+      93
+     ]
+    ],
+    "bb": [
+     [
+      "2026-10-01",
+      98
+     ],
+     [
+      "2026-10-02",
+      88
+     ],
+     [
+      "2026-10-05",
+      89
+     ],
+     [
+      "2026-10-06",
+      81
+     ],
+     [
+      "2026-10-07",
+      85
+     ],
+     [
+      "2026-10-08",
+      90
+     ],
+     [
+      "2026-10-09",
+      84
+     ],
+     [
+      "2026-10-12",
+      83
+     ],
+     [
+      "2026-10-13",
+      87
+     ],
+     [
+      "2026-10-14",
+      96
+     ],
+     [
+      "2026-10-15",
+      94
+     ],
+     [
+      "2026-10-16",
+      97
+     ],
+     [
+      "2026-10-19",
+      96
+     ],
+     [
+      "2026-10-20",
+      96
+     ],
+     [
+      "2026-10-21",
+      94
+     ],
+     [
+      "2026-10-22",
+      99
+     ],
+     [
+      "2026-10-23",
+      98
+     ],
+     [
+      "2026-10-26",
+      93
+     ],
+     [
+      "2026-10-27",
+      80
+     ],
+     [
+      "2026-10-28",
+      77
+     ],
+     [
+      "2026-10-29",
+      87
+     ],
+     [
+      "2026-10-30",
+      99
+     ],
+     [
+      "2026-11-02",
+      97
+     ],
+     [
+      "2026-11-03",
+      95
+     ],
+     [
+      "2026-11-04",
+      92
+     ],
+     [
+      "2026-11-05",
+      99
+     ],
+     [
+      "2026-11-06",
+      98
+     ],
+     [
+      "2026-11-09",
+      92
+     ],
+     [
+      "2026-11-10",
+      85
+     ],
+     [
+      "2026-11-11",
+      84
+     ],
+     [
+      "2026-11-12",
+      76
+     ],
+     [
+      "2026-11-13",
+      78
+     ],
+     [
+      "2026-11-16",
+      87
+     ],
+     [
+      "2026-11-17",
+      95
+     ],
+     [
+      "2026-11-18",
+      95
+     ],
+     [
+      "2026-11-19",
+      98
+     ],
+     [
+      "2026-11-20",
+      100
+     ],
+     [
+      "2026-11-23",
+      99
+     ],
+     [
+      "2026-11-24",
+      99
+     ],
+     [
+      "2026-11-25",
+      99
+     ],
+     [
+      "2026-11-26",
+      99
+     ],
+     [
+      "2026-11-27",
+      98
+     ],
+     [
+      "2026-11-30",
+      96
+     ],
+     [
+      "2026-12-01",
+      93
+     ],
+     [
+      "2026-12-02",
+      91
+     ],
+     [
+      "2026-12-03",
+      91
+     ],
+     [
+      "2026-12-04",
+      95
+     ],
+     [
+      "2026-12-07",
+      97
+     ],
+     [
+      "2026-12-08",
+      96
+     ],
+     [
+      "2026-12-09",
+      96
+     ],
+     [
+      "2026-12-10",
+      99
+     ],
+     [
+      "2026-12-11",
+      100
+     ],
+     [
+      "2026-12-14",
+      100
+     ],
+     [
+      "2026-12-15",
+      100
+     ],
+     [
+      "2026-12-16",
+      99
+     ],
+     [
+      "2026-12-17",
+      96
+     ],
+     [
+      "2026-12-18",
+      94
+     ],
+     [
+      "2026-12-21",
+      91
+     ],
+     [
+      "2026-12-22",
+      92
+     ],
+     [
+      "2026-12-23",
+      89
+     ]
+    ],
+    "bbb": [
+     [
+      "2026-10-01",
+      87
+     ],
+     [
+      "2026-10-02",
+      80
+     ],
+     [
+      "2026-10-05",
+      80
+     ],
+     [
+      "2026-10-06",
+      72
+     ],
+     [
+      "2026-10-07",
+      72
+     ],
+     [
+      "2026-10-08",
+      72
+     ],
+     [
+      "2026-10-09",
+      71
+     ],
+     [
+      "2026-10-12",
+      71
+     ],
+     [
+      "2026-10-13",
+      76
+     ],
+     [
+      "2026-10-14",
+      80
+     ],
+     [
+      "2026-10-15",
+      83
+     ],
+     [
+      "2026-10-16",
+      87
+     ],
+     [
+      "2026-10-19",
+      91
+     ],
+     [
+      "2026-10-20",
+      91
+     ],
+     [
+      "2026-10-21",
+      93
+     ],
+     [
+      "2026-10-22",
+      96
+     ],
+     [
+      "2026-10-23",
+      97
+     ],
+     [
+      "2026-10-26",
+      96
+     ],
+     [
+      "2026-10-27",
+      92
+     ],
+     [
+      "2026-10-28",
+      87
+     ],
+     [
+      "2026-10-29",
+      94
+     ],
+     [
+      "2026-10-30",
+      99
+     ],
+     [
+      "2026-11-02",
+      100
+     ],
+     [
+      "2026-11-03",
+      99
+     ],
+     [
+      "2026-11-04",
+      96
+     ],
+     [
+      "2026-11-05",
+      99
+     ],
+     [
+      "2026-11-06",
+      98
+     ],
+     [
+      "2026-11-09",
+      95
+     ],
+     [
+      "2026-11-10",
+      93
+     ],
+     [
+      "2026-11-11",
+      93
+     ],
+     [
+      "2026-11-12",
+      91
+     ],
+     [
+      "2026-11-13",
+      91
+     ],
+     [
+      "2026-11-16",
+      93
+     ],
+     [
+      "2026-11-17",
+      97
+     ],
+     [
+      "2026-11-18",
+      98
+     ],
+     [
+      "2026-11-19",
+      100
+     ],
+     [
+      "2026-11-20",
+      100
+     ],
+     [
+      "2026-11-23",
+      99
+     ],
+     [
+      "2026-11-24",
+      100
+     ],
+     [
+      "2026-11-25",
+      100
+     ],
+     [
+      "2026-11-26",
+      100
+     ],
+     [
+      "2026-11-27",
+      99
+     ],
+     [
+      "2026-11-30",
+      98
+     ],
+     [
+      "2026-12-01",
+      97
+     ],
+     [
+      "2026-12-02",
+      97
+     ],
+     [
+      "2026-12-03",
+      96
+     ],
+     [
+      "2026-12-04",
+      96
+     ],
+     [
+      "2026-12-07",
+      98
+     ],
+     [
+      "2026-12-08",
+      97
+     ],
+     [
+      "2026-12-09",
+      96
+     ],
+     [
+      "2026-12-10",
+      97
+     ],
+     [
+      "2026-12-11",
+      99
+     ],
+     [
+      "2026-12-14",
+      100
+     ],
+     [
+      "2026-12-15",
+      100
+     ],
+     [
+      "2026-12-16",
+      100
+     ],
+     [
+      "2026-12-17",
+      99
+     ],
+     [
+      "2026-12-18",
+      96
+     ],
+     [
+      "2026-12-21",
+      95
+     ],
+     [
+      "2026-12-22",
+      96
+     ],
+     [
+      "2026-12-23",
+      94
+     ]
+    ]
+   },
+   "rules": {
+    "move_pct": 5.0,
+    "move_bp_min": 5.0,
+    "hot_pct": 80,
+    "year_n": 252,
+    "heat_n": 60
+   }
+  },
+  "rates": [
+   {
+    "name": "美國 3 個月期公債",
+    "group": "利率結構",
+    "value": 4.46,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 6.0,
+    "chg_unit": "bp",
+    "pct": 100.0,
+    "lo": 3.62,
+    "hi": 4.46,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "美國 6 個月期公債",
+    "group": "利率結構",
+    "value": 4.66,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 6.0,
+    "chg_unit": "bp",
+    "pct": 100.0,
+    "lo": 3.56,
+    "hi": 4.66,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "美國 2 年期公債",
+    "group": "利率結構",
+    "value": 4.85,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 4.0,
+    "chg_unit": "bp",
+    "pct": 96.0,
+    "lo": 3.38,
+    "hi": 4.92,
+    "signal": "警告",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "美國 10 年期公債",
+    "group": "利率結構",
+    "value": 5.04,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 5.0,
+    "chg_unit": "bp",
+    "pct": 88.0,
+    "lo": 3.97,
+    "hi": 5.31,
+    "signal": "注意",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "美國 30 年期公債",
+    "group": "利率結構",
+    "value": 5.43,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 5.0,
+    "chg_unit": "bp",
+    "pct": 93.0,
+    "lo": 4.64,
+    "hi": 5.67,
+    "signal": "注意",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "10 年－3 個月利差",
+    "group": "利率結構",
+    "value": 0.58,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": -1.0,
+    "chg_unit": "bp",
+    "pct": 30.0,
+    "lo": 0.3,
+    "hi": 1.09,
+    "signal": "正常",
+    "note": "☆ 低於 0 為倒掛"
+   },
+   {
+    "name": "10 年－2 年利差",
+    "group": "利率結構",
+    "value": 0.19,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 1.0,
+    "chg_unit": "bp",
+    "pct": 6.0,
+    "lo": 0.14,
+    "hi": 0.74,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "實質利率 10 年 TIPS",
+    "group": "利率結構",
+    "value": 2.87,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 1.0,
+    "chg_unit": "bp",
+    "pct": 92.0,
+    "lo": 1.72,
+    "hi": 2.95,
+    "signal": "注意",
+    "note": "☆ 超過 2% 壓抑成長股"
+   },
+   {
+    "name": "預期通膨 10 年 BEI（計算）",
+    "group": "利率結構",
+    "value": 2.17,
+    "unit": "%",
+    "date": "2026-12-24",
+    "chg_wk": 4.0,
+    "chg_unit": "bp",
+    "pct": 9.0,
+    "lo": 2.07,
+    "hi": 2.5,
+    "signal": "正常",
+    "note": "☆ 2–2.5% 正常；＝名目 10 年－實質 10 年"
+   },
+   {
+    "name": "SOFR－IORB（bp）",
+    "group": "資金市場",
+    "value": 4.0,
+    "unit": "bp",
+    "date": "2026-12-23",
+    "chg_wk": 1.0,
+    "chg_unit": "abs",
+    "pct": 91.0,
+    "lo": -15.0,
+    "hi": 22.0,
+    "signal": "注意",
+    "note": "★ 一年分布＋☆ 5bp 以上▲，取較保守者；IORB＝目標上限 −0.10（計算）"
+   },
+   {
+    "name": "國內 ON RRP 每日（十億美元）",
+    "group": "資金市場",
+    "value": 0.8,
+    "unit": "B",
+    "date": "2026-12-24",
+    "chg_wk": -18.7,
+    "chg_unit": "abs",
+    "pct": 52.0,
+    "lo": 0.0,
+    "hi": 106.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "常備回購每日（十億美元）",
+    "group": "資金市場",
+    "value": 0.0,
+    "unit": "B",
+    "date": "2026-12-24",
+    "chg_wk": -0.0,
+    "chg_unit": "abs",
+    "pct": 37.0,
+    "lo": 0.0,
+    "hi": 41.67,
+    "signal": "正常",
+    "note": "☆ 達 10 億美元▲"
+   },
+   {
+    "name": "NFCI 芝加哥聯準銀行",
+    "group": "金融情勢",
+    "value": -0.518,
+    "unit": "",
+    "date": "2026-04-24",
+    "chg_wk": -0.02,
+    "chg_unit": "abs",
+    "pct": 51.0,
+    "lo": -0.566,
+    "hi": -0.396,
+    "signal": "方向",
+    "note": "★ 一年分布；☆ −0.5～0 屬寬鬆、正值偏緊；⚠ 資料停在 2026-04-24，來源未更新，暫不判定"
+   },
+   {
+    "name": "高收益債利差",
+    "group": "FRED（選用）",
+    "value": 3.55,
+    "unit": "%",
+    "date": "2026-12-23",
+    "chg_wk": -34.0,
+    "chg_unit": "bp",
+    "pct": 93.0,
+    "lo": 2.6,
+    "hi": 3.91,
+    "signal": "警告",
+    "note": "★＋☆ 2.9–3.5% 注意區"
+   },
+   {
+    "name": "投資等級債利差",
+    "group": "FRED（選用）",
+    "value": 0.96,
+    "unit": "%",
+    "date": "2026-12-23",
+    "chg_wk": -7.0,
+    "chg_unit": "bp",
+    "pct": 95.0,
+    "lo": 0.73,
+    "hi": 1.03,
+    "signal": "警告",
+    "note": "★ 一年分布"
+   },
+   {
+    "name": "STLFSI4 聖路易聯準銀行",
+    "group": "FRED（選用）",
+    "value": -0.236,
+    "unit": "",
+    "date": "2026-12-18",
+    "chg_wk": -0.012,
+    "chg_unit": "abs",
+    "pct": 91.0,
+    "lo": -0.947,
+    "hi": -0.069,
+    "signal": "正常",
+    "note": "☆ 低於 0 無壓力"
+   },
+   {
+    "name": "聯準會遞延資產（十億美元）",
+    "group": "FRED（選用）",
+    "value": -230.0,
+    "unit": "B",
+    "date": "2026-12-16",
+    "chg_wk": -0.4,
+    "chg_unit": "abs",
+    "pct": 96.0,
+    "lo": -245.9,
+    "hi": -229.6,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "M2 貨幣供給（十億美元）",
+    "group": "FRED（選用）",
+    "value": 23645.0,
+    "unit": "B",
+    "date": "2026-11-30",
+    "chg_wk": -11.0,
+    "chg_unit": "abs",
+    "pct": 98.0,
+    "lo": 22308.0,
+    "hi": 23656.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "工商業貸款 C&I（十億美元）",
+    "group": "FRED（選用）",
+    "value": 3019.0,
+    "unit": "B",
+    "date": "2026-11-01",
+    "chg_wk": 18.0,
+    "chg_unit": "abs",
+    "pct": 100.0,
+    "lo": 2708.0,
+    "hi": 3019.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "初領失業救濟金（人）",
+    "group": "FRED（選用）",
+    "value": 181000.0,
+    "unit": "",
+    "date": "2026-12-19",
+    "chg_wk": 0.0,
+    "chg_unit": "abs",
+    "pct": 6.0,
+    "lo": 181000.0,
+    "hi": 230000.0,
+    "signal": "方向",
+    "note": "○ 只記方向"
+   },
+   {
+    "name": "CCC 以下 利差（BAMLH0A3HYC）",
+    "group": "信用分層",
+    "value": 13.32,
+    "unit": "%",
+    "date": "2026-12-23",
+    "chg_wk": -38.0,
+    "chg_unit": "bp",
+    "pct": 89.0,
+    "lo": 8.38,
+    "hi": 14.17,
+    "signal": "注意",
+    "note": "★ 一年分布；最底層：最先出事、大眾最少看"
+   },
+   {
+    "name": "單 B 利差（BAMLH0A2HYB）",
+    "group": "信用分層",
+    "value": 3.96,
+    "unit": "%",
+    "date": "2026-12-23",
+    "chg_wk": -41.0,
+    "chg_unit": "bp",
+    "pct": 94.0,
+    "lo": 2.7,
+    "hi": 4.37,
+    "signal": "注意",
+    "note": "★ 一年分布；中層：舉債擴張型企業（AI 資料中心新債多在這一帶）"
+   },
+   {
+    "name": "BB 利差（BAMLH0A1HYBB）",
+    "group": "信用分層",
+    "value": 2.08,
+    "unit": "%",
+    "date": "2026-12-23",
+    "chg_wk": -31.0,
+    "chg_unit": "bp",
+    "pct": 90.0,
+    "lo": 1.5,
+    "hi": 2.41,
+    "signal": "注意",
+    "note": "★ 一年分布；垃圾債頂層：整體 HY 的大部分權重"
+   },
+   {
+    "name": "BBB 利差（BAMLC0A4CBBB）",
+    "group": "信用分層",
+    "value": 1.21,
+    "unit": "%",
+    "date": "2026-12-23",
+    "chg_wk": -8.0,
+    "chg_unit": "bp",
+    "pct": 95.0,
+    "lo": 0.92,
+    "hi": 1.29,
+    "signal": "警告",
+    "note": "★ 一年分布；投資等級底層：降評就變墮落天使"
+   }
+  ],
+  "sync": {
+   "date": "2026-12-24",
+   "n": 0,
+   "total": 4,
+   "light": "none",
+   "light_name": "未同步",
+   "streak_ge2": 0,
+   "domains": [
+    {
+     "id": "rates",
+     "name": "國債",
+     "desc": "利率與期限溢價",
+     "on": false,
+     "why": [],
+     "since": null,
+     "asof": "2026-12-22",
+     "missing": []
+    },
+    {
+     "id": "credit",
+     "name": "信用",
+     "desc": "企業融資成本",
+     "on": false,
+     "why": [],
+     "since": null,
+     "asof": "2026-12-23",
+     "missing": []
+    },
+    {
+     "id": "funding",
+     "name": "短期資金",
+     "desc": "銀行間資金水管",
+     "on": false,
+     "why": [],
+     "since": null,
+     "asof": "2026-12-23",
+     "missing": []
+    },
+    {
+     "id": "usd",
+     "name": "美元",
+     "desc": "全球美元與套利平倉",
+     "on": false,
+     "why": [],
+     "since": null,
+     "asof": "2026-12-24",
+     "missing": []
+    }
+   ],
+   "contagion": "",
+   "timeline": {
+    "dates": [
+     "2026-09-29",
+     "2026-09-30",
+     "2026-10-01",
+     "2026-10-02",
+     "2026-10-05",
+     "2026-10-06",
+     "2026-10-07",
+     "2026-10-08",
+     "2026-10-09",
+     "2026-10-13",
+     "2026-10-14",
+     "2026-10-15",
+     "2026-10-16",
+     "2026-10-19",
+     "2026-10-20",
+     "2026-10-21",
+     "2026-10-22",
+     "2026-10-23",
+     "2026-10-26",
+     "2026-10-27",
+     "2026-10-28",
+     "2026-10-29",
+     "2026-10-30",
+     "2026-11-02",
+     "2026-11-03",
+     "2026-11-04",
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "segs": {
+     "rates": [
+      [
+       "2026-09-29",
+       "2026-10-09"
+      ],
+      [
+       "2026-10-22",
+       "2026-10-26"
+      ],
+      [
+       "2026-11-12",
+       "2026-11-25"
+      ],
+      [
+       "2026-12-07",
+       "2026-12-10"
+      ]
+     ],
+     "credit": [
+      [
+       "2026-09-29",
+       "2026-10-06"
+      ],
+      [
+       "2026-10-14",
+       "2026-10-26"
+      ],
+      [
+       "2026-10-30",
+       "2026-11-09"
+      ],
+      [
+       "2026-11-18",
+       "2026-11-27"
+      ],
+      [
+       "2026-12-10",
+       "2026-12-16"
+      ]
+     ],
+     "funding": [
+      [
+       "2026-10-27",
+       "2026-10-27"
+      ],
+      [
+       "2026-11-03",
+       "2026-11-03"
+      ],
+      [
+       "2026-11-25",
+       "2026-11-27"
+      ]
+     ],
+     "usd": [
+      [
+       "2026-11-18",
+       "2026-11-23"
+      ]
+     ]
+    },
+    "n": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     2,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sentiment": {
+    "vix": 14.82,
+    "fg": 54.3,
+    "panic": false,
+    "greed": false
+   },
+   "quadrant": {
+    "key": "normal",
+    "name": "正常",
+    "text": "系統與情緒都沒有明顯壓力"
+   },
+   "turn": {
+    "on": false,
+    "checks": [
+     {
+      "id": "1",
+      "on": true,
+      "text": "同步度近 60 日曾 ≥ 3/4（最高 3/4），之後連續 5 日 ≤ 1/4（目前連續 10 日）"
+     },
+     {
+      "id": "2",
+      "on": false,
+      "text": "信用由上往下收斂：CCC 收斂中，B／BB／BBB 都沒有在擴大"
+     },
+     {
+      "id": "3",
+      "on": false,
+      "text": "MMF 連續 2 週流出、以機構型為主（近 2 週總額 +15.2、-23.2 B（機構 -23.4 B））"
+     }
+    ]
+   },
+   "rules": {
+    "n_days": 60,
+    "carry_days": 2,
+    "rate_win": 10,
+    "rate_up_bp": 15,
+    "move_hot_pct": 80,
+    "move_win": 10,
+    "credit_pct": 5.0,
+    "credit_bp": 5.0,
+    "sofr_iorb": 0.05,
+    "sofr99_iorb": 0.15,
+    "srf_b": 5.0,
+    "fx_win": 10,
+    "dxy_up_pct": 2.0,
+    "jpy_up_pct": 3.0,
+    "yellow_n": 2,
+    "yellow_days": 3,
+    "red_n": 3,
+    "red_days_at_yellow_n": 5,
+    "vix_panic": 25,
+    "fg_panic": 25,
+    "fg_greed": 75,
+    "turn_peak_n": 3,
+    "turn_low_n": 1,
+    "turn_days": 5,
+    "turn_lookback": 60,
+    "mmf_weeks": 2
+   },
+   "week": {
+    "dates": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "rows": [
+     {
+      "id": "rates",
+      "name": "國債",
+      "cells": [
+       false,
+       false,
+       false,
+       false
+      ],
+      "days_on": 0
+     },
+     {
+      "id": "credit",
+      "name": "信用",
+      "cells": [
+       false,
+       false,
+       false,
+       false
+      ],
+      "days_on": 0
+     },
+     {
+      "id": "funding",
+      "name": "短期資金",
+      "cells": [
+       false,
+       false,
+       false,
+       false
+      ],
+      "days_on": 0
+     },
+     {
+      "id": "usd",
+      "name": "美元",
+      "cells": [
+       false,
+       false,
+       false,
+       false
+      ],
+      "days_on": 0
+     }
+    ],
+    "n": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "peak": 0,
+    "peak_date": "2026-12-21"
+   },
+   "source_updated": "2026-12-25 02:59 UTC"
+  },
+  "market": {
+   "credit": [
+    {
+     "name": "HYG/SHY",
+     "group": "信用",
+     "value": 0.9413,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.0061,
+     "chg_unit": "abs",
+     "pct": 16.0,
+     "lo": 0.9313,
+     "hi": 0.9646,
+     "signal": "注意",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "垃圾債 JNK",
+     "group": "信用",
+     "value": 91.46,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.75,
+     "chg_unit": "abs",
+     "pct": 44.0,
+     "lo": 89.42,
+     "hi": 93.4,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "區域銀行 KRE",
+     "group": "信用",
+     "value": 61.54,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.68,
+     "chg_unit": "abs",
+     "pct": 4.0,
+     "lo": 59.78,
+     "hi": 76.89,
+     "signal": "警告",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "長天期公債 TLT",
+     "group": "信用",
+     "value": 79.67,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.58,
+     "chg_unit": "abs",
+     "pct": 14.0,
+     "lo": 76.17,
+     "hi": 87.02,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ],
+   "internal": [
+    {
+     "name": "IWM/QQQ 小型對大型",
+     "group": "市場內部",
+     "value": 0.3937,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.0039,
+     "chg_unit": "abs",
+     "pct": 17.0,
+     "lo": 0.3656,
+     "hi": 0.436,
+     "signal": "注意",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "RSP/SPY 市場廣度",
+     "group": "市場內部",
+     "value": 0.2943,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.0011,
+     "chg_unit": "abs",
+     "pct": 83.0,
+     "lo": 0.2708,
+     "hi": 0.3018,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "QQQ/SPY",
+     "group": "市場內部",
+     "value": 0.9198,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.0097,
+     "chg_unit": "abs",
+     "pct": 46.0,
+     "lo": 0.8834,
+     "hi": 0.9943,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "XLY/XLP 非必需對必需",
+     "group": "市場內部",
+     "value": 1.337,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.0163,
+     "chg_unit": "abs",
+     "pct": 24.0,
+     "lo": 1.2529,
+     "hi": 1.6108,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "半導體 SOXX",
+     "group": "市場內部",
+     "value": 141.76,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -7.02,
+     "chg_unit": "abs",
+     "pct": 41.0,
+     "lo": 100.06,
+     "hi": 217.86,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "住宅建築 XHB",
+     "group": "市場內部",
+     "value": 95.82,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.01,
+     "chg_unit": "abs",
+     "pct": 10.0,
+     "lo": 92.65,
+     "hi": 120.0,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "運輸 IYT",
+     "group": "市場內部",
+     "value": 80.62,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 3.06,
+     "chg_unit": "abs",
+     "pct": 49.0,
+     "lo": 71.72,
+     "hi": 89.59,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ],
+   "sentiment": [
+    {
+     "name": "VIX",
+     "group": "情緒與波動度",
+     "value": 14.82,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -5.56,
+     "chg_unit": "abs",
+     "pct": 6.0,
+     "lo": 13.6,
+     "hi": 35.89,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    },
+    {
+     "name": "MOVE 債券波動度",
+     "group": "情緒與波動度",
+     "value": 82.73,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -5.11,
+     "chg_unit": "abs",
+     "pct": 67.0,
+     "lo": 55.77,
+     "hi": 115.02,
+     "signal": "正常",
+     "note": "★ 一年分布"
+    }
+   ],
+   "global": [
+    {
+     "name": "美元指數 DXY",
+     "group": "全球與匯率",
+     "value": 106.06,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.01,
+     "chg_unit": "abs",
+     "pct": 98.0,
+     "lo": 96.22,
+     "hi": 106.62,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌新台幣",
+     "group": "全球與匯率",
+     "value": 32.98,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": -0.12,
+     "chg_unit": "abs",
+     "pct": 94.0,
+     "lo": 31.11,
+     "hi": 33.19,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌日圓",
+     "group": "全球與匯率",
+     "value": 161.8,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": 0.3,
+     "chg_unit": "abs",
+     "pct": 91.0,
+     "lo": 152.45,
+     "hi": 163.86,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌人民幣",
+     "group": "全球與匯率",
+     "value": 6.67,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": -0.03,
+     "chg_unit": "abs",
+     "pct": 10.0,
+     "lo": 6.65,
+     "hi": 7.03,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "歐元兌美元",
+     "group": "全球與匯率",
+     "value": 1.07,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": -0.0,
+     "chg_unit": "abs",
+     "pct": 2.0,
+     "lo": 1.07,
+     "hi": 1.2,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "美元兌韓元",
+     "group": "全球與匯率",
+     "value": 1332.78,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": -6.02,
+     "chg_unit": "abs",
+     "pct": 9.0,
+     "lo": 1311.71,
+     "hi": 1554.48,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "新興市場股票 EEM",
+     "group": "全球與匯率",
+     "value": 57.11,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.42,
+     "chg_unit": "abs",
+     "pct": 20.0,
+     "lo": 53.09,
+     "hi": 70.22,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "新興市場債 EMB",
+     "group": "全球與匯率",
+     "value": 89.96,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.43,
+     "chg_unit": "abs",
+     "pct": 19.0,
+     "lo": 88.81,
+     "hi": 93.75,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "日經 225",
+     "group": "全球與匯率",
+     "value": 60615.39,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 849.43,
+     "chg_unit": "abs",
+     "pct": 47.0,
+     "lo": 50339.48,
+     "hi": 72366.34,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "歐洲 STOXX 50",
+     "group": "全球與匯率",
+     "value": 6257.19,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 205.91,
+     "chg_unit": "abs",
+     "pct": 71.0,
+     "lo": 5501.28,
+     "hi": 6551.22,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ],
+   "commod": [
+    {
+     "name": "黃金 GLD",
+     "group": "原物料與加密貨幣",
+     "value": 332.44,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -6.75,
+     "chg_unit": "abs",
+     "pct": 4.0,
+     "lo": 322.87,
+     "hi": 495.9,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "白銀 SLV",
+     "group": "原物料與加密貨幣",
+     "value": 38.3,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.99,
+     "chg_unit": "abs",
+     "pct": 4.0,
+     "lo": 36.84,
+     "hi": 105.6,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "銅 CPER",
+     "group": "原物料與加密貨幣",
+     "value": 32.75,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.11,
+     "chg_unit": "abs",
+     "pct": 6.0,
+     "lo": 31.47,
+     "hi": 41.43,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "金銅比 GLD/CPER",
+     "group": "原物料與加密貨幣",
+     "value": 10.1508,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.241,
+     "chg_unit": "abs",
+     "pct": 43.0,
+     "lo": 9.1249,
+     "hi": 13.4888,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "原油 USO",
+     "group": "原物料與加密貨幣",
+     "value": 136.02,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.0,
+     "chg_unit": "abs",
+     "pct": 61.0,
+     "lo": 67.79,
+     "hi": 169.53,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "布蘭特 BNO",
+     "group": "原物料與加密貨幣",
+     "value": 58.81,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": 0.28,
+     "chg_unit": "abs",
+     "pct": 76.0,
+     "lo": 28.03,
+     "hi": 71.39,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "天然氣 UNG",
+     "group": "原物料與加密貨幣",
+     "value": 10.13,
+     "unit": "",
+     "date": "2026-12-24",
+     "chg_wk": -0.15,
+     "chg_unit": "abs",
+     "pct": 18.0,
+     "lo": 9.0,
+     "hi": 16.9,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "比特幣",
+     "group": "原物料與加密貨幣",
+     "value": 49806.43,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": 4103.6,
+     "chg_unit": "abs",
+     "pct": 6.0,
+     "lo": 43018.34,
+     "hi": 96929.33,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    },
+    {
+     "name": "以太幣",
+     "group": "原物料與加密貨幣",
+     "value": 1588.2,
+     "unit": "",
+     "date": "2026-12-25",
+     "chg_wk": 73.41,
+     "chg_unit": "abs",
+     "pct": 8.0,
+     "lo": 1327.89,
+     "hi": 3354.72,
+     "signal": "方向",
+     "note": "○ 只記方向"
+    }
+   ]
+  },
+  "tga_daily": [
+   {
+    "date": "2026-11-18",
+    "tga": 892.3
+   },
+   {
+    "date": "2026-11-19",
+    "tga": 891.2
+   },
+   {
+    "date": "2026-11-20",
+    "tga": 880.8
+   },
+   {
+    "date": "2026-11-23",
+    "tga": 898.8
+   },
+   {
+    "date": "2026-11-24",
+    "tga": 958.4
+   },
+   {
+    "date": "2026-11-25",
+    "tga": 923.6
+   },
+   {
+    "date": "2026-11-27",
+    "tga": 965.6
+   },
+   {
+    "date": "2026-11-30",
+    "tga": 1031.8
+   },
+   {
+    "date": "2026-12-01",
+    "tga": 942.1
+   },
+   {
+    "date": "2026-12-02",
+    "tga": 944.7
+   },
+   {
+    "date": "2026-12-03",
+    "tga": 888.1
+   },
+   {
+    "date": "2026-12-04",
+    "tga": 871.7
+   },
+   {
+    "date": "2026-12-07",
+    "tga": 885.7
+   },
+   {
+    "date": "2026-12-08",
+    "tga": 860.6
+   },
+   {
+    "date": "2026-12-09",
+    "tga": 823.0
+   },
+   {
+    "date": "2026-12-10",
+    "tga": 805.5
+   },
+   {
+    "date": "2026-12-11",
+    "tga": 811.4
+   },
+   {
+    "date": "2026-12-14",
+    "tga": 847.8
+   },
+   {
+    "date": "2026-12-15",
+    "tga": 935.7
+   },
+   {
+    "date": "2026-12-16",
+    "tga": 924.4
+   },
+   {
+    "date": "2026-12-17",
+    "tga": 902.9
+   },
+   {
+    "date": "2026-12-18",
+    "tga": 901.7
+   },
+   {
+    "date": "2026-12-21",
+    "tga": 916.2
+   },
+   {
+    "date": "2026-12-22",
+    "tga": 905.8
+   },
+   {
+    "date": "2026-12-23",
+    "tga": 872.5
+   }
+  ],
+  "auctions": [
+   {
+    "date": "2026-12-16",
+    "type": "Bill",
+    "term": "17-Week",
+    "size_b": 75.0,
+    "rate": 4.49,
+    "btc": 3.14,
+    "band": "強",
+    "dealer_pct": 30.7,
+    "indirect_pct": 64.2,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "Bill",
+    "term": "4-Week",
+    "size_b": 100.0,
+    "rate": 4.206,
+    "btc": 2.94,
+    "band": "普通",
+    "dealer_pct": 30.5,
+    "indirect_pct": 65.8,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "Bill",
+    "term": "8-Week",
+    "size_b": 95.0,
+    "rate": 4.333,
+    "btc": 2.81,
+    "band": "普通",
+    "dealer_pct": 31.6,
+    "indirect_pct": 61.9,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-21",
+    "type": "Bill",
+    "term": "13-Week",
+    "size_b": 95.0,
+    "rate": 4.454,
+    "btc": 2.82,
+    "band": "普通",
+    "dealer_pct": 33.5,
+    "indirect_pct": 58.7,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-21",
+    "type": "Bill",
+    "term": "26-Week",
+    "size_b": 82.0,
+    "rate": 4.669,
+    "btc": 2.69,
+    "band": "普通",
+    "dealer_pct": 36.9,
+    "indirect_pct": 52.9,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-22",
+    "type": "Bond",
+    "term": "19-Year 11-Month",
+    "size_b": 13.0,
+    "rate": 5.44,
+    "btc": 2.8,
+    "band": "普通",
+    "dealer_pct": 6.3,
+    "indirect_pct": 61.6,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-22",
+    "type": "Bill",
+    "term": "6-Week",
+    "size_b": 90.0,
+    "rate": 4.3,
+    "btc": 2.76,
+    "band": "普通",
+    "dealer_pct": 30.9,
+    "indirect_pct": 62.6,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-22",
+    "type": "Bill",
+    "term": "52-Week",
+    "size_b": 54.0,
+    "rate": 4.741,
+    "btc": 3.25,
+    "band": "強",
+    "dealer_pct": 24.3,
+    "indirect_pct": 71.7,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "Note",
+    "term": "4-Year 10-Month TIPS",
+    "size_b": 24.0,
+    "rate": 2.712,
+    "btc": 2.62,
+    "band": "普通",
+    "dealer_pct": 4.7,
+    "indirect_pct": 72.3,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "Bill",
+    "term": "17-Week",
+    "size_b": 75.0,
+    "rate": 4.563,
+    "btc": 2.96,
+    "band": "普通",
+    "dealer_pct": 37.6,
+    "indirect_pct": 54.7,
+    "reopening": "No"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "Note",
+    "term": "1-Year 10-Month FRN",
+    "size_b": 28.0,
+    "rate": 0.075,
+    "btc": 2.84,
+    "band": "普通",
+    "dealer_pct": 36.1,
+    "indirect_pct": 63.2,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-24",
+    "type": "Bill",
+    "term": "4-Week",
+    "size_b": 90.0,
+    "rate": 4.237,
+    "btc": 2.89,
+    "band": "普通",
+    "dealer_pct": 27.8,
+    "indirect_pct": 67.4,
+    "reopening": "Yes"
+   },
+   {
+    "date": "2026-12-24",
+    "type": "Bill",
+    "term": "8-Week",
+    "size_b": 95.0,
+    "rate": 4.384,
+    "btc": 3.07,
+    "band": "強",
+    "dealer_pct": 23.0,
+    "indirect_pct": 70.3,
+    "reopening": "Yes"
+   }
+  ],
+  "cftc": [
+   {
+    "name": "美元指數",
+    "date": "2026-12-21",
+    "noncomm_net": 18371.0,
+    "noncomm_chg": 754.0,
+    "levmoney_net": 5893.0,
+    "levmoney_chg": 4507.0,
+    "assetmgr_net": 18121.0,
+    "assetmgr_chg": -3885.0
+   },
+   {
+    "name": "S&P 500（E-mini）",
+    "date": "2026-12-21",
+    "noncomm_net": -112151.0,
+    "noncomm_chg": -65917.0,
+    "levmoney_net": -376183.0,
+    "levmoney_chg": -199899.0,
+    "assetmgr_net": 899685.0,
+    "assetmgr_chg": 8808.0
+   },
+   {
+    "name": "那斯達克100（mini）",
+    "date": "2026-12-21",
+    "noncomm_net": 41209.0,
+    "noncomm_chg": 18866.0,
+    "levmoney_net": -9957.0,
+    "levmoney_chg": -16523.0,
+    "assetmgr_net": 72801.0,
+    "assetmgr_chg": 1003.0
+   }
+  ],
+  "dealers": {
+   "asof": "2026-12-16",
+   "positions": [
+    {
+     "key": "PDPOSGST-TOT",
+     "desc": "公債合計（不含 TIPS）",
+     "value_b": 474.9,
+     "chg_b": 0.1,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGS-B",
+     "desc": "Bills",
+     "value_b": 112.3,
+     "chg_b": 11.5,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-L2",
+     "desc": "附息 2 年內",
+     "value_b": 55.4,
+     "chg_b": -4.4,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-G2L3",
+     "desc": "附息 2–3 年",
+     "value_b": 22.8,
+     "chg_b": -4.6,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-G3L6",
+     "desc": "附息 3–6 年",
+     "value_b": 48.7,
+     "chg_b": -3.4,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-G6L7",
+     "desc": "附息 6–7 年",
+     "value_b": 32.6,
+     "chg_b": -0.1,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-G7L11",
+     "desc": "附息 7–11 年",
+     "value_b": 36.4,
+     "chg_b": 0.2,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-G11L21",
+     "desc": "附息 11–21 年",
+     "value_b": 73.7,
+     "chg_b": 1.6,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGSC-G21",
+     "desc": "附息 21 年以上",
+     "value_b": 50.4,
+     "chg_b": 3.5,
+     "asof": "2026-12-16"
+    },
+    {
+     "key": "PDPOSGS-BFRN",
+     "desc": "FRN",
+     "value_b": 6.3,
+     "chg_b": -0.8,
+     "asof": "2026-12-16"
+    }
+   ]
+  },
+  "rmp": {
+   "history": [
+    {
+     "start": "2025-12-12",
+     "end": "2026-01-14",
+     "rmp_b": 40.0,
+     "reinv_b": 14.4,
+     "total_b": 54.4,
+     "move": "開始"
+    },
+    {
+     "start": "2026-01-15",
+     "end": "2026-02-12",
+     "rmp_b": 40.0,
+     "reinv_b": 15.4,
+     "total_b": 55.4,
+     "move": "持平"
+    },
+    {
+     "start": "2026-02-13",
+     "end": "2026-03-12",
+     "rmp_b": 40.0,
+     "reinv_b": 13.4,
+     "total_b": 53.4,
+     "move": "持平"
+    },
+    {
+     "start": "2026-03-13",
+     "end": "2026-04-13",
+     "rmp_b": 40.0,
+     "reinv_b": 13.8,
+     "total_b": 53.8,
+     "move": "持平"
+    },
+    {
+     "start": "2026-04-14",
+     "end": "2026-05-13",
+     "rmp_b": 25.0,
+     "reinv_b": 15.5,
+     "total_b": 40.5,
+     "move": "下調"
+    },
+    {
+     "start": "2026-05-14",
+     "end": "2026-06-11",
+     "rmp_b": 10.0,
+     "reinv_b": 16.3,
+     "total_b": 26.3,
+     "move": "下調"
+    },
+    {
+     "start": "2026-06-12",
+     "end": "2026-07-13",
+     "rmp_b": 10.0,
+     "reinv_b": 16.5,
+     "total_b": 26.5,
+     "move": "持平"
+    },
+    {
+     "start": "2026-07-14",
+     "end": "2026-08-13",
+     "rmp_b": 10.0,
+     "reinv_b": 17.6,
+     "total_b": 27.6,
+     "move": "持平"
+    },
+    {
+     "start": "2026-08-14",
+     "end": "2026-09-14",
+     "rmp_b": 0.0,
+     "reinv_b": 17.0,
+     "total_b": 17.0,
+     "move": "暫停"
+    },
+    {
+     "start": "2026-09-15",
+     "end": "2026-10-14",
+     "rmp_b": 0.0,
+     "reinv_b": 15.6,
+     "total_b": 15.6,
+     "move": "持平"
+    },
+    {
+     "start": "2026-10-15",
+     "end": "2026-11-13",
+     "rmp_b": 0.0,
+     "reinv_b": 14.6,
+     "total_b": 14.6,
+     "move": "持平"
+    },
+    {
+     "start": "2026-11-16",
+     "end": "2026-12-11",
+     "rmp_b": 0.0,
+     "reinv_b": 14.0,
+     "total_b": 14.0,
+     "move": "持平"
+    },
+    {
+     "start": "2026-12-14",
+     "end": "2027-01-14",
+     "rmp_b": 10.0,
+     "reinv_b": 12.4,
+     "total_b": 22.4,
+     "move": "上調"
+    }
+   ],
+   "schedule_updated": "2026-12-18",
+   "cum_rmp_b": 225.0,
+   "schedule_stale": false,
+   "current": {
+    "start": "2026-12-14",
+    "end": "2027-01-14",
+    "rmp_b": 10.0,
+    "reinv_b": 12.4,
+    "total_b": 22.4,
+    "move": "上調",
+    "executed_b": 11.2,
+    "ops": 3,
+    "pct_done": 50.0,
+    "pct_time": 38.0,
+    "pace": "如期"
+   },
+   "h41_check": {
+    "week": "2026-12-16",
+    "settled_b": 4.2,
+    "bills_chg_wed": 4.2,
+    "ust_chg_wed": 4.3,
+    "mbs_chg_wed": -0.2,
+    "net_proxy_b": 4.1,
+    "note": "net_proxy＝公債週三變化＋MBS 週三變化（計算），近似 RMP 讓資產負債表淨增的部分；再投資只是 MBS 換成 Bills，不會讓總量增加。TIPS 通膨調整與溢折價攤銷會造成小誤差。"
+   },
+   "recent": [
+    {
+     "date": "2026-12-21",
+     "settle": "2026-12-22",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 4.2,
+     "submitted_b": 41.36,
+     "cover": 9.85
+    },
+    {
+     "date": "2026-12-17",
+     "settle": "2026-12-18",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 2.8,
+     "submitted_b": 33.4,
+     "cover": 11.93
+    },
+    {
+     "date": "2026-12-15",
+     "settle": "2026-12-16",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 4.2,
+     "submitted_b": 48.71,
+     "cover": 11.6
+    },
+    {
+     "date": "2026-12-07",
+     "settle": "2026-12-08",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 3.51,
+     "submitted_b": 40.13,
+     "cover": 11.43
+    },
+    {
+     "date": "2026-12-03",
+     "settle": "2026-12-04",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 1.76,
+     "submitted_b": 32.37,
+     "cover": 18.43
+    },
+    {
+     "date": "2026-12-01",
+     "settle": "2026-12-02",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 3.51,
+     "submitted_b": 47.0,
+     "cover": 13.38
+    },
+    {
+     "date": "2026-11-24",
+     "settle": "2026-11-25",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 3.51,
+     "submitted_b": 30.14,
+     "cover": 8.58
+    },
+    {
+     "date": "2026-11-18",
+     "settle": "2026-11-19",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 1.76,
+     "submitted_b": 24.44,
+     "cover": 13.92
+    },
+    {
+     "date": "2026-11-09",
+     "settle": "2026-11-10",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 3.65,
+     "submitted_b": 33.49,
+     "cover": 9.17
+    },
+    {
+     "date": "2026-11-05",
+     "settle": "2026-11-06",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 3.65,
+     "submitted_b": 37.35,
+     "cover": 10.23
+    },
+    {
+     "date": "2026-10-29",
+     "settle": "2026-10-30",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 1.83,
+     "submitted_b": 25.05,
+     "cover": 13.71
+    },
+    {
+     "date": "2026-10-22",
+     "settle": "2026-10-23",
+     "type": "Outright Bill Purchase",
+     "accepted_b": 3.65,
+     "submitted_b": 32.19,
+     "cover": 8.81
+    }
+   ],
+   "signal": "方向",
+   "signal_note": "○ 計畫額只記方向；☆ 計畫上調且 SOFR−IORB ≥5bp 時▲（聯準會在回應資金偏緊）",
+   "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+   "policy": "FOMC 指示：在適當時機透過 RMP 增加 SOMA 持有，以維持充裕準備金；買 Bills，必要時買剩餘期限 3 年以內公債；不買 4 週內到期。金額依準備金供需預測逐月設定，非固定路徑。"
+  },
+  "regs": {
+   "updated": "2026-12-25",
+   "how_to_update": "排程任務每週四搜尋各項目的最新進度（Federal Register 刊登、意見期截止、定案、生效、法遵日），有變化就更新 status、stage 與 milestones，並在 commentary 的 reg_note 說明。",
+   "items": [
+    {
+     "id": "sec-34-107081",
+     "title": "券商財務責任規則適用於代幣化證券與非證券加密資產",
+     "title_en": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+     "agency": "SEC（美國證管會）",
+     "release": "Release No. 34-107081；File No. S7-2026-41；RIN 3235-AN48",
+     "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
+     "stage": "提案（意見徵詢中，至 2027/2/16）",
+     "status": "注意",
+     "milestones": [
+      {
+       "date": "2026-12-08",
+       "event": "SEC 提出規則提案",
+       "status": "done"
+      },
+      {
+       "date": "2026-12-17",
+       "event": "刊登 Federal Register（文件號 2026-25711，意見期由此起算）",
+       "status": "done"
+      },
+      {
+       "date": "2027-02-16",
+       "event": "意見期截止：刊登後 60 天（2/15 遇假日順延）",
+       "status": "pending"
+      },
+      {
+       "date": "2027-01-18",
+       "event": "GENIUS 法最晚生效日（或主管機關定案實施細則後 120 天，取較早者）",
+       "status": "pending"
+      },
+      {
+       "date": null,
+       "event": "SEC 定案（final rule）",
+       "status": "pending"
+      },
+      {
+       "date": null,
+       "event": "法遵（compliance）日期：提案可見部分未載明",
+       "status": "unknown"
+      }
+     ],
+     "scope": "直接對象是券商（broker-dealer）：新增 Rule 15c3-6／15c3-6a，讓同一家券商可同時保管傳統證券、代幣化證券與非證券加密資產；修改淨資本（15c3-1）、客戶保護（15c3-3）與帳冊申報規則。",
+     "key_points": [
+      "GENIUS 法合規的支付型穩定幣：券商自有部位折扣（haircut）2%；不合規穩定幣 100%。",
+      "發行人自行發行的代幣化證券：折扣與傳統證券相同；第三方代幣化證券個案認定。",
+      "保管非證券加密資產客戶帳戶的券商：最低淨資本 25 萬美元；介紹型 5 萬美元。",
+      "非證券加密資產另立準備金計算與專戶，不與證券準備金互抵。",
+      "SEC 估計 2026–2035 年合規成本現值約 11.3–13.0 億美元（7%／3% 折現）。"
+     ],
+     "channels": [
+      "（解讀）與貨幣、債市的連結是間接的：合規穩定幣若因券商持有成本下降而擴大，其準備資產多半放在短天期公債、公債回購與政府型 MMF，會增加 Bills 需求、可能把部分銀行存款轉成穩定幣準備。",
+      "（解讀）代幣化公債／代幣化 MMF 若比照傳統證券折扣，可作為券商擔保品，長期可能改變回購市場的擔保品結構。",
+      "（解讀）提案可見部分沒有直接修改 MMF、回購、公債清算或銀行準備金規定；短期對準備金、TGA、SOFR 沒有可量化影響。"
+     ],
+     "impact": "間接、長期（☆ 自訂：直接／間接／有限）",
+     "watch": [
+      "Federal Register 刊登日與意見期截止日",
+      "業界意見是否聚焦穩定幣 2% 折扣與代幣化公債擔保品",
+      "GENIUS 法 2027-01-18 前後財政部與銀行主管機關的實施細則",
+      "定案版本是否擴大到回購或公債擔保品"
+     ],
+     "sources": [
+      {
+       "name": "SEC 提案原文（PDF）",
+       "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf"
+      },
+      {
+       "name": "Lowenstein Sandler 摘要",
+       "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/sec-proposes-broker-dealer-financial-responsibility-framework-for-tokenized-securities-and-non-security-crypto-assets-fctm"
+      },
+      {
+       "name": "CoinDesk（2026/12/8）",
+       "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+      },
+      {
+       "name": "Federal Register 公開檢閱版（2026-25711）",
+       "url": "https://public-inspection.federalregister.gov/2026-25711.pdf"
+      },
+      {
+       "name": "Digital Policy Alert（意見期日期）",
+       "url": "https://digitalpolicyalert.org/change/23209-broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security-crypto-assets"
+      }
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  },
+  "qra": {
+   "key": "2026-11",
+   "announced": "2026-11-04",
+   "next_announcement": "2027-02-03",
+   "borrowing_estimate": {
+    "released": "2026-11-02",
+    "current_quarter": {
+     "label": "2026 年 10–12 月",
+     "net_marketable_b": 618,
+     "end_cash_b": 850,
+     "vs_prior_b": -10,
+     "ex_cash_effect_vs_prior_b": 24
+    },
+    "next_quarter": {
+     "label": "2027 年 1–3 月",
+     "net_marketable_b": 800,
+     "end_cash_b": 1000
+    },
+    "prior_quarter_actual": {
+     "label": "2026 年 7–9 月",
+     "net_marketable_b": 742,
+     "estimate_b": 739,
+     "end_cash_b": 984,
+     "assumed_end_cash_b": 950
+    }
+   },
+   "refunding": {
+    "total_b": 125,
+    "maturing_private_b": 97,
+    "new_cash_b": 28,
+    "settle": "2026-11-16",
+    "auctions": [
+     {
+      "tenor": "3 年",
+      "size_b": 58,
+      "date": "2026-11-09"
+     },
+     {
+      "tenor": "10 年",
+      "size_b": 42,
+      "date": "2026-11-10"
+     },
+     {
+      "tenor": "30 年",
+      "size_b": 25,
+      "date": "2026-11-12"
+     }
+    ]
+   },
+   "coupon_sizes": {
+    "tenors": [
+     "2Y",
+     "3Y",
+     "5Y",
+     "7Y",
+     "10Y",
+     "20Y",
+     "30Y",
+     "FRN"
+    ],
+    "rows": [
+     {
+      "month": "2026-08",
+      "actual": true,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       42,
+       16,
+       25,
+       28
+      ]
+     },
+     {
+      "month": "2026-09",
+      "actual": true,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       28
+      ]
+     },
+     {
+      "month": "2026-10",
+      "actual": true,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       30
+      ]
+     },
+     {
+      "month": "2026-11",
+      "actual": false,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       42,
+       16,
+       25,
+       28
+      ]
+     },
+     {
+      "month": "2026-12",
+      "actual": false,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       28
+      ]
+     },
+     {
+      "month": "2027-01",
+      "actual": false,
+      "v": [
+       69,
+       58,
+       70,
+       44,
+       39,
+       13,
+       22,
+       30
+      ]
+     }
+    ],
+    "guidance": "名目附息債與 FRN 標售規模「未來數季」維持不變（措辭沿用）"
+   },
+   "tips": [
+    {
+     "what": "11 月 10 年 TIPS 增額",
+     "size_b": 19
+    },
+    {
+     "what": "12 月 5 年 TIPS 增額",
+     "size_b": 24
+    },
+    {
+     "what": "1 月 10 年 TIPS 新發",
+     "size_b": 21
+    }
+   ],
+   "bills": "11 月下旬前維持基準 Bills 規模，月底可能發行短天期 CMB；12 月中企業稅入帳後縮減短天期 Bills；1 月因季節性支出擴大整條 Bills 曲線。",
+   "tga": {
+    "end_dec_assumption_b": 850,
+    "end_mar_assumption_b": 1000,
+    "peak_b": 1025,
+    "peak_band_b": 50,
+    "peak_when": "11 月下旬與 1 月下旬"
+   },
+   "buybacks": {
+    "liquidity_support_b": 70,
+    "cash_mgmt_b": 25,
+    "cash_mgmt_bucket": "1 個月–2 年"
+   },
+   "structural": [
+    "7 年期票券自 2027 年 3 月起改為每季新發、兩次增額（比照 10 年期）。",
+    "財政部持續觀察 SOMA 買進 Bills 與民間對 Bills 的需求成長。"
+   ],
+   "tbac": {
+    "recommendation": "本季名目附息債、FRN、TIPS 規模維持不變；FY2027 下半年可能需要擴大附息債規模，增量集中在 2–10 年。建議調整前瞻指引措辭。",
+    "funding_gap": "主要交易商中位數預估：以現行附息債規模，FY2028–29 合計資金缺口約 2.14 兆美元；FY2027 缺口小，可用 Bills 補。",
+    "views": [
+     "殖利率上升主要反映成長、政策預期與能源價格，而非發債造成的供給衝擊。",
+     "目前沒有證據顯示 AI／SI 相關企業發債排擠長天期公債需求，但融資循環仍在早期。",
+     "MMF 資產已持平，Bills 市場開始出現價格敏感跡象。",
+     "8 月以來 2 年殖利率約升 50bp、10 年約升 40bp；10 年一度約 5.4%、30 年約 5.7%（10 月初）。",
+     "紐約聯準銀行 ACM 模型的 10 年期限溢酬 9 月約升 20bp。"
+    ]
+   },
+   "sources": [
+    {
+     "name": "美國財政部 季度再融資聲明（2026/11/4）",
+     "url": "https://home.treasury.gov/news/press-releases"
+    },
+    {
+     "name": "TBAC 致財政部長報告（2026/11/4）",
+     "url": "https://home.treasury.gov/news/press-releases"
+    },
+    {
+     "name": "TBAC 會議紀錄（2026/11/3）",
+     "url": "https://home.treasury.gov/news/press-releases"
+    },
+    {
+     "name": "財政部借款估計（2026/11/2）",
+     "url": "https://home.treasury.gov/news/press-releases/sb0675"
+    }
+   ]
+  },
+  "qra_check": {
+   "tga_wed": 924.4,
+   "peak": 1025,
+   "band": 50,
+   "end_dec": 850,
+   "in_peak_band": false,
+   "gap_to_end_dec": 74.4
+  }
+ }
+}
