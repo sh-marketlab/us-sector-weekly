@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T22:49:07+00:00",
- "session": "fri",
+ "generated_at": "2026-12-26T01:41:59+00:00",
+ "session": "thu",
  "session_date": "2026-12-24",
  "thu_date": null,
  "market_closed_today": true,
@@ -162,8 +162,16 @@
    {
     "ticker": "XLE",
     "name": "能源",
-    "rs_pp": null,
-    "signal": "保留"
+    "date": "2026-12-24",
+    "close": 62.08,
+    "day_pct": 0.88,
+    "wtd_pct": 4.07,
+    "m1_pct": 3.38,
+    "vol_ratio": 0.34,
+    "flow": 0.3,
+    "stale": false,
+    "rs_pp": 2.3,
+    "signal": "強勢"
    },
    {
     "ticker": "XLB",
@@ -559,14 +567,28 @@
    {
     "key": "energy",
     "name": "能源",
-    "day_pct": 0.67,
-    "wtd_pct": 4.02,
-    "m1_pct": 0.5,
-    "vol_ratio": 0.31,
-    "flow": 0.21,
-    "rs_pp": 2.25,
+    "day_pct": 0.72,
+    "wtd_pct": 4.03,
+    "m1_pct": 1.22,
+    "vol_ratio": 0.32,
+    "flow": 0.24,
+    "rs_pp": 2.26,
     "signal": "強勢",
     "members": [
+     {
+      "ticker": "XLE",
+      "name": "XLE",
+      "date": "2026-12-24",
+      "close": 62.08,
+      "day_pct": 0.88,
+      "wtd_pct": 4.07,
+      "m1_pct": 3.38,
+      "vol_ratio": 0.34,
+      "flow": 0.3,
+      "stale": false,
+      "rs_pp": 2.3,
+      "signal": "強勢"
+     },
      {
       "ticker": "XOP",
       "name": "XOP",
@@ -966,6 +988,12 @@
     1.9,
     2.55
    ],
+   "XLE": [
+    1.51,
+    3.01,
+    3.17,
+    4.07
+   ],
    "XLB": [
     0.6,
     0.68,
@@ -1006,13 +1034,6 @@
     "day_pct": 0.0,
     "wtd_pct": 0.98,
     "day_bp": 0.0
-   },
-   {
-    "ticker": "DX-Y.NYB",
-    "name": "美元指數",
-    "value": 106.06,
-    "day_pct": -0.29,
-    "wtd_pct": -0.22
    },
    {
     "ticker": "CL=F",
@@ -1482,7 +1503,7 @@
   ]
  },
  "liquidity": {
-  "generated_at": "2026-12-25T22:49:07Z",
+  "generated_at": "2026-12-26T01:41:59Z",
   "log": [
    "H.4.1 週別 68（本次補抓 0），最新週 2026-12-16",
    "信用分層：底層高檔",
@@ -6796,12 +6817,12 @@
     {
      "name": "美元兌新台幣",
      "group": "全球與匯率",
-     "value": 32.98,
+     "value": 33.05,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": -0.12,
+     "date": "2026-12-24",
+     "chg_wk": -0.01,
      "chg_unit": "abs",
-     "pct": 94.0,
+     "pct": 97.0,
      "lo": 31.11,
      "hi": 33.19,
      "signal": "方向",
@@ -6810,12 +6831,12 @@
     {
      "name": "美元兌日圓",
      "group": "全球與匯率",
-     "value": 161.8,
+     "value": 161.81,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": 0.3,
+     "date": "2026-12-24",
+     "chg_wk": -0.33,
      "chg_unit": "abs",
-     "pct": 91.0,
+     "pct": 92.0,
      "lo": 152.45,
      "hi": 163.86,
      "signal": "方向",
@@ -6824,12 +6845,12 @@
     {
      "name": "美元兌人民幣",
      "group": "全球與匯率",
-     "value": 6.67,
+     "value": 6.71,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": -0.03,
+     "date": "2026-12-24",
+     "chg_wk": -0.01,
      "chg_unit": "abs",
-     "pct": 10.0,
+     "pct": 25.0,
      "lo": 6.65,
      "hi": 7.03,
      "signal": "方向",
@@ -6840,10 +6861,10 @@
      "group": "全球與匯率",
      "value": 1.07,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": -0.0,
+     "date": "2026-12-24",
+     "chg_wk": 0.0,
      "chg_unit": "abs",
-     "pct": 2.0,
+     "pct": 1.0,
      "lo": 1.07,
      "hi": 1.2,
      "signal": "方向",
@@ -6852,12 +6873,12 @@
     {
      "name": "美元兌韓元",
      "group": "全球與匯率",
-     "value": 1332.78,
+     "value": 1336.25,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": -6.02,
+     "date": "2026-12-24",
+     "chg_wk": -16.95,
      "chg_unit": "abs",
-     "pct": 9.0,
+     "pct": 12.0,
      "lo": 1311.71,
      "hi": 1554.48,
      "signal": "方向",
@@ -7022,10 +7043,10 @@
     {
      "name": "比特幣",
      "group": "原物料與加密貨幣",
-     "value": 49806.43,
+     "value": 50009.47,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": 4103.6,
+     "date": "2026-12-26",
+     "chg_wk": 2962.63,
      "chg_unit": "abs",
      "pct": 6.0,
      "lo": 43018.34,
@@ -7036,10 +7057,10 @@
     {
      "name": "以太幣",
      "group": "原物料與加密貨幣",
-     "value": 1588.2,
+     "value": 1591.45,
      "unit": "",
-     "date": "2026-12-25",
-     "chg_wk": 73.41,
+     "date": "2026-12-26",
+     "chg_wk": 28.09,
      "chg_unit": "abs",
      "pct": 8.0,
      "lo": 1327.89,
@@ -7536,7 +7557,7 @@
     "executed_b": 11.2,
     "ops": 3,
     "pct_done": 50.0,
-    "pct_time": 38.0,
+    "pct_time": 41.0,
     "pace": "如期"
    },
    "h41_check": {
