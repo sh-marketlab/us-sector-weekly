@@ -1507,46 +1507,47 @@
   "log": [
    "H.4.1 週別 68（本次補抓 0），最新週 2026-12-16",
    "信用分層：底層高檔",
-   "跨領域同步度：0/4 未同步"
+   "跨領域同步度：0/4 未同步",
+   "H.4.1 於 2026-12-30 回補為 2026-12-23 當週（依使用者提供的 12/28 H.4.1 PDF）；其餘資金市場、信用、標售欄位維持原擷取值"
   ],
   "qra_key": "2026-11",
   "h41": {
-   "week": "2026-12-16",
-   "prev_week": "2026-12-09",
-   "weeks_in_history": 68,
+   "week": "2026-12-23",
+   "prev_week": "2026-12-16",
+   "weeks_in_history": 69,
    "cards": [
     {
      "key": "reserves",
      "name": "銀行準備金",
-     "avg": 2995.7,
-     "wed": 2919.5,
-     "chg_wk": 3.4,
-     "chg_wed": -123.4,
-     "chg_yr": 36.7,
-     "pct": 66.0,
+     "avg": 2950.4,
+     "wed": 3006.2,
+     "chg_wk": -45.3,
+     "chg_wed": 86.7,
+     "chg_yr": -5.2,
+     "pct": 38.0,
      "signal": "正常",
      "note": "★ 一年分布：第 20 百分位以下▲、第 5 百分位以下■；單週減少 ≥500 億美元也列▲"
     },
     {
      "key": "tga",
      "name": "TGA 財政部帳戶",
-     "avg": 849.7,
-     "wed": 924.4,
-     "chg_wk": -17.8,
-     "chg_wed": 101.4,
-     "chg_yr": 16.6,
-     "pct": 30.0,
+     "avg": 900.4,
+     "wed": 872.5,
+     "chg_wk": 50.7,
+     "chg_wed": -51.9,
+     "chg_yr": 63.3,
+     "pct": 54.0,
      "signal": "正常",
      "note": "★ 一年分布：第 80 百分位以上▲、第 95 百分位以上■"
     },
     {
      "key": "rrp_others",
      "name": "國內逆回購（Others）",
-     "avg": 2.0,
-     "wed": 9.9,
-     "chg_wk": 1.5,
-     "chg_wed": 9.6,
-     "chg_yr": -0.8,
+     "avg": 3.3,
+     "wed": 1.4,
+     "chg_wk": 1.2,
+     "chg_wed": -8.5,
+     "chg_yr": -1.5,
      "pct": null,
      "signal": "注意",
      "note": "☆ 低於 1,000 億美元▲（緩衝幾乎耗盡）"
@@ -1554,11 +1555,11 @@
     {
      "key": "primary",
      "name": "貼現窗口 Primary credit",
-     "avg": 8.7,
-     "wed": 8.9,
-     "chg_wk": 0.1,
-     "chg_wed": 0.1,
-     "chg_yr": -0.1,
+     "avg": 9.1,
+     "wed": 10.3,
+     "chg_wk": 0.4,
+     "chg_wed": 1.3,
+     "chg_yr": -0.0,
      "pct": null,
      "signal": "注意",
      "note": "☆ <50 億●、50–150 億▲、≥150 億■"
@@ -1568,21 +1569,21 @@
      "name": "Secondary credit",
      "avg": 0.0,
      "wed": 0.0,
-     "chg_wk": 0.0,
+     "chg_wk": -0.0,
      "chg_wed": 0.0,
      "chg_yr": 0.0,
      "pct": null,
-     "signal": "警告",
+     "signal": "正常",
      "note": "☆ 只要不為 0 即■"
     },
     {
      "key": "swaps",
      "name": "央行美元交換",
-     "avg": 0.1,
-     "wed": 0.1,
-     "chg_wk": -0.0,
-     "chg_wed": -0.0,
-     "chg_yr": 0.0,
+     "avg": 0.3,
+     "wed": 0.3,
+     "chg_wk": 0.2,
+     "chg_wed": 0.2,
+     "chg_yr": -0.1,
      "pct": null,
      "signal": "正常",
      "note": "☆ <10 億●、10–50 億▲、≥50 億■"
@@ -1592,21 +1593,21 @@
      "name": "FIMA 回購",
      "avg": 0.0,
      "wed": 0.0,
-     "chg_wk": 0.0,
+     "chg_wk": -0.0,
      "chg_wed": -0.0,
      "chg_yr": 0.0,
      "pct": null,
-     "signal": "注意",
+     "signal": "正常",
      "note": "☆ 0 正常，大於 0▲"
     },
     {
      "key": "repo_others",
      "name": "常備回購 SRF 等",
-     "avg": 0.0,
+     "avg": 0.4,
      "wed": 0.0,
-     "chg_wk": -0.2,
-     "chg_wed": -0.0,
-     "chg_yr": -3.0,
+     "chg_wk": 0.4,
+     "chg_wed": 0.0,
+     "chg_yr": 0.4,
      "pct": null,
      "signal": "正常",
      "note": "☆ 接近 0●，達 10 億美元以上▲"
@@ -1614,11 +1615,11 @@
     {
      "key": "bills",
      "name": "聯準會持有 Bills",
-     "avg": 595.3,
-     "wed": 598.9,
-     "chg_wk": 3.4,
-     "chg_wed": 4.2,
-     "chg_yr": 394.4,
+     "avg": 602.5,
+     "wed": 605.9,
+     "chg_wk": 7.2,
+     "chg_wed": 7.0,
+     "chg_yr": 378.4,
      "pct": null,
      "signal": "方向",
      "note": "○ 只記方向"
@@ -1626,11 +1627,11 @@
     {
      "key": "custody_ust",
      "name": "外國機構保管公債",
-     "avg": 2544.1,
-     "wed": 2551.2,
-     "chg_wk": 27.8,
-     "chg_wed": 28.8,
-     "chg_yr": -221.8,
+     "avg": 2554.0,
+     "wed": 2556.3,
+     "chg_wk": 10.0,
+     "chg_wed": 5.1,
+     "chg_yr": -198.4,
      "pct": null,
      "signal": "方向",
      "note": "○ 只記方向；持續減少▲"
@@ -1640,11 +1641,11 @@
     {
      "key": "fed_credit",
      "name": "聯準會信用供給 Reserve Bank credit",
-     "avg": 6699.0,
-     "wed": 6703.6,
-     "chg_wk": 6.0,
-     "chg_wed": 6.8,
-     "chg_yr": 196.9,
+     "avg": 6708.6,
+     "wed": 6711.9,
+     "chg_wk": 9.6,
+     "chg_wed": 8.3,
+     "chg_yr": 184.7,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1652,11 +1653,11 @@
     {
      "key": "supply",
      "name": "供給因素合計",
-     "avg": 6797.1,
-     "wed": 6801.6,
-     "chg_wk": 5.9,
-     "chg_wed": 6.5,
-     "chg_yr": 196.6,
+     "avg": 6806.7,
+     "wed": 6810.0,
+     "chg_wk": 9.5,
+     "chg_wed": 8.4,
+     "chg_yr": 184.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1664,11 +1665,11 @@
     {
      "key": "ust",
      "name": "美國公債",
-     "avg": 4603.0,
-     "wed": 4606.6,
-     "chg_wk": 3.5,
-     "chg_wed": 4.3,
-     "chg_yr": 408.4,
+     "avg": 4610.3,
+     "wed": 4613.8,
+     "chg_wk": 7.3,
+     "chg_wed": 7.1,
+     "chg_yr": 392.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1676,11 +1677,11 @@
     {
      "key": "bills",
      "name": "Bills 短期公債",
-     "avg": 595.3,
-     "wed": 598.9,
-     "chg_wk": 3.4,
-     "chg_wed": 4.2,
-     "chg_yr": 394.4,
+     "avg": 602.5,
+     "wed": 605.9,
+     "chg_wk": 7.2,
+     "chg_wed": 7.0,
+     "chg_yr": 378.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1712,11 +1713,11 @@
     {
      "key": "mbs",
      "name": "MBS",
-     "avg": 1869.4,
-     "wed": 1869.4,
-     "chg_wk": -0.2,
-     "chg_wed": -0.2,
-     "chg_yr": -184.1,
+     "avg": 1868.4,
+     "wed": 1867.0,
+     "chg_wk": -1.1,
+     "chg_wed": -2.4,
+     "chg_yr": -183.9,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1726,7 +1727,7 @@
      "name": "回購：FIMA",
      "avg": 0.0,
      "wed": 0.0,
-     "chg_wk": 0.0,
+     "chg_wk": -0.0,
      "chg_wed": -0.0,
      "chg_yr": 0.0,
      "pct": null,
@@ -1736,11 +1737,11 @@
     {
      "key": "repo_others",
      "name": "回購：其他（SRF 等）",
-     "avg": 0.0,
+     "avg": 0.4,
      "wed": 0.0,
-     "chg_wk": -0.2,
-     "chg_wed": -0.0,
-     "chg_yr": -3.0,
+     "chg_wk": 0.4,
+     "chg_wed": 0.0,
+     "chg_yr": 0.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1748,11 +1749,11 @@
     {
      "key": "primary",
      "name": "Primary credit",
-     "avg": 8.7,
-     "wed": 8.9,
-     "chg_wk": 0.1,
-     "chg_wed": 0.1,
-     "chg_yr": -0.1,
+     "avg": 9.1,
+     "wed": 10.3,
+     "chg_wk": 0.4,
+     "chg_wed": 1.3,
+     "chg_yr": -0.0,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1762,7 +1763,7 @@
      "name": "Secondary credit",
      "avg": 0.0,
      "wed": 0.0,
-     "chg_wk": 0.0,
+     "chg_wk": -0.0,
      "chg_wed": 0.0,
      "chg_yr": 0.0,
      "pct": null,
@@ -1784,11 +1785,11 @@
     {
      "key": "swaps",
      "name": "央行美元交換",
-     "avg": 0.1,
-     "wed": 0.1,
-     "chg_wk": -0.0,
-     "chg_wed": -0.0,
-     "chg_yr": 0.0,
+     "avg": 0.3,
+     "wed": 0.3,
+     "chg_wk": 0.2,
+     "chg_wed": 0.2,
+     "chg_yr": -0.1,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1796,11 +1797,11 @@
     {
      "key": "currency",
      "name": "流通現金",
-     "avg": 2524.3,
-     "wed": 2526.9,
-     "chg_wk": 5.7,
-     "chg_wed": 6.0,
-     "chg_yr": 98.2,
+     "avg": 2529.5,
+     "wed": 2533.3,
+     "chg_wk": 5.2,
+     "chg_wed": 6.3,
+     "chg_yr": 96.1,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1808,11 +1809,11 @@
     {
      "key": "rrp",
      "name": "逆回購合計",
-     "avg": 332.7,
-     "wed": 339.5,
-     "chg_wk": 0.4,
-     "chg_wed": 9.6,
-     "chg_yr": 1.2,
+     "avg": 324.9,
+     "wed": 319.8,
+     "chg_wk": -7.9,
+     "chg_wed": -19.7,
+     "chg_yr": -2.3,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1820,11 +1821,11 @@
     {
      "key": "rrp_foreign",
      "name": "逆回購：海外官方",
-     "avg": 330.7,
-     "wed": 329.6,
-     "chg_wk": -1.1,
-     "chg_wed": -0.0,
-     "chg_yr": 2.0,
+     "avg": 321.6,
+     "wed": 318.3,
+     "chg_wk": -9.1,
+     "chg_wed": -11.2,
+     "chg_yr": -0.8,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1832,11 +1833,11 @@
     {
      "key": "rrp_others",
      "name": "逆回購：國內 Others",
-     "avg": 2.0,
-     "wed": 9.9,
-     "chg_wk": 1.5,
-     "chg_wed": 9.6,
-     "chg_yr": -0.8,
+     "avg": 3.3,
+     "wed": 1.4,
+     "chg_wk": 1.2,
+     "chg_wed": -8.5,
+     "chg_yr": -1.5,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1856,11 +1857,11 @@
     {
      "key": "tga",
      "name": "TGA",
-     "avg": 849.7,
-     "wed": 924.4,
-     "chg_wk": -17.8,
-     "chg_wed": 101.4,
-     "chg_yr": 16.6,
+     "avg": 900.4,
+     "wed": 872.5,
+     "chg_wk": 50.7,
+     "chg_wed": -51.9,
+     "chg_yr": 63.3,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1871,7 +1872,7 @@
      "avg": 9.5,
      "wed": 9.5,
      "chg_wk": 0.0,
-     "chg_wed": 0.0,
+     "chg_wed": -0.0,
      "chg_yr": 0.0,
      "pct": null,
      "signal": "方向",
@@ -1880,11 +1881,11 @@
     {
      "key": "dep_other",
      "name": "其他存款",
-     "avg": 259.2,
-     "wed": 255.4,
-     "chg_wk": 16.3,
-     "chg_wed": 15.5,
-     "chg_yr": 28.3,
+     "avg": 263.5,
+     "wed": 239.5,
+     "chg_wk": 4.3,
+     "chg_wed": -15.9,
+     "chg_yr": 16.8,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1892,11 +1893,11 @@
     {
      "key": "other_liab",
      "name": "其他負債與資本",
-     "avg": -174.3,
-     "wed": -173.8,
-     "chg_wk": -2.1,
-     "chg_wed": -2.5,
-     "chg_yr": 16.4,
+     "avg": -171.7,
+     "wed": -170.9,
+     "chg_wk": 2.6,
+     "chg_wed": 2.9,
+     "chg_yr": 16.6,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1904,11 +1905,11 @@
     {
      "key": "reserves",
      "name": "準備金",
-     "avg": 2995.7,
-     "wed": 2919.5,
-     "chg_wk": 3.4,
-     "chg_wed": -123.4,
-     "chg_yr": 36.7,
+     "avg": 2950.4,
+     "wed": 3006.2,
+     "chg_wk": -45.3,
+     "chg_wed": 86.7,
+     "chg_yr": -5.2,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1918,11 +1919,11 @@
     {
      "key": "custody",
      "name": "外國機構保管證券合計",
-     "avg": 2812.4,
-     "wed": 2819.3,
-     "chg_wk": 27.9,
-     "chg_wed": 28.6,
-     "chg_yr": -262.1,
+     "avg": 2821.9,
+     "wed": 2823.6,
+     "chg_wk": 9.5,
+     "chg_wed": 4.3,
+     "chg_yr": -234.9,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1930,11 +1931,11 @@
     {
      "key": "custody_ust",
      "name": "其中：可交易美國公債",
-     "avg": 2544.1,
-     "wed": 2551.2,
-     "chg_wk": 27.8,
-     "chg_wed": 28.8,
-     "chg_yr": -221.8,
+     "avg": 2554.0,
+     "wed": 2556.3,
+     "chg_wk": 10.0,
+     "chg_wed": 5.1,
+     "chg_yr": -198.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1942,11 +1943,11 @@
     {
      "key": "custody_agency",
      "name": "其中：機構債與 MBS",
-     "avg": 195.2,
-     "wed": 195.1,
-     "chg_wk": 0.1,
-     "chg_wed": 0.0,
-     "chg_yr": -35.4,
+     "avg": 194.8,
+     "wed": 194.3,
+     "chg_wk": -0.4,
+     "chg_wed": -0.8,
+     "chg_yr": -31.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1954,11 +1955,11 @@
     {
      "key": "custody_other",
      "name": "其中：其他",
-     "avg": 73.1,
+     "avg": 73.0,
      "wed": 73.0,
-     "chg_wk": 0.0,
-     "chg_wed": -0.1,
-     "chg_yr": -4.9,
+     "chg_wk": -0.1,
+     "chg_wed": -0.0,
+     "chg_yr": -5.1,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1966,11 +1967,11 @@
     {
      "key": "sec_lent",
      "name": "借出證券（隔夜）",
-     "avg": 39.3,
-     "wed": 34.6,
-     "chg_wk": 0.1,
-     "chg_wed": -8.0,
-     "chg_yr": 7.1,
+     "avg": 34.2,
+     "wed": 32.6,
+     "chg_wk": -5.1,
+     "chg_wed": -2.0,
+     "chg_yr": 3.4,
      "pct": null,
      "signal": "方向",
      "note": ""
@@ -1979,57 +1980,46 @@
    "waterfall": [
     {
      "name": "聯準會供給",
-     "impact": 5.9
+     "impact": 9.5
     },
     {
      "name": "TGA",
-     "impact": 17.8
+     "impact": -50.7
     },
     {
      "name": "其他存款等",
-     "impact": -16.3
+     "impact": -4.3
     },
     {
      "name": "現金",
-     "impact": -5.7
+     "impact": -5.2
     },
     {
      "name": "逆回購",
-     "impact": -0.4
+     "impact": 7.9
     },
     {
      "name": "其他負債與資本",
-     "impact": 2.1
+     "impact": -2.6
     },
     {
      "name": "合計 準備金",
-     "impact": 3.4,
+     "impact": -45.3,
      "total": true
     }
    ],
    "net_liquidity": {
-    "total_assets_wed": 6749.7,
-    "total_assets_chg": 6.6,
-    "level": 5485.8,
-    "level_domestic": 5815.4,
-    "chg": -104.4,
-    "chg_domestic": -104.4,
-    "simple_chg": 22.3,
-    "simple_chg_prev": 80.2,
+    "total_assets_wed": 6758.1,
+    "total_assets_chg": 8.4,
+    "level": 5565.8,
+    "level_domestic": 5884.1,
+    "chg": 80.0,
+    "chg_domestic": 68.7,
+    "simple_chg": -42.4,
+    "simple_chg_prev": 22.3,
     "formula": "淨流動性＝總資產（週三）－TGA（週三）－逆回購（週三）；簡易流動性變化＝Δ供給－ΔTGA－Δ國內逆回購（週平均）"
    },
    "trend": [
-    {
-     "week": "2026-11-25",
-     "reserves": 2963.7,
-     "reserves_chg": -16.0,
-     "tga": 902.0,
-     "tga_chg": -14.6,
-     "rrp": 320.0,
-     "rrp_chg": -4.4,
-     "total_assets": 6732.0,
-     "signal": "正常"
-    },
     {
      "week": "2026-12-02",
      "reserves": 2905.4,
@@ -2062,64 +2052,75 @@
      "rrp_chg": 0.4,
      "total_assets": 6749.7,
      "signal": "正常"
+    },
+    {
+     "week": "2026-12-23",
+     "reserves": 2950.4,
+     "reserves_chg": -45.3,
+     "tga": 900.4,
+     "tga_chg": 50.7,
+     "rrp": 324.9,
+     "rrp_chg": -7.9,
+     "total_assets": 6758.1,
+     "signal": "正常"
     }
    ],
    "direction": [
     {
      "name": "銀行準備金",
-     "chg_wed": -123.4,
-     "chg_avg": 3.4,
+     "chg_wed": 86.7,
+     "chg_avg": -45.3,
      "verdict": "方向不同，趨勢以週平均判讀"
     },
     {
      "name": "TGA",
-     "chg_wed": 101.4,
-     "chg_avg": -17.8,
+     "chg_wed": -51.9,
+     "chg_avg": 50.7,
      "verdict": "方向不同，趨勢以週平均判讀"
     },
     {
      "name": "逆回購總額",
-     "chg_wed": 9.6,
-     "chg_avg": 0.4,
+     "chg_wed": -19.7,
+     "chg_avg": -7.9,
      "verdict": "方向一致"
     },
     {
      "name": "聯準會供給",
-     "chg_wed": 6.6,
-     "chg_avg": 5.9,
+     "chg_wed": 8.4,
+     "chg_avg": 9.5,
      "verdict": "方向一致"
     },
     {
      "name": "MBS",
-     "chg_wed": -0.2,
-     "chg_avg": -0.2,
+     "chg_wed": -2.4,
+     "chg_avg": -1.1,
      "verdict": "方向一致"
     }
    ],
    "maturity": [
     {
      "bucket": "15 天內",
-     "holdings": 135.9,
-     "share": 3.0,
-     "weekly_change": 18.1
+     "holdings": 133.6,
+     "share": 2.9,
+     "weekly_change": -2.4
     },
     {
      "bucket": "16–90 天",
-     "holdings": 437.4,
-     "share": 9.5,
-     "weekly_change": -19.0
+     "holdings": 451.6,
+     "share": 9.8,
+     "weekly_change": 14.1
     },
     {
      "bucket": "91 天–1 年",
-     "holdings": 507.1,
-     "share": 11.0,
-     "weekly_change": 5.5
+     "holdings": 502.3,
+     "share": 10.9,
+     "weekly_change": -4.8
     },
     {
      "bucket": "1–5 年",
-     "holdings": 1426.5,
-     "share": 31.0,
-     "weekly_change": -0.3
+     "holdings": 1426.6,
+     "share": 30.9,
+     "weekly_change": 0.1
     },
     {
      "bucket": "5–10 年",
@@ -2130,25 +2131,25 @@
     {
      "bucket": "10 年以上",
      "holdings": 1633.8,
-     "share": 35.5,
+     "share": 35.4,
      "weekly_change": 0.1
     }
    ],
-   "maturity_note": "一年內到期 1080.4，占 23.5%（計算）",
+   "maturity_note": "一年內到期 1087.5，占 23.6%（計算）",
    "tga_scenarios": [
     {
      "name": "A 過峰後下降",
      "path": "降至財政部年底假設 850",
-     "tga_change": -74.4,
-     "reserves_end": 2993.9,
-     "pct": 62.0,
+     "tga_change": -22.5,
+     "reserves_end": 3028.7,
+     "pct": 77.0,
      "signal": "正常"
     },
     {
      "name": "B 繼續累積",
      "path": "升至財政部高峰估計上緣 1,075",
-     "tga_change": 150.6,
-     "reserves_end": 2768.9,
+     "tga_change": 202.5,
+     "reserves_end": 2803.7,
      "pct": 0.0,
      "signal": "警告"
     },
@@ -2156,9 +2157,9 @@
      "name": "C 橫盤",
      "path": "維持目前水準",
      "tga_change": 0.0,
-     "reserves_end": 2919.5,
-     "pct": 20.0,
-     "signal": "注意"
+     "reserves_end": 3006.2,
+     "pct": 67.0,
+     "signal": "正常"
     }
    ],
    "reserves_range": {
@@ -7561,12 +7562,12 @@
     "pace": "如期"
    },
    "h41_check": {
-    "week": "2026-12-16",
-    "settled_b": 4.2,
-    "bills_chg_wed": 4.2,
-    "ust_chg_wed": 4.3,
-    "mbs_chg_wed": -0.2,
-    "net_proxy_b": 4.1,
+    "week": "2026-12-23",
+    "settled_b": 7.0,
+    "bills_chg_wed": 7.0,
+    "ust_chg_wed": 7.1,
+    "mbs_chg_wed": -2.4,
+    "net_proxy_b": 4.7,
     "note": "net_proxy＝公債週三變化＋MBS 週三變化（計算），近似 RMP 讓資產負債表淨增的部分；再投資只是 MBS 換成 Bills，不會讓總量增加。TIPS 通膨調整與溢折價攤銷會造成小誤差。"
    },
    "recent": [
@@ -7973,12 +7974,12 @@
    ]
   },
   "qra_check": {
-   "tga_wed": 924.4,
+   "tga_wed": 872.5,
    "peak": 1025,
    "band": 50,
    "end_dec": 850,
    "in_peak_band": false,
-   "gap_to_end_dec": 74.4
+   "gap_to_end_dec": 22.5
   }
  }
 }
