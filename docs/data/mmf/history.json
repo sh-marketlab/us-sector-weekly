@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:04:16+00:00",
+ "generated_at": "2026-12-31T23:02:12+00:00",
  "unit": "B",
  "weeks": [
   {
@@ -363,6 +363,59 @@
    "inst": {
     "assets": 4921.89,
     "chg": -15.39
+   }
+  },
+  {
+   "week_ending": "2026-12-30",
+   "source": "ICI（經 Crane Data 轉載，截至 2026/12/30）；散戶／機構細項依 Crane 列出的週變化，政府型散戶／機構與各型合計以 12/23 ICI 值加週變化計算",
+   "commentary_file": "2026-12-31-thu.json",
+   "gov_total": {
+    "assets": 6684.64,
+    "chg": 6.06
+   },
+   "gov_retail": {
+    "assets": 2022.13,
+    "chg": 6.14
+   },
+   "gov_inst": {
+    "assets": 4662.52,
+    "chg": -0.07
+   },
+   "prime_total": {
+    "assets": 1231.1,
+    "chg": -2.11
+   },
+   "prime_retail": {
+    "assets": 994.19,
+    "chg": 4.23
+   },
+   "prime_inst": {
+    "assets": 236.91,
+    "chg": -6.35
+   },
+   "taxexempt_total": {
+    "assets": 172.74,
+    "chg": 3.52
+   },
+   "taxexempt_retail": {
+    "assets": 155.85,
+    "chg": 2.67
+   },
+   "taxexempt_inst": {
+    "assets": 16.9,
+    "chg": 0.86
+   },
+   "total": {
+    "assets": 8088.49,
+    "chg": 7.47
+   },
+   "retail": {
+    "assets": 3172.17,
+    "chg": 13.04
+   },
+   "inst": {
+    "assets": 4916.33,
+    "chg": -5.56
    }
   }
  ]
