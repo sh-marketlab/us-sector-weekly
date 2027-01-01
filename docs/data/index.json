@@ -90,6 +90,11 @@
   "session": "thu"
  },
  {
+  "key": "2026-12-31-fri",
+  "date": "2026-12-31",
+  "session": "fri"
+ },
+ {
   "key": "2026-12-31-thu",
   "date": "2026-12-31",
   "session": "thu"
