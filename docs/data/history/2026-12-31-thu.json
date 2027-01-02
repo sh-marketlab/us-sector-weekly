@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:11:15+00:00",
+ "generated_at": "2027-01-02T03:20:20+00:00",
  "session": "thu",
  "session_date": "2026-12-31",
  "thu_date": null,
@@ -1510,7 +1510,7 @@
   ]
  },
  "liquidity": {
-  "generated_at": "2027-01-02T02:11:15Z",
+  "generated_at": "2027-01-02T03:20:20Z",
   "log": [
    "H.4.1 週別 68（本次補抓 0），最新週 2026-12-30",
    "財政部 daily_treasury_yield_curve 2027 失敗：404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv",
@@ -6498,7 +6498,7 @@
    },
    "sentiment": {
     "vix": 17.69,
-    "fg": 40.8,
+    "fg": 40.7,
     "panic": false,
     "greed": false
    },
@@ -6611,7 +6611,7 @@
     "peak": 1,
     "peak_date": "2026-12-28"
    },
-   "source_updated": "2027-01-01 03:42 UTC"
+   "source_updated": "2027-01-02 03:16 UTC"
   },
   "market": {
    "credit": [
@@ -7046,10 +7046,10 @@
     {
      "name": "比特幣",
      "group": "原物料與加密貨幣",
-     "value": 47189.68,
+     "value": 47163.73,
      "unit": "",
      "date": "2027-01-02",
-     "chg_wk": -2107.96,
+     "chg_wk": -2133.91,
      "chg_unit": "abs",
      "pct": 4.0,
      "lo": 43018.34,
@@ -7060,12 +7060,12 @@
     {
      "name": "以太幣",
      "group": "原物料與加密貨幣",
-     "value": 1546.59,
+     "value": 1541.83,
      "unit": "",
      "date": "2027-01-02",
-     "chg_wk": -31.49,
+     "chg_wk": -36.25,
      "chg_unit": "abs",
-     "pct": 6.0,
+     "pct": 5.0,
      "lo": 1327.89,
      "hi": 3354.72,
      "signal": "方向",
