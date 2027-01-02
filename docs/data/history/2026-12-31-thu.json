@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T22:48:48+00:00",
+ "generated_at": "2027-01-02T02:11:15+00:00",
  "session": "thu",
  "session_date": "2026-12-31",
  "thu_date": null,
- "market_closed_today": false,
+ "market_closed_today": true,
  "rules_note": "☆ 自訂、無外部參考點的門檻：強勢=週內相對SPY ≥+1.0pp 且當日資金分數>0；偏強=≥+0.3pp；弱勢=≤−1.0pp 且當日資金分數<0；偏弱=≤−0.3pp；其餘中性。由上往下依序判定。量比≥1.5 標示放量。",
  "us": {
   "benchmark": {
@@ -12,8 +12,8 @@
    "day_pct": -0.85,
    "wtd_pct": -2.27,
    "m1_pct": -1.8,
-   "vol_ratio": 1.27,
-   "flow": -1.08,
+   "vol_ratio": 1.28,
+   "flow": -1.09,
    "stale": false
   },
   "indices": [
@@ -25,8 +25,8 @@
     "day_pct": -0.85,
     "wtd_pct": -2.27,
     "m1_pct": -1.8,
-    "vol_ratio": 1.27,
-    "flow": -1.08,
+    "vol_ratio": 1.28,
+    "flow": -1.09,
     "stale": false,
     "rs_pp": 0.0,
     "signal": "中性"
@@ -39,8 +39,8 @@
     "day_pct": -1.06,
     "wtd_pct": -2.69,
     "m1_pct": -0.95,
-    "vol_ratio": 0.81,
-    "flow": -0.86,
+    "vol_ratio": 0.82,
+    "flow": -0.87,
     "stale": false,
     "rs_pp": -0.42,
     "signal": "偏弱"
@@ -53,8 +53,8 @@
     "day_pct": -0.91,
     "wtd_pct": -2.04,
     "m1_pct": -2.7,
-    "vol_ratio": 0.81,
-    "flow": -0.74,
+    "vol_ratio": 0.83,
+    "flow": -0.76,
     "stale": false,
     "rs_pp": 0.23,
     "signal": "中性"
@@ -67,8 +67,8 @@
     "day_pct": -0.96,
     "wtd_pct": -3.03,
     "m1_pct": -5.27,
-    "vol_ratio": 1.25,
-    "flow": -1.2,
+    "vol_ratio": 1.27,
+    "flow": -1.22,
     "stale": false,
     "rs_pp": -0.76,
     "signal": "偏弱"
@@ -97,7 +97,7 @@
     "day_pct": -0.51,
     "wtd_pct": -3.48,
     "m1_pct": 3.07,
-    "vol_ratio": 0.76,
+    "vol_ratio": 0.77,
     "flow": -0.39,
     "stale": false,
     "rs_pp": -1.21,
@@ -111,7 +111,7 @@
     "day_pct": -0.72,
     "wtd_pct": -1.83,
     "m1_pct": -3.55,
-    "vol_ratio": 0.76,
+    "vol_ratio": 0.77,
     "flow": -0.55,
     "stale": false,
     "rs_pp": 0.44,
@@ -140,7 +140,7 @@
     "wtd_pct": -1.0,
     "m1_pct": -0.22,
     "vol_ratio": 0.75,
-    "flow": -0.43,
+    "flow": -0.44,
     "stale": false,
     "rs_pp": 1.27,
     "signal": "偏強"
@@ -153,8 +153,8 @@
     "day_pct": -1.49,
     "wtd_pct": -2.52,
     "m1_pct": -2.4,
-    "vol_ratio": 0.85,
-    "flow": -1.26,
+    "vol_ratio": 0.86,
+    "flow": -1.28,
     "stale": false,
     "rs_pp": -0.25,
     "signal": "中性"
@@ -167,7 +167,7 @@
     "day_pct": 0.11,
     "wtd_pct": 1.06,
     "m1_pct": 0.11,
-    "vol_ratio": 0.74,
+    "vol_ratio": 0.76,
     "flow": 0.08,
     "stale": false,
     "rs_pp": 3.33,
@@ -195,7 +195,7 @@
     "day_pct": -0.25,
     "wtd_pct": -1.27,
     "m1_pct": -1.94,
-    "vol_ratio": 0.48,
+    "vol_ratio": 0.49,
     "flow": -0.12,
     "stale": false,
     "rs_pp": 1.0,
@@ -223,7 +223,7 @@
     "day_pct": -1.33,
     "wtd_pct": -3.25,
     "m1_pct": 1.3,
-    "vol_ratio": 0.83,
+    "vol_ratio": 0.84,
     "flow": -1.11,
     "stale": false,
     "rs_pp": -0.98,
@@ -251,7 +251,7 @@
       "wtd_pct": -2.41,
       "m1_pct": -3.95,
       "vol_ratio": 0.65,
-      "flow": -0.5,
+      "flow": -0.51,
       "stale": false,
       "rs_pp": -0.14,
       "signal": "中性"
@@ -321,7 +321,7 @@
       "wtd_pct": -4.92,
       "m1_pct": -13.79,
       "vol_ratio": 0.56,
-      "flow": -0.74,
+      "flow": -0.75,
       "stale": false,
       "rs_pp": -2.65,
       "signal": "弱勢"
@@ -348,8 +348,8 @@
     "day_pct": -1.46,
     "wtd_pct": -3.93,
     "m1_pct": -3.62,
-    "vol_ratio": 0.59,
-    "flow": -0.89,
+    "vol_ratio": 0.6,
+    "flow": -0.9,
     "rs_pp": -1.66,
     "signal": "弱勢",
     "members": [
@@ -361,8 +361,8 @@
       "day_pct": -1.4,
       "wtd_pct": -3.89,
       "m1_pct": -7.45,
-      "vol_ratio": 0.74,
-      "flow": -1.03,
+      "vol_ratio": 0.78,
+      "flow": -1.09,
       "stale": false,
       "rs_pp": -1.62,
       "signal": "弱勢"
@@ -375,8 +375,8 @@
       "day_pct": -1.56,
       "wtd_pct": -4.3,
       "m1_pct": -6.2,
-      "vol_ratio": 0.56,
-      "flow": -0.87,
+      "vol_ratio": 0.57,
+      "flow": -0.89,
       "stale": false,
       "rs_pp": -2.03,
       "signal": "弱勢"
@@ -390,7 +390,7 @@
       "wtd_pct": -4.92,
       "m1_pct": -13.79,
       "vol_ratio": 0.56,
-      "flow": -0.74,
+      "flow": -0.75,
       "stale": false,
       "rs_pp": -2.65,
       "signal": "弱勢"
@@ -446,7 +446,7 @@
       "wtd_pct": -10.53,
       "m1_pct": -7.03,
       "vol_ratio": 0.73,
-      "flow": -1.9,
+      "flow": -1.91,
       "stale": false,
       "rs_pp": -8.26,
       "signal": "弱勢"
@@ -473,8 +473,8 @@
     "day_pct": -0.78,
     "wtd_pct": -1.8,
     "m1_pct": -2.58,
-    "vol_ratio": 0.8,
-    "flow": -0.66,
+    "vol_ratio": 0.81,
+    "flow": -0.67,
     "rs_pp": 0.47,
     "signal": "偏強",
     "members": [
@@ -500,7 +500,7 @@
       "day_pct": -0.25,
       "wtd_pct": -1.27,
       "m1_pct": -1.94,
-      "vol_ratio": 0.48,
+      "vol_ratio": 0.49,
       "flow": -0.12,
       "stale": false,
       "rs_pp": 1.0,
@@ -556,8 +556,8 @@
       "day_pct": -0.95,
       "wtd_pct": -1.99,
       "m1_pct": -5.81,
-      "vol_ratio": 0.61,
-      "flow": -0.58,
+      "vol_ratio": 0.64,
+      "flow": -0.61,
       "stale": false,
       "rs_pp": 0.28,
       "signal": "中性"
@@ -570,8 +570,8 @@
     "day_pct": 0.81,
     "wtd_pct": 1.71,
     "m1_pct": -0.63,
-    "vol_ratio": 1.14,
-    "flow": 1.13,
+    "vol_ratio": 1.16,
+    "flow": 1.15,
     "rs_pp": 3.98,
     "signal": "強勢",
     "members": [
@@ -583,7 +583,7 @@
       "day_pct": 0.11,
       "wtd_pct": 1.06,
       "m1_pct": 0.11,
-      "vol_ratio": 0.74,
+      "vol_ratio": 0.76,
       "flow": 0.08,
       "stale": false,
       "rs_pp": 3.33,
@@ -611,8 +611,8 @@
       "day_pct": 1.19,
       "wtd_pct": 2.23,
       "m1_pct": 1.0,
-      "vol_ratio": 1.66,
-      "flow": 1.98,
+      "vol_ratio": 1.68,
+      "flow": 2.0,
       "stale": false,
       "rs_pp": 4.5,
       "signal": "強勢"
@@ -625,8 +625,8 @@
       "day_pct": 1.29,
       "wtd_pct": 2.93,
       "m1_pct": 1.06,
-      "vol_ratio": 1.65,
-      "flow": 2.13,
+      "vol_ratio": 1.69,
+      "flow": 2.18,
       "stale": false,
       "rs_pp": 5.2,
       "signal": "強勢"
@@ -639,8 +639,8 @@
     "day_pct": -2.98,
     "wtd_pct": -4.05,
     "m1_pct": -0.34,
-    "vol_ratio": 1.23,
-    "flow": -3.73,
+    "vol_ratio": 1.25,
+    "flow": -3.81,
     "rs_pp": -1.78,
     "signal": "弱勢",
     "members": [
@@ -666,8 +666,8 @@
       "day_pct": -2.82,
       "wtd_pct": -7.96,
       "m1_pct": -10.72,
-      "vol_ratio": 0.79,
-      "flow": -2.23,
+      "vol_ratio": 0.8,
+      "flow": -2.24,
       "stale": false,
       "rs_pp": -5.69,
       "signal": "弱勢"
@@ -680,8 +680,8 @@
       "day_pct": -4.22,
       "wtd_pct": 4.74,
       "m1_pct": 16.49,
-      "vol_ratio": 2.82,
-      "flow": -11.92,
+      "vol_ratio": 2.93,
+      "flow": -12.36,
       "stale": false,
       "rs_pp": 7.01,
       "signal": "偏強"
@@ -695,7 +695,7 @@
       "wtd_pct": -8.16,
       "m1_pct": -0.2,
       "vol_ratio": 0.71,
-      "flow": -3.86,
+      "flow": -3.87,
       "stale": false,
       "rs_pp": -5.89,
       "signal": "弱勢"
@@ -737,7 +737,7 @@
     "wtd_pct": 2.03,
     "m1_pct": 12.99,
     "vol_ratio": 0.82,
-    "flow": -0.67,
+    "flow": -0.68,
     "rs_pp": 4.3,
     "signal": "偏強",
     "members": [
@@ -763,8 +763,8 @@
       "day_pct": -1.23,
       "wtd_pct": 2.99,
       "m1_pct": 21.25,
-      "vol_ratio": 1.03,
-      "flow": -1.27,
+      "vol_ratio": 1.04,
+      "flow": -1.28,
       "stale": false,
       "rs_pp": 5.26,
       "signal": "偏強"
@@ -792,7 +792,7 @@
       "wtd_pct": 3.82,
       "m1_pct": 15.71,
       "vol_ratio": 0.79,
-      "flow": -0.73,
+      "flow": -0.74,
       "stale": false,
       "rs_pp": 6.09,
       "signal": "偏強"
@@ -833,8 +833,8 @@
     "day_pct": -1.8,
     "wtd_pct": -3.66,
     "m1_pct": -0.9,
-    "vol_ratio": 0.59,
-    "flow": -1.11,
+    "vol_ratio": 0.6,
+    "flow": -1.13,
     "rs_pp": -1.39,
     "signal": "弱勢",
     "members": [
@@ -860,8 +860,8 @@
       "day_pct": -2.46,
       "wtd_pct": -5.08,
       "m1_pct": -13.09,
-      "vol_ratio": 0.67,
-      "flow": -1.64,
+      "vol_ratio": 0.69,
+      "flow": -1.7,
       "stale": false,
       "rs_pp": -2.81,
       "signal": "弱勢"
@@ -916,8 +916,8 @@
       "day_pct": -2.67,
       "wtd_pct": -6.76,
       "m1_pct": 6.02,
-      "vol_ratio": 0.73,
-      "flow": -1.94,
+      "vol_ratio": 0.74,
+      "flow": -1.97,
       "stale": false,
       "rs_pp": -4.49,
       "signal": "弱勢"
@@ -930,8 +930,8 @@
       "day_pct": -1.47,
       "wtd_pct": -2.21,
       "m1_pct": 3.89,
-      "vol_ratio": 0.76,
-      "flow": -1.12,
+      "vol_ratio": 0.79,
+      "flow": -1.16,
       "stale": false,
       "rs_pp": 0.06,
       "signal": "中性"
@@ -1038,50 +1038,50 @@
    {
     "ticker": "DX-Y.NYB",
     "name": "美元指數",
-    "value": 107.449,
-    "day_pct": 0.42,
-    "wtd_pct": 1.31
+    "value": 107.44,
+    "day_pct": 0.41,
+    "wtd_pct": 1.3
    },
    {
     "ticker": "CL=F",
     "name": "WTI 原油",
-    "value": 80.64,
-    "day_pct": 5.61,
-    "wtd_pct": -0.36
+    "value": 80.87,
+    "day_pct": 5.91,
+    "wtd_pct": -0.07
    },
    {
     "ticker": "GC=F",
     "name": "黃金",
-    "value": 3588.8999,
-    "day_pct": 1.56,
-    "wtd_pct": -1.58
+    "value": 3596.7,
+    "day_pct": 1.79,
+    "wtd_pct": -1.37
    }
   ]
  },
  "taiwan": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "relation": "before",
-  "reacts_to_us": "2026-12-29",
+  "reacts_to_us": "2026-12-30",
   "indices": [
    {
     "ticker": "^TWII",
     "name": "加權指數",
-    "date": "2026-12-30",
-    "close": 39075.9102,
-    "day_pct": 0.78,
-    "wtd_pct": 2.72,
-    "m1_pct": -4.97,
-    "vol_ratio": 0.69,
-    "flow": 0.54,
+    "date": "2026-12-31",
+    "close": 38835.2695,
+    "day_pct": -0.62,
+    "wtd_pct": 2.09,
+    "m1_pct": -6.51,
+    "vol_ratio": 1.0,
+    "flow": -0.62,
     "stale": false
    }
   ],
   "usdtwd": {
-   "date": "2026-12-30",
-   "close": 33.006,
-   "day_pct": -0.17,
-   "wtd_pct": -0.14,
-   "m1_pct": 0.06,
+   "date": "2026-12-31",
+   "close": 33.0668,
+   "day_pct": 0.18,
+   "wtd_pct": 0.04,
+   "m1_pct": 0.59,
    "vol_ratio": null,
    "flow": null,
    "stale": false
@@ -1245,50 +1245,50 @@
    },
    {
     "date": "2026-12-31",
-    "premium_pct": 4.45
+    "premium_pct": 4.3
    }
   ],
   "mapping": [
    {
     "key": "semis",
     "us_name": "半導體",
-    "us_ref_date": "2026-12-29",
-    "us_day_pct": -1.97,
+    "us_ref_date": "2026-12-30",
+    "us_day_pct": -1.29,
     "us_wtd_pct": -3.93,
     "tw_name": "台股半導體",
-    "tw_day_pct": 0.19,
-    "tw_wtd_pct": 2.92,
+    "tw_day_pct": -0.59,
+    "tw_wtd_pct": 2.31,
     "members": [
      {
       "ticker": "2330.TW",
-      "close": 2175.0,
-      "day_pct": 1.64,
-      "wtd_pct": 2.59,
-      "vol_ratio": 0.53,
+      "close": 2150.0,
+      "day_pct": -1.15,
+      "wtd_pct": 1.42,
+      "vol_ratio": 0.64,
       "stale": false
      },
      {
       "ticker": "2454.TW",
-      "close": 3720.0,
-      "day_pct": 1.22,
-      "wtd_pct": 5.83,
-      "vol_ratio": 0.37,
+      "close": 3740.0,
+      "day_pct": 0.54,
+      "wtd_pct": 6.4,
+      "vol_ratio": 0.45,
       "stale": false
      },
      {
       "ticker": "2303.TW",
-      "close": 84.0,
-      "day_pct": -0.94,
-      "wtd_pct": 2.07,
-      "vol_ratio": 0.43,
+      "close": 83.0,
+      "day_pct": -1.19,
+      "wtd_pct": 0.85,
+      "vol_ratio": 0.8,
       "stale": false
      },
      {
       "ticker": "3711.TW",
-      "close": 514.0,
-      "day_pct": -1.15,
-      "wtd_pct": 1.18,
-      "vol_ratio": 0.43,
+      "close": 511.0,
+      "day_pct": -0.58,
+      "wtd_pct": 0.59,
+      "vol_ratio": 0.39,
       "stale": false
      }
     ]
@@ -1296,43 +1296,43 @@
    {
     "key": "megacap",
     "us_name": "科技巨頭",
-    "us_ref_date": "2026-12-29",
-    "us_day_pct": -0.68,
+    "us_ref_date": "2026-12-30",
+    "us_day_pct": -0.98,
     "us_wtd_pct": -2.9,
     "tw_name": "台股 AI 伺服器",
-    "tw_day_pct": -0.73,
-    "tw_wtd_pct": -0.48,
+    "tw_day_pct": -1.48,
+    "tw_wtd_pct": -1.93,
     "members": [
      {
       "ticker": "2382.TW",
-      "close": 289.0,
-      "day_pct": -1.03,
-      "wtd_pct": -2.36,
-      "vol_ratio": 0.68,
+      "close": 283.5,
+      "day_pct": -1.9,
+      "wtd_pct": -4.22,
+      "vol_ratio": 0.69,
       "stale": false
      },
      {
       "ticker": "2317.TW",
-      "close": 225.5,
-      "day_pct": -1.53,
-      "wtd_pct": 0.22,
-      "vol_ratio": 0.56,
+      "close": 224.5,
+      "day_pct": -0.44,
+      "wtd_pct": -0.22,
+      "vol_ratio": 0.59,
       "stale": false
      },
      {
       "ticker": "3231.TW",
-      "close": 149.5,
-      "day_pct": -0.99,
-      "wtd_pct": 1.7,
-      "vol_ratio": 0.7,
+      "close": 150.5,
+      "day_pct": 0.67,
+      "wtd_pct": 2.38,
+      "vol_ratio": 0.57,
       "stale": false
      },
      {
       "ticker": "6669.TW",
-      "close": 1650.0,
-      "day_pct": 0.61,
-      "wtd_pct": -1.49,
-      "vol_ratio": 0.35,
+      "close": 1580.0,
+      "day_pct": -4.24,
+      "wtd_pct": -5.67,
+      "vol_ratio": 0.31,
       "stale": false
      }
     ]
@@ -1340,51 +1340,51 @@
    {
     "key": "dc_grid",
     "us_name": "資料中心與電網",
-    "us_ref_date": "2026-12-29",
-    "us_day_pct": -0.47,
+    "us_ref_date": "2026-12-30",
+    "us_day_pct": -1.31,
     "us_wtd_pct": -3.66,
     "tw_name": "台股重電·散熱",
-    "tw_day_pct": -2.92,
-    "tw_wtd_pct": 4.17,
+    "tw_day_pct": -0.85,
+    "tw_wtd_pct": 3.29,
     "members": [
      {
       "ticker": "1513.TW",
-      "close": 145.0,
-      "day_pct": -0.34,
-      "wtd_pct": 3.94,
-      "vol_ratio": 1.24,
+      "close": 148.0,
+      "day_pct": 2.07,
+      "wtd_pct": 6.09,
+      "vol_ratio": 2.08,
       "stale": false
      },
      {
       "ticker": "1519.TW",
-      "close": 650.0,
-      "day_pct": -3.13,
-      "wtd_pct": 6.38,
-      "vol_ratio": 1.67,
+      "close": 642.0,
+      "day_pct": -1.23,
+      "wtd_pct": 5.07,
+      "vol_ratio": 0.71,
       "stale": false
      },
      {
       "ticker": "1503.TW",
-      "close": 177.5,
-      "day_pct": -0.84,
-      "wtd_pct": 3.2,
-      "vol_ratio": 0.95,
+      "close": 181.0,
+      "day_pct": 1.97,
+      "wtd_pct": 5.23,
+      "vol_ratio": 1.66,
       "stale": false
      },
      {
       "ticker": "3017.TW",
-      "close": 2440.0,
-      "day_pct": -2.79,
-      "wtd_pct": 4.95,
-      "vol_ratio": 0.65,
+      "close": 2385.0,
+      "day_pct": -2.25,
+      "wtd_pct": 2.58,
+      "vol_ratio": 0.83,
       "stale": false
      },
      {
       "ticker": "3324.TWO",
-      "close": 814.0,
-      "day_pct": -7.5,
-      "wtd_pct": 2.39,
-      "vol_ratio": 0.86,
+      "close": 775.0,
+      "day_pct": -4.79,
+      "wtd_pct": -2.52,
+      "vol_ratio": 0.7,
       "stale": false
      }
     ]
@@ -1392,19 +1392,19 @@
    {
     "key": "ai_software",
     "us_name": "AI 軟體與資安",
-    "us_ref_date": "2026-12-29",
-    "us_day_pct": 1.07,
+    "us_ref_date": "2026-12-30",
+    "us_day_pct": 2.23,
     "us_wtd_pct": 2.03,
     "tw_name": "台股網通",
-    "tw_day_pct": -0.29,
-    "tw_wtd_pct": 7.23,
+    "tw_day_pct": 9.97,
+    "tw_wtd_pct": 17.92,
     "members": [
      {
       "ticker": "2345.TW",
-      "close": 1705.0,
-      "day_pct": -0.29,
-      "wtd_pct": 7.23,
-      "vol_ratio": 0.36,
+      "close": 1875.0,
+      "day_pct": 9.97,
+      "wtd_pct": 17.92,
+      "vol_ratio": 0.97,
       "stale": false
      }
     ]
@@ -1412,41 +1412,53 @@
    {
     "key": "defensive",
     "us_name": "防禦（金融·必需·食品水）",
-    "us_ref_date": "2026-12-29",
-    "us_day_pct": -0.08,
+    "us_ref_date": "2026-12-30",
+    "us_day_pct": -0.95,
     "us_wtd_pct": -1.8,
     "tw_name": "台股金融",
-    "tw_day_pct": 1.06,
-    "tw_wtd_pct": 1.78,
+    "tw_day_pct": -0.6,
+    "tw_wtd_pct": 1.17,
     "members": [
      {
       "ticker": "2881.TW",
-      "close": 128.0,
-      "day_pct": 1.19,
-      "wtd_pct": 2.81,
-      "vol_ratio": 0.41,
+      "close": 127.0,
+      "day_pct": -0.78,
+      "wtd_pct": 2.01,
+      "vol_ratio": 1.82,
       "stale": false
      },
      {
       "ticker": "2882.TW",
-      "close": 94.7,
-      "day_pct": 0.42,
-      "wtd_pct": -0.84,
-      "vol_ratio": 0.3,
+      "close": 94.4,
+      "day_pct": -0.32,
+      "wtd_pct": -1.15,
+      "vol_ratio": 0.71,
       "stale": false
      },
      {
       "ticker": "2891.TW",
-      "close": 58.3,
-      "day_pct": 1.57,
-      "wtd_pct": 3.37,
-      "vol_ratio": 0.42,
+      "close": 57.9,
+      "day_pct": -0.69,
+      "wtd_pct": 2.66,
+      "vol_ratio": 0.52,
       "stale": false
      }
     ]
    }
   ],
   "foreign_flows": [
+   {
+    "date": "2026-12-31",
+    "foreign_net_e8": -214.71,
+    "detail": {
+     "自營商(自行買賣)": 12.22,
+     "自營商(避險)": 7.08,
+     "投信": -3.95,
+     "外資及陸資(不含外資自營商)": -214.71,
+     "外資自營商": 0.0,
+     "合計": -199.35
+    }
+   },
    {
     "date": "2026-12-30",
     "foreign_net_e8": -164.41,
@@ -1494,25 +1506,16 @@
      "外資自營商": 0.0,
      "合計": 223.79
     }
-   },
-   {
-    "date": "2026-12-23",
-    "foreign_net_e8": 104.37,
-    "detail": {
-     "自營商(自行買賣)": -35.93,
-     "自營商(避險)": -22.81,
-     "投信": -95.12,
-     "外資及陸資(不含外資自營商)": 104.37,
-     "外資自營商": 0.0,
-     "合計": -49.49
-    }
    }
   ]
  },
  "liquidity": {
-  "generated_at": "2026-12-31T22:48:48Z",
+  "generated_at": "2027-01-02T02:11:15Z",
   "log": [
    "H.4.1 週別 68（本次補抓 0），最新週 2026-12-30",
+   "財政部 daily_treasury_yield_curve 2027 失敗：404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv",
+   "財政部 daily_treasury_real_yield_curve 2027 失敗：404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2027&page&_format=csv",
+   "財政部 daily_treasury_bill_rates 2027 失敗：404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_bill_rates&field_tdr_date_value=2027&page&_format=csv",
    "信用分層：底層高檔",
    "跨領域同步度：1/4 未同步"
   ],
@@ -2207,18 +2210,6 @@
      "name": "常備回購 SRF（上限）",
      "rate": 4.25,
      "src": "紐約聯準銀行"
-    },
-    {
-     "name": "1 個月期 T-bill",
-     "rate": 4.25,
-     "date": "2026-12-31",
-     "src": "財政部（約當殖利率）"
-    },
-    {
-     "name": "3 個月期 T-bill",
-     "rate": 4.43,
-     "date": "2026-12-31",
-     "src": "財政部（約當殖利率）"
     }
    ]
   },
@@ -6181,7 +6172,7 @@
     "lo": 2708.0,
     "hi": 3019.0,
     "signal": "方向",
-    "note": "○ 只記方向"
+    "note": "○ 只記方向；⚠ 資料停在 2026-11-01，來源未更新，暫不判定"
    },
    {
     "name": "初領失業救濟金（人）",
@@ -6269,10 +6260,10 @@
      "on": true,
      "why": [
       "2Y 十日 +16bp",
-      "10Y 十日 +21bp"
+      "10Y 十日 +22bp"
      ],
      "since": "2026-12-28",
-     "asof": "2026-12-29",
+     "asof": "2026-12-30",
      "missing": []
     },
     {
@@ -6282,7 +6273,7 @@
      "on": false,
      "why": [],
      "since": null,
-     "asof": "2026-12-29",
+     "asof": "2026-12-30",
      "missing": []
     },
     {
@@ -6506,8 +6497,8 @@
     ]
    },
    "sentiment": {
-    "vix": 16.82,
-    "fg": 44.4,
+    "vix": 17.69,
+    "fg": 40.8,
     "panic": false,
     "greed": false
    },
@@ -6532,7 +6523,7 @@
      {
       "id": "3",
       "on": false,
-      "text": "MMF 連續 2 週流出、以機構型為主（近 2 週總額 -23.2、+13.5 B（機構 -42.1 B））"
+      "text": "MMF 連續 2 週流出、以機構型為主（近 2 週總額 +13.5、+7.5 B（機構 -20.9 B）；含繳稅季／季底週，不採計）"
      }
     ]
    },
@@ -6620,7 +6611,7 @@
     "peak": 1,
     "peak_date": "2026-12-28"
    },
-   "source_updated": "2026-12-31 03:34 UTC"
+   "source_updated": "2027-01-01 03:42 UTC"
   },
   "market": {
    "credit": [
@@ -6815,26 +6806,26 @@
     {
      "name": "美元指數 DXY",
      "group": "全球與匯率",
-     "value": 107.45,
+     "value": 107.44,
      "unit": "",
      "date": "2026-12-31",
-     "chg_wk": 1.39,
+     "chg_wk": 1.38,
      "chg_unit": "abs",
      "pct": 100.0,
      "lo": 96.22,
-     "hi": 107.45,
+     "hi": 107.44,
      "signal": "方向",
      "note": "○ 只記方向"
     },
     {
      "name": "美元兌新台幣",
      "group": "全球與匯率",
-     "value": 33.11,
+     "value": 33.07,
      "unit": "",
      "date": "2026-12-31",
-     "chg_wk": 0.06,
+     "chg_wk": 0.01,
      "chg_unit": "abs",
-     "pct": 100.0,
+     "pct": 97.0,
      "lo": 31.11,
      "hi": 33.19,
      "signal": "方向",
@@ -6843,12 +6834,12 @@
     {
      "name": "美元兌日圓",
      "group": "全球與匯率",
-     "value": 162.75,
+     "value": 162.43,
      "unit": "",
      "date": "2026-12-31",
-     "chg_wk": 0.94,
+     "chg_wk": 0.62,
      "chg_unit": "abs",
-     "pct": 97.0,
+     "pct": 94.0,
      "lo": 152.45,
      "hi": 163.86,
      "signal": "方向",
@@ -6859,7 +6850,7 @@
      "group": "全球與匯率",
      "value": 6.65,
      "unit": "",
-     "date": "2026-12-31",
+     "date": "2027-01-02",
      "chg_wk": -0.05,
      "chg_unit": "abs",
      "pct": 1.0,
@@ -6871,13 +6862,13 @@
     {
      "name": "歐元兌美元",
      "group": "全球與匯率",
-     "value": 1.05,
+     "value": 1.06,
      "unit": "",
      "date": "2026-12-31",
      "chg_wk": -0.01,
      "chg_unit": "abs",
      "pct": 0.0,
-     "lo": 1.05,
+     "lo": 1.06,
      "hi": 1.2,
      "signal": "方向",
      "note": "○ 只記方向"
@@ -6885,12 +6876,12 @@
     {
      "name": "美元兌韓元",
      "group": "全球與匯率",
-     "value": 1330.3,
+     "value": 1333.61,
      "unit": "",
      "date": "2026-12-31",
-     "chg_wk": -5.95,
+     "chg_wk": -2.64,
      "chg_unit": "abs",
-     "pct": 8.0,
+     "pct": 11.0,
      "lo": 1311.71,
      "hi": 1554.48,
      "signal": "方向",
@@ -7055,12 +7046,12 @@
     {
      "name": "比特幣",
      "group": "原物料與加密貨幣",
-     "value": 49586.01,
+     "value": 47189.68,
      "unit": "",
-     "date": "2026-12-31",
-     "chg_wk": 398.52,
+     "date": "2027-01-02",
+     "chg_wk": -2107.96,
      "chg_unit": "abs",
-     "pct": 7.0,
+     "pct": 4.0,
      "lo": 43018.34,
      "hi": 96929.33,
      "signal": "方向",
@@ -7069,12 +7060,12 @@
     {
      "name": "以太幣",
      "group": "原物料與加密貨幣",
-     "value": 1605.6,
+     "value": 1546.59,
      "unit": "",
-     "date": "2026-12-31",
-     "chg_wk": 45.6,
+     "date": "2027-01-02",
+     "chg_wk": -31.49,
      "chg_unit": "abs",
-     "pct": 10.0,
+     "pct": 6.0,
      "lo": 1327.89,
      "hi": 3354.72,
      "signal": "方向",
@@ -7185,42 +7176,6 @@
    }
   ],
   "auctions": [
-   {
-    "date": "2026-12-22",
-    "type": "Bond",
-    "term": "19-Year 11-Month",
-    "size_b": 13.0,
-    "rate": 5.44,
-    "btc": 2.8,
-    "band": "普通",
-    "dealer_pct": 6.3,
-    "indirect_pct": 61.6,
-    "reopening": "Yes"
-   },
-   {
-    "date": "2026-12-22",
-    "type": "Bill",
-    "term": "6-Week",
-    "size_b": 90.0,
-    "rate": 4.3,
-    "btc": 2.76,
-    "band": "普通",
-    "dealer_pct": 30.9,
-    "indirect_pct": 62.6,
-    "reopening": "Yes"
-   },
-   {
-    "date": "2026-12-22",
-    "type": "Bill",
-    "term": "52-Week",
-    "size_b": 54.0,
-    "rate": 4.741,
-    "btc": 3.25,
-    "band": "強",
-    "dealer_pct": 24.3,
-    "indirect_pct": 71.7,
-    "reopening": "No"
-   },
    {
     "date": "2026-12-23",
     "type": "Note",
@@ -7617,7 +7572,7 @@
     "executed_b": 11.2,
     "ops": 3,
     "pct_done": 50.0,
-    "pct_time": 56.0,
+    "pct_time": 62.0,
     "pace": "如期"
    },
    "h41_check": {
